@@ -8,7 +8,7 @@ const cspHeader = [
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com",
   "font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com",
   "img-src 'self' data: blob: https:",
-  "connect-src 'self' https://miscarchive.com https://www.google-analytics.com https://analytics.google.com https://www.googletagmanager.com",
+  "connect-src 'self' https://miscarchive.com https://www.google-analytics.com https://*.google-analytics.com https://analytics.google.com https://www.googletagmanager.com",
   "frame-src 'self' https://www.google.com https://maps.google.com https://www.googletagmanager.com",
   "frame-ancestors 'self'",
   "base-uri 'self'",
@@ -83,11 +83,6 @@ const nextConfig = {
       {
         source: '/blogs/:path*',
         destination: '/blog/:path*',
-        permanent: true,
-      },
-      {
-        source: '/neyyattinkara',
-        destination: '/Neyyattinkara',
         permanent: true,
       },
     ];
