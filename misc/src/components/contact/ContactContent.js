@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import styles from './ContactContent.module.css';
 import { getSettings, submitEnquiry } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 
 export default function ContactContent({ initialSettings = null }) {
   const [settings, setSettings] = useState(initialSettings);
@@ -52,6 +53,7 @@ export default function ContactContent({ initialSettings = null }) {
     try {
       const res = await submitEnquiry(payload);
       if (res && res.success) {
+        trackLead('contact_page', formData.subject || 'contact_form');
         setStatusMessage({
           type: 'success',
           text: 'Thank you! Your message has been sent successfully. Our team will get back to you shortly.',

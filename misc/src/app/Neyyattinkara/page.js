@@ -7,18 +7,21 @@ import ServicesNeyyattinkara from '@/components/Neyyattinkara/ServicesNeyyattink
 import WhyChoose from '@/components/Neyyattinkara/WhyChoose';
 import ProcessSection from '@/components/Neyyattinkara/ProcessSection';
 import WorkWith from '@/components/Neyyattinkara/WorkWith';
+import JsonLd from '@/components/common/JsonLd';
 import { getSettings, getPageBySlug } from "@/lib/api";
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
 
 export async function generateMetadata() {
   const page = await getPageBySlug('neyyattinkara');
-  return {
-    title: page?.metaTitle || 'Digital Marketing & Creative Agency in Neyyattinkara | MiscArchive',
+  return buildMetadata({
+    title: page?.metaTitle || 'Digital Marketing & Creative Agency in Neyyattinkara, Thiruvananthapuram | MiscArchive',
     description:
       page?.metaDescription ||
-      'Looking for the top digital marketing agency in Neyyattinkara? MiscArchive provides expert SEO, branding, web development, social media, and creative production.',
+      'Looking for the top digital marketing agency in Neyyattinkara, Thiruvananthapuram? MiscArchive provides expert SEO, branding, web development, social media, and creative production.',
+    path: '/Neyyattinkara',
     keywords:
-      'Digital Marketing Neyyattinkara, SEO Neyyattinkara, Web Development, Branding, Social Media Marketing, South Trivandrum',
-  };
+      'Digital Marketing Neyyattinkara, SEO Neyyattinkara, Digital Marketing South Thiruvananthapuram, Web Development Kerala',
+  });
 }
 
 export default async function NeyyattinkaraPage() {
@@ -52,6 +55,8 @@ export default async function NeyyattinkaraPage() {
 
   return (
     <div>
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Neyyattinkara Hub', url: '/Neyyattinkara' }])} />
+      <JsonLd data={getServiceSchema({ name: 'Digital Marketing & Creative Services in Neyyattinkara, Thiruvananthapuram', description: 'Local SEO, social media marketing, branding, and web development serving Neyyattinkara and South Thiruvananthapuram.', url: '/Neyyattinkara', serviceType: 'Digital Marketing Agency' })} />
       <Header settings={settings} />
 
       {sectionsToRender && sectionsToRender.length > 0 ? (

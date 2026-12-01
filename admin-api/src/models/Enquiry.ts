@@ -14,6 +14,7 @@ export interface IEnquiry extends Document {
     | "neyyattinkara"
     | "career_apply"
     | "career_application"
+    | "newsletter"
     | "general";
   status: "new" | "in_progress" | "replied" | "archived";
   notes: string;
@@ -38,6 +39,7 @@ const EnquirySchema = new Schema<IEnquiry>(
         "neyyattinkara",
         "career_apply",
         "career_application",
+        "newsletter",
         "general",
       ],
       default: "general",

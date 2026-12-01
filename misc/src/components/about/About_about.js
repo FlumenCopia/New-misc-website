@@ -27,9 +27,10 @@ const AboutUs = ({ initialTeam }) => {
       <AboutSection
         tag="ABOUT US"
         title="ABOUT MiscArchive"
+        highlightWord="MiscArchive"
         paragraphs={[
-          `Our goal is to emerge as the first and excellent choice for enterprise-wide solutions as a Branding agency and a broadcasting partner in Trivandrum with our team of closely-knit yet enthusiastic individuals.`,
-          `At MiscArchive, we provide high-quality or innovative value-added solutions within the domains of digital marketing services, Web Designing, Web Development, Social Media management, and other comparable miscellaneous services. We assist our clients through expert-level ideation, comprehensive project execution, seamless work experience, easy interactive team collaboration, and overall team transparency for absolutely everyone involved.`,
+          `Our mission is to serve as the leading digital marketing, branding, web development, and media partner in Thiruvananthapuram (Trivandrum), Kerala—driven by a dedicated team of strategists, engineers, and creatives.`,
+          `At MiscArchive, we deliver measurable growth across SEO, Answer Engine Optimization (AEO), Google Ads, social media management, custom software development, and audio production. Based in Kanjirampara, Thiruvananthapuram, we partner with ambitious businesses across Kerala, India, and worldwide with transparent reporting and end-to-end execution.`,
         ]}
         showButton={false}
       />

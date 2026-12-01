@@ -207,7 +207,7 @@ export default function DigitalMarketingSection() {
           </div>
 
           <p className={styles.whyChooseIntro}>
-            At Miscarchive, we understand that in the fast-paced world of digital marketing, staying ahead of the curve is paramount. Here&apos;s why partnering with us is your best decision and we’ll assure you that we are the <strong>Best Digital Marketing company in Trivandrum.</strong>
+            At MiscArchive, we understand that in modern digital marketing, staying ahead of search algorithms and AI discovery is essential. Partner with a trusted <strong>digital marketing agency in Thiruvananthapuram (Trivandrum)</strong> built for measurable ROI.
           </p>
 
           <div className={styles.whyChooseGrid}>
@@ -225,7 +225,7 @@ export default function DigitalMarketingSection() {
 
           <div className={styles.closingBox}>
             <p className={styles.closingText}>
-              Choose Miscarchive as the best digital marketing company in Trivandrum as your partner. Join the ranks of businesses that have experienced unparalleled success with us. Contact us today to embark on your journey to digital greatness.
+              Choose MiscArchive as your digital marketing agency in Thiruvananthapuram and Trivandrum to scale qualified leads, search visibility, and brand authority. Contact our Kanjirampara team today to build your growth roadmap.
             </p>
           </div>
         </div>

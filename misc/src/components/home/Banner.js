@@ -118,6 +118,7 @@ export default function Banner({ initialBanners }) {
             }}
             onClick={() => slide.path && router.push(slide.path)}
             role="button"
+            aria-label={slide.description || 'MiscArchive Digital Marketing Agency in Thiruvananthapuram'}
           />
         );
       })}

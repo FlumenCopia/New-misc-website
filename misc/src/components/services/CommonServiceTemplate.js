@@ -210,7 +210,7 @@ export default function CommonServiceTemplate({
 
                 <div className={styles.whyPartnerList}>
                   {(whyPartner?.points || [
-                    'Trivandrum-based core engineering and creative team.',
+                    'Thiruvananthapuram-based core marketing, engineering, and creative team.',
                     'Transparent communication and sprint-based reporting.',
                     'Dedicated account managers and post-launch support.',
                   ]).map((point, idx) => (

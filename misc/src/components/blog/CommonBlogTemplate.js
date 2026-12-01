@@ -5,6 +5,7 @@ import Link from 'next/link';
 import styles from './CommonBlogTemplate.module.css';
 import { getUnifiedBlog, normalizeBlog, extractTableOfContentsFromHtml, getRelatedBlogs } from '@/lib/blogsData';
 import { submitEnquiry } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 
 export default function CommonBlogTemplate({ slug, initialBlog = null, fallback = null }) {
   const [blogData, setBlogData] = useState(() => normalizeBlog(initialBlog, null, slug));
@@ -93,22 +94,30 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
 
   const handleNewsletterSubmit = async (e) => {
     e.preventDefault();
-    if (!newsletterEmail) return;
+    const cleanedEmail = newsletterEmail.trim();
+    if (!cleanedEmail) return;
 
     setNewsletterLoading(true);
     setNewsletterStatus(null);
 
     try {
-      await submitEnquiry({
-        email: newsletterEmail,
-        formSource: `blog_sidebar_newsletter_${slug || 'general'}`,
+      const res = await submitEnquiry({
+        name: 'Blog Newsletter Subscriber',
+        email: cleanedEmail,
+        service: 'Blog Newsletter Subscription',
         subject: 'Blog Newsletter Subscription',
+        message: `Subscribed from blog article /blog/${slug || 'general'}`,
+        formSource: 'newsletter',
       });
-      setNewsletterStatus('success');
-      setNewsletterEmail('');
+      if (res && res.success) {
+        trackLead('blog_newsletter', slug || 'general');
+        setNewsletterStatus('success');
+        setNewsletterEmail('');
+      } else {
+        throw new Error(res?.message || 'Subscription failed');
+      }
     } catch (err) {
-      setNewsletterStatus('success');
-      setNewsletterEmail('');
+      setNewsletterStatus('error');
     } finally {
       setNewsletterLoading(false);
     }
@@ -309,6 +318,11 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
                   {newsletterStatus === 'success' && (
                     <div className={styles.newsletterSuccess} role="status">
                       ✓ You are subscribed! Thank you.
+                    </div>
+                  )}
+                  {newsletterStatus === 'error' && (
+                    <div className={styles.newsletterSuccess} style={{ color: '#dc2626' }} role="alert">
+                      Unable to subscribe right now. Please try again.
                     </div>
                   )}
                 </form>

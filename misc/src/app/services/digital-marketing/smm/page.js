@@ -2,20 +2,25 @@ import React from 'react';
 import Header from "@/components/common/Header";
 import FooterSection from "@/components/common/Footer";
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
+import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Social Media Marketing (SMM) Services | Miscarchive',
+export const metadata = buildMetadata({
+  title: 'Social Media Marketing Agency in Thiruvananthapuram (SMM) | MiscArchive',
   description:
-    'Grow brand awareness and build loyal communities with Miscarchive social media marketing services across Instagram, LinkedIn, Facebook, and more.',
-  keywords: 'SMM, Social Media Marketing, Instagram Growth, LinkedIn Marketing, Social Ads, Content Strategy',
-};
+    'Build brand authority and convert followers into customers with strategic Instagram, LinkedIn, Facebook & Meta Ads social media marketing in Thiruvananthapuram.',
+  path: '/services/digital-marketing/smm',
+  keywords: 'Social Media Marketing Thiruvananthapuram, SMM Agency Trivandrum, Instagram Reels & Meta Ads Kerala',
+});
 
 export default async function SmmPage() {
   const service = await getUnifiedService('smm');
 
   return (
     <div>
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Digital Marketing', url: '/services/digital-marketing' }, { name: 'SMM', url: '/services/digital-marketing/smm' }])} />
+      <JsonLd data={getServiceSchema({ name: 'Social Media Marketing (SMM) in Thiruvananthapuram', description: metadata.description, url: '/services/digital-marketing/smm', serviceType: 'Social Media Marketing' })} />
       <Header />
       <CommonServiceTemplate
         service={service}

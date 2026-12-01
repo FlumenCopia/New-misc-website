@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { getCareers, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 import styles from './CareerContent.module.css';
 
 function parseCareers(data) {
@@ -92,6 +93,7 @@ export default function CareerContent({ initialCareers }) {
         formSource: 'career_apply',
       });
 
+      trackLead('career_apply', applyingJob.title);
       setSubmitSuccess(true);
       setTimeout(() => {
         setApplyingJob(null);

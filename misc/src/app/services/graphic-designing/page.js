@@ -2,20 +2,25 @@ import React from 'react';
 import Header from "@/components/common/Header";
 import FooterSection from "@/components/common/Footer";
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
+import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
 
-export const metadata = {
-  title: 'Graphic Designing Services in Trivandrum | Miscarchive',
+export const metadata = buildMetadata({
+  title: 'Graphic Designing & Branding Agency in Thiruvananthapuram | MiscArchive',
   description:
-    'Looking for top-notch graphic design services in Trivandrum? Miscarchive offers brand identity, marketing visuals, packaging, and digital assets that capture attention.',
-  keywords: 'Graphic Designing, Brand Identity, Marketing Creatives, Visuals, Logo Design, Packaging, Print Design',
-};
+    'Stand out with custom brand identity, logo design, packaging, and digital marketing creatives crafted in Thiruvananthapuram (Trivandrum) by MiscArchive.',
+  path: '/services/graphic-designing',
+  keywords: 'Graphic Design Agency Thiruvananthapuram, Branding Trivandrum, Logo Design Kerala',
+});
 
 export default async function GraphicDesigningPage() {
   const service = await getUnifiedService('graphic-designing');
 
   return (
     <div>
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Graphic Designing', url: '/services/graphic-designing' }])} />
+      <JsonLd data={getServiceSchema({ name: 'Graphic Designing & Branding Services', description: metadata.description, url: '/services/graphic-designing', serviceType: 'Graphic Design & Branding' })} />
       <Header />
       <CommonServiceTemplate service={service} slug="graphic-designing" />
       <FooterSection />

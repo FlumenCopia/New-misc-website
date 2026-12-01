@@ -18,11 +18,11 @@ const TermsSection = () => {
 
 
          <div className="container mt-5 pt-5 terms-wrap">
-        <h2 className='tearm-wrap'>Terms and Conditions</h2>
+        <h1 className='tearm-wrap'>Terms and Conditions</h1>
         <div className='data-wrap-terms'>
         <h4 >1.1 Termination of Services:</h4>
         <p> Services may be suspended or terminated if payments are 
-not received within [] after the due date.</p>
+not received within 15 days after the due date.</p>
         </div>
 
         <div className='data-wrap-terms'>
@@ -90,7 +90,7 @@ rate.
 
         <div className='data-wrap-terms'>
         <h4>8. Intellectual Property</h4>
-        <p>All content on our website, including text, images, logos, and graphics, is the property of Welgate or its licensors and is protected by copyright and intellectual property laws.</p>
+        <p>All content on our website, including text, images, logos, and graphics, is the property of MiscArchive or its licensors and is protected by copyright and intellectual property laws.</p>
         </div>
 
         <div className='data-wrap-terms'>
@@ -110,7 +110,7 @@ rate.
 
          <div className='data-wrap-terms'>
         <h4>11. Limitation of Liability</h4>
-        <p>To the maximum extent permitted by law, Welgate is not liable for any indirect, incidental, or consequential damages arising from your use of our website.</p>
+        <p>To the maximum extent permitted by law, MiscArchive is not liable for any indirect, incidental, or consequential damages arising from your use of our website.</p>
         </div>
 
          <div className='data-wrap-terms'>

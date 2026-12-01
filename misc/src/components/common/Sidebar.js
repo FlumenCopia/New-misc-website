@@ -5,6 +5,7 @@ import React, { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import styles from "./Sidebar.module.css";
 import { submitEnquiry } from "@/lib/api";
+import { trackLead } from "@/lib/analytics";
 
 export default function Sidebar({ isOpen, onClose }) {
   const [mounted, setMounted] = useState(false);
@@ -81,6 +82,7 @@ export default function Sidebar({ isOpen, onClose }) {
     try {
       const res = await submitEnquiry(payload);
       if (res && res.success) {
+        trackLead("sidebar_enquiry", payload.service);
         setStatus({
           type: "success",
           message:

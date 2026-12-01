@@ -2,14 +2,16 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import Script from 'next/script';
-import { getSettings, resolveMediaUrl } from '@/lib/api';
+import { getSettings, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 import styles from './Footer.module.css';
 
 export default function FooterSection({ settings: initialSettings }) {
   const [settings, setSettings] = useState(initialSettings || null);
   const [emailInput, setEmailInput] = useState('');
+  const [submittingNewsletter, setSubmittingNewsletter] = useState(false);
   const [subscribed, setSubscribed] = useState(false);
+  const [newsletterError, setNewsletterError] = useState('');
 
   useEffect(() => {
     if (!initialSettings) {
@@ -17,12 +19,34 @@ export default function FooterSection({ settings: initialSettings }) {
     }
   }, [initialSettings]);
 
-  const handleNewsletterSubmit = (e) => {
+  const handleNewsletterSubmit = async (e) => {
     e.preventDefault();
-    if (emailInput.trim()) {
-      setSubscribed(true);
-      setEmailInput('');
-      setTimeout(() => setSubscribed(false), 5000);
+    const cleanedEmail = emailInput.trim();
+    if (!cleanedEmail || submittingNewsletter) return;
+
+    setSubmittingNewsletter(true);
+    setNewsletterError('');
+    try {
+      const res = await submitEnquiry({
+        name: 'Newsletter Subscriber',
+        email: cleanedEmail,
+        service: 'Newsletter Subscription',
+        subject: 'Footer Newsletter Subscription',
+        message: `Newsletter signup from footer: ${cleanedEmail}`,
+        formSource: 'newsletter',
+      });
+      if (res && res.success) {
+        trackLead('footer_newsletter');
+        setSubscribed(true);
+        setEmailInput('');
+        setTimeout(() => setSubscribed(false), 5000);
+      } else {
+        throw new Error(res?.message || 'Unable to subscribe');
+      }
+    } catch (_) {
+      setNewsletterError('Unable to subscribe right now. Please try again.');
+    } finally {
+      setSubmittingNewsletter(false);
     }
   };
 
@@ -32,8 +56,11 @@ export default function FooterSection({ settings: initialSettings }) {
   const phone2 = settings?.contact?.phones?.[1] || '+91 8848608726';
   const email = settings?.contact?.emails?.[0] || 'contact@miscarchive.com';
   const workingHours = settings?.contact?.workingHours || 'Mon-Sat 9.30am - 6.30pm';
-  const copyright = settings?.copyrightText || 
-    'COPYRIGHT © 2023, MISCARCHIVE | IT SOLUTION | DIGITAL MARKETING AGENCY | AUDIBLES';
+  const currentYear = new Date().getFullYear();
+  const copyright =
+    settings?.copyrightText && !settings.copyrightText.includes('2023')
+      ? settings.copyrightText
+      : `COPYRIGHT © ${currentYear}, MISCARCHIVE | IT SOLUTION | DIGITAL MARKETING AGENCY | AUDIBLES`;
 
   const logoSrc = resolveMediaUrl(settings?.logos?.blackSticky || settings?.logos?.blackNonSticky) || '/assets/images/42.png';
 
@@ -156,7 +183,7 @@ export default function FooterSection({ settings: initialSettings }) {
                 />
               </Link>
               <p className={styles.brandText}>
-                Your trusted digital marketing partner in Trivandrum. We help brands grow with strategy, creativity, and measurable results.
+                Your trusted digital marketing agency in Thiruvananthapuram (Trivandrum). We help brands grow with SEO, strategy, creativity, and measurable ROI.
               </p>
             </div>
 
@@ -264,6 +291,11 @@ export default function FooterSection({ settings: initialSettings }) {
                   ✓ Thank you for subscribing!
                 </p>
               )}
+              {newsletterError && (
+                <p className={styles.newsletterSuccess} style={{ color: '#f87171' }} role="alert">
+                  {newsletterError}
+                </p>
+              )}
             </div>
           </div>
 
@@ -272,7 +304,7 @@ export default function FooterSection({ settings: initialSettings }) {
             <div className={styles.bottomFlex}>
               <p className={styles.copyrightText}>{copyright}</p>
               <div className={styles.legalLinks}>
-                <Link href="/terms-and-conditions">Privacy Policy</Link>
+                <Link href="/privacy-policy">Privacy Policy</Link>
                 <span className={styles.legalSep} aria-hidden="true">|</span>
                 <Link href="/terms-and-conditions">Terms & Conditions</Link>
               </div>
@@ -280,45 +312,6 @@ export default function FooterSection({ settings: initialSettings }) {
           </div>
         </div>
       </section>
-
-      {/* =========================================
-          PRESERVED LEGACY SCRIPTS & GTM
-          ========================================= */}
-      <Script src="/assets/js/jquery.min.js" strategy="beforeInteractive" />
-      <Script src="/assets/js/bootstrap.min.js" strategy="beforeInteractive" />
-      <Script strategy="lazyOnload">{`
-        (function($) {
-          $(window).on('load', function(){
-            $(".loading .table .inner").addClass("fade");
-            $('.loading').delay(2000).addClass("fade-out");
-          });
-        })(jQuery);
-      `}</Script>
-
-      {[
-        'jquery.form.js',
-        'jquery.validate.min.js',
-        'contact-form.js',
-        'waypoints.min.js',
-        'jquery.counterup.min.js',
-        'isotope.min.js',
-        'masonry.js',
-        'wow.js',
-        'owl.carousel.js',
-        'jquery.stellar.js',
-        'jquery.fancybox.js',
-        'jquery.themepunch.tools.min.js',
-        'jquery.themepunch.revolution.min.js',
-        'settings.js',
-        'scripts.js',
-      ].map((file, index) => (
-        <Script
-          key={index}
-          src={`/assets/js/${file}`}
-          strategy="lazyOnload"
-          type="text/javascript"
-        />
-      ))}
 
       {/* Google Tag Manager (noscript) */}
       <noscript>

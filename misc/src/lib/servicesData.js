@@ -9,11 +9,11 @@ export const fallbackServicesCatalog = [
     badge: 'DIGITAL GROWTH',
     taglineLines: ['Strategy-Led.', 'People-Focused.', 'Results-Driven.'],
     shortDescription:
-      'Digital marketing works best when it feels natural, not forced. At MiscArchive, we help businesses in Trivandrum, Kerala, and beyond grow their online presence and capture qualified leads.',
+      'Digital marketing works best when it feels natural, not forced. At MiscArchive in Thiruvananthapuram (Trivandrum), Kerala, we help businesses grow their search visibility and capture qualified leads.',
     fullDescriptionHtml: `
       <div class="service-rich-body">
         <h3>Strategy-Led. People-Focused. Results-Driven.</h3>
-        <p>Digital marketing works best when it feels natural not forced. At MiscArchive, we help businesses in Trivandrum, Kerala, and beyond build sustainable digital visibility that converts visitors into loyal brand advocates.</p>
+        <p>Digital marketing works best when it feels natural, not forced. At MiscArchive, we help businesses in Thiruvananthapuram (Trivandrum), Kerala, and beyond build sustainable SEO, AEO, and social visibility that converts visitors into loyal brand advocates.</p>
         
         <h4>Our Strategic Approach</h4>
         <ul>
@@ -65,7 +65,7 @@ export const fallbackServicesCatalog = [
       titleHighlight: 'Approach',
       taglineLines: ['Strategy-Led. People-Focused.', 'Results-Driven.'],
       subtitle:
-        'Digital marketing works best when it feels natural not forced. At MiscArchive, we help businesses in Trivandrum, Kerala, and beyond grow their online presence.',
+        'Digital marketing works best when it feels natural, not forced. At MiscArchive, we help businesses in Thiruvananthapuram (Trivandrum), Kerala, and beyond grow their online presence.',
       steps: [
         {
           step: '01',
@@ -75,7 +75,7 @@ export const fallbackServicesCatalog = [
         {
           step: '02',
           title: 'Location Strategy',
-          description: 'Strategies tailored for your local and regional market.',
+          description: 'Strategies tailored for your Thiruvananthapuram, Kerala, and global market.',
         },
         {
           step: '03',
@@ -87,7 +87,7 @@ export const fallbackServicesCatalog = [
     whyPartner: {
       title: 'Why Partner With Us',
       points: [
-        'Trivandrum-based core engineering and creative team.',
+        'Thiruvananthapuram-based core marketing, SEO, and creative team.',
         'Transparent communication and sprint-based reporting.',
         'Dedicated account managers and post-launch support.',
       ],

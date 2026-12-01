@@ -25,15 +25,17 @@ async function fetchFromCms(endpoint, options = {}) {
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 6000);
 
-    const res = await fetch(url, {
-      cache: 'no-store',
+    const fetchOptions = {
+      ...(options.cache ? {} : { next: { revalidate: 60 } }),
       ...options,
       signal: controller.signal,
       headers: {
         'Accept': 'application/json',
         ...(options.headers || {}),
       },
-    });
+    };
+
+    const res = await fetch(url, fetchOptions);
     clearTimeout(timeout);
 
     if (!res.ok) {

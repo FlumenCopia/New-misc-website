@@ -140,6 +140,7 @@ export const EnquiriesPage: React.FC = () => {
             <option value="contact_page">Contact Page Leads</option>
             <option value="modal_sidebar">Header / Sidebar Leads</option>
             <option value="neyyattinkara">Neyyattinkara Hub Leads</option>
+            <option value="newsletter">Newsletter Subscribers</option>
           </select>
         </div>
       </div>

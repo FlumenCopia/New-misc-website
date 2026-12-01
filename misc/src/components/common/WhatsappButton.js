@@ -1,6 +1,7 @@
 'use client';
 import React, { useEffect, useState } from 'react';
 import { getSettings } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 
 const WhatsAppButton = ({ phoneNumber }) => {
   const [number, setNumber] = useState(phoneNumber || "918848608726");
@@ -23,6 +24,7 @@ const WhatsAppButton = ({ phoneNumber }) => {
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Chat with us on WhatsApp"
+      onClick={() => trackLead('whatsapp_button')}
       style={{
         position: "fixed",
         zIndex: "9999",

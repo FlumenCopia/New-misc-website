@@ -4,25 +4,15 @@ import Header from "@/components/common/Header";
 import FooterSection from "@/components/common/Footer";
 import Blogtitle from '@/components/blog/Blogtitle';
 import CommonBlogTemplate from '@/components/blog/CommonBlogTemplate';
+import JsonLd from '@/components/common/JsonLd';
 import { getBlogBySlug, getSettings, getServices } from '@/lib/api';
+import { buildBlogPageMetadata, getBreadcrumbSchema, getBlogPostingSchema } from '@/lib/seo';
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const slug = resolvedParams?.slug;
   const blog = await getBlogBySlug(slug);
-
-  if (!blog) {
-    return {
-      title: 'Blog Article | Miscarchive',
-      description: 'Explore the latest insights on digital marketing, SEO, and web development from Miscarchive.',
-    };
-  }
-
-  return {
-    title: `${blog.seoTitle || blog.title} | Miscarchive`,
-    description: blog.seoDescription || blog.excerpt || blog.shortDescription,
-    keywords: blog.seoKeywords && Array.isArray(blog.seoKeywords) ? blog.seoKeywords.join(', ') : blog.category,
-  };
+  return buildBlogPageMetadata(blog, slug);
 }
 
 export default async function DynamicBlogPage({ params }) {
@@ -38,8 +28,12 @@ export default async function DynamicBlogPage({ params }) {
     notFound();
   }
 
+  const pageUrl = `/blog/${blog.slug || slug}`;
+
   return (
     <div>
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: blog.title, url: pageUrl }])} />
+      <JsonLd data={getBlogPostingSchema({ title: blog.title, description: blog.seoDescription || blog.excerpt || blog.shortDescription, url: pageUrl, image: blog.featuredImage || blog.image, publishDate: blog.publishDate || blog.createdAt, author: blog.author, category: blog.category })} />
       <Header settings={settings} services={services} />
       <Blogtitle title={blog.title} />
       <CommonBlogTemplate slug={slug} initialBlog={blog} />

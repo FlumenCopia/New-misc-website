@@ -7,19 +7,20 @@ import styles from './Aboutus.module.css';
 
 export default function AboutSection({
   tag = 'ABOUT US',
-  title = 'What makes us a team?',
-  highlightWord = 'team?',
+  title = 'Digital Marketing in Thiruvananthapuram',
+  highlightWord = 'Thiruvananthapuram',
+  headingTag = 'h2',
   paragraphs,
   showButton = true,
   buttonLink = '/about',
   buttonText = 'READ MORE',
 }) {
-  // Default paragraph preserved 100% word-for-word
   const defaultParagraphs = [
-    `We specialise in creating custom marketing solutions for brands and businesses in India and throughout the world. By skilfully fusing the 3 C’s of marketing—Customer, Company, Competitor—with the influence of the web, social media marketing, and mobile technology, our team enables our clients to realise their full potential.`,
+    `As a results-focused digital marketing agency in Thiruvananthapuram (Trivandrum), Kerala, we craft custom SEO, social media marketing, Google Ads, and web development solutions for growing brands. By blending the 3 C’s of marketing—Customer, Company, Competitor—with modern search, AI visibility, and performance strategy, we help businesses in Kerala and worldwide realize their full digital potential.`,
   ];
 
   const contentParagraphs = paragraphs && paragraphs.length > 0 ? paragraphs : defaultParagraphs;
+  const HeadingTag = headingTag === 'h1' ? 'h1' : 'h2';
 
   return (
     <section className={styles.aboutSection} id="about-us">
@@ -81,13 +82,8 @@ export default function AboutSection({
 
           {/* Right Column: Editorial Copy & Call to Action */}
           <div className={styles.contentCol}>
-            {/* Hidden SEO Heading (Preserved Intact) */}
-            <h1 style={{ display: 'none' }}>
-              <b>Digital Marketing Company in Trivandrum</b>
-            </h1>
-
             {/* Dynamic Headline with Highlight Word */}
-            <h2 className={styles.heading}>
+            <HeadingTag className={styles.heading}>
               {highlightWord && title.includes(highlightWord) ? (
                 <>
                   {title.replace(highlightWord, '').trim()}{' '}
@@ -105,7 +101,7 @@ export default function AboutSection({
               ) : (
                 title
               )}
-            </h2>
+            </HeadingTag>
 
             {/* Preserved Editorial Copy */}
             {contentParagraphs.map((para, idx) => (
