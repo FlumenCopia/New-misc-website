@@ -62,7 +62,7 @@ Finally, Google Ads is highly scalable. You can easily increase or decrease your
               <div className="content-box">
                 <h3>Discover how we can assist you!</h3>
                 <p>We are delighted to hear from you and are excited to learn more about your project...</p>
-                <Link href="#" legacyBehavior><a className="btn btn-primary">Get In Touch</a></Link>
+                <Link href="/contact" className="btn btn-primary">Get In Touch</Link>
               </div>
             </div>
           </div>

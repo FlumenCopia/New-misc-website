@@ -4,14 +4,15 @@ import FooterSection from "@/components/common/Footer";
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
 import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Web Development Company in Thiruvananthapuram & Trivandrum | MiscArchive',
+  title: 'Website & Mobile App Development Company in Thiruvananthapuram, Kerala | MiscArchive',
   description:
-    'Looking for a custom web development company in Thiruvananthapuram (Trivandrum)? MiscArchive builds fast, SEO-optimized Next.js websites, e-commerce stores & web apps.',
+    'Build high-speed websites and Android/iOS mobile apps with MiscArchive in Thiruvananthapuram (Trivandrum)—serving Technopark, Kazhakootam, Kerala & India with Next.js, React Native, Flutter & E-commerce development.',
   path: '/services/web-development',
-  keywords: 'Web Development Company Thiruvananthapuram, Website Design Trivandrum, Next.js Agency Kerala',
+  keywords:
+    'website development company in trivandrum, web development thiruvananthapuram, mobile app development company in thiruvananthapuram, android ios app development kerala india, Next.js React Native Flutter agency',
 });
 
 export default async function WebDevelopmentPage() {
@@ -19,10 +20,13 @@ export default async function WebDevelopmentPage() {
 
   return (
     <div>
-      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Web Development', url: '/services/web-development' }])} />
-      <JsonLd data={getServiceSchema({ name: 'Web Development Services in Thiruvananthapuram', description: metadata.description, url: '/services/web-development', serviceType: 'Web Development' })} />
+      <JsonLd data={getWebPageSchema({ title: metadata.title, description: metadata.description, url: '/services/web-development' })} />
+      <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Web & Mobile App Development', url: '/services/web-development' }])} />
+      <JsonLd data={getServiceSchema({ name: 'Website & Mobile App Development in Thiruvananthapuram, Kerala & India', description: metadata.description, url: '/services/web-development', serviceType: 'Web and Mobile App Development' })} />
       <Header />
-      <CommonServiceTemplate service={service} slug="web-development" />
+      <main>
+        <CommonServiceTemplate service={service} slug="web-development" />
+      </main>
       <FooterSection />
     </div>
   );

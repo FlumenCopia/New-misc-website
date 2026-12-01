@@ -138,7 +138,7 @@ For a trustworthy, creative, and ROI-driven Digital Marketing company in Trivand
                 <p>
                   We are delighted to hear from you and are excited to learn more about your project or business...
                 </p>
-                <Link href="#" className="hamburger-menu">Get In Touch</Link>
+                <Link href="/contact" className="hamburger-menu">Get In Touch</Link>
               </div>
             </div>
           </div>

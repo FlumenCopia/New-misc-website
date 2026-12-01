@@ -100,27 +100,19 @@ export default function Sidebar({ isOpen, onClose }) {
       }
       throw new Error(res?.message || "Submission failed");
     } catch (cmsErr) {
-      // Seamless fallback to Google Apps Script endpoint
+      // Server-side fallback relay
       try {
-        const scriptParams = new URLSearchParams();
-        scriptParams.append("name", payload.name);
-        scriptParams.append("email", payload.email);
-        scriptParams.append("phone", payload.phone);
-        scriptParams.append("service", payload.service);
-        scriptParams.append("message", payload.message);
+        const relayRes = await fetch("/api/enquiry-fallback", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(payload),
+        });
+        const relayJson = await relayRes.json();
+        if (!relayRes.ok || !relayJson.success) {
+          throw new Error("Relay failed");
+        }
 
-        await fetch(
-          "https://script.google.com/macros/s/AKfycbxLw60yrM_9HtfrIsIJLyKTBD5FGKZ9UWUrPDe_FIquLZ3f8_hoQA_qm2RJnIRs2kub/exec",
-          {
-            method: "POST",
-            mode: "no-cors",
-            headers: {
-              "Content-Type": "application/x-www-form-urlencoded",
-            },
-            body: scriptParams.toString(),
-          }
-        );
-
+        trackLead("sidebar_enquiry_fallback", payload.service);
         setStatus({
           type: "success",
           message:
@@ -330,9 +322,12 @@ export default function Sidebar({ isOpen, onClose }) {
 
               {/* Name */}
               <div className={styles.fieldGroup}>
+                <label htmlFor="sidebar-name" className="sr-only">Your Name</label>
                 <input
+                  id="sidebar-name"
                   type="text"
                   name="name"
+                  aria-label="Your Name"
                   value={formData.name}
                   onChange={handleChange}
                   className={styles.input}
@@ -343,9 +338,12 @@ export default function Sidebar({ isOpen, onClose }) {
 
               {/* Email */}
               <div className={styles.fieldGroup}>
+                <label htmlFor="sidebar-email" className="sr-only">Email Address</label>
                 <input
+                  id="sidebar-email"
                   type="email"
                   name="email"
+                  aria-label="Email Address"
                   value={formData.email}
                   onChange={handleChange}
                   className={styles.input}
@@ -356,9 +354,12 @@ export default function Sidebar({ isOpen, onClose }) {
 
               {/* Phone */}
               <div className={styles.fieldGroup}>
+                <label htmlFor="sidebar-phone" className="sr-only">Phone Number</label>
                 <input
+                  id="sidebar-phone"
                   type="tel"
                   name="phone"
+                  aria-label="Phone Number"
                   value={formData.phone}
                   onChange={handleChange}
                   className={styles.input}
@@ -369,9 +370,12 @@ export default function Sidebar({ isOpen, onClose }) {
 
               {/* Service Select */}
               <div className={styles.fieldGroup}>
+                <label htmlFor="sidebar-service" className="sr-only">Select Service</label>
                 <div className={styles.selectWrapper}>
                   <select
+                    id="sidebar-service"
                     name="service"
+                    aria-label="Select Service"
                     value={formData.service}
                     onChange={handleChange}
                     className={styles.select}
@@ -381,7 +385,9 @@ export default function Sidebar({ isOpen, onClose }) {
                       Select Service *
                     </option>
                     <option value="Digital Marketing">Digital Marketing</option>
+                    <option value="Web & Mobile App Development">Web & Mobile App Development</option>
                     <option value="Web Development">Web Development</option>
+                    <option value="Mobile App Development">Mobile App Development</option>
                     <option value="Graphic Designing">Graphic Designing</option>
                     <option value="Search Engine Optimization (SEO)">
                       Search Engine Optimization (SEO)
@@ -393,9 +399,6 @@ export default function Sidebar({ isOpen, onClose }) {
                       Search Engine Marketing (SEM)
                     </option>
                     <option value="Email Marketing">Email Marketing</option>
-                    <option value="Application Development">
-                      Application Development
-                    </option>
                     <option value="Brand Building">Brand Building</option>
                     <option value="Misc Audible">Misc Audible</option>
                     <option value="Other Services">Other Services</option>
@@ -412,8 +415,11 @@ export default function Sidebar({ isOpen, onClose }) {
 
               {/* Message */}
               <div className={styles.fieldGroup}>
+                <label htmlFor="sidebar-message" className="sr-only">Your Message</label>
                 <textarea
+                  id="sidebar-message"
                   name="message"
+                  aria-label="Your Message"
                   value={formData.message}
                   onChange={handleChange}
                   className={styles.textarea}

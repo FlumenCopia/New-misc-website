@@ -64,21 +64,19 @@ export default function ContactContent({ initialSettings = null }) {
       }
       throw new Error(res?.message || 'Submission error');
     } catch (err) {
-      // Fallback submission to Google Apps Script
+      // Server-side fallback relay
       try {
-        const scriptData = new URLSearchParams();
-        Object.keys(payload).forEach((key) => scriptData.append(key, payload[key]));
+        const relayRes = await fetch('/api/enquiry-fallback', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const relayJson = await relayRes.json();
+        if (!relayRes.ok || !relayJson.success) {
+          throw new Error('Relay failed');
+        }
 
-        await fetch(
-          'https://script.google.com/macros/s/AKfycbxLw60yrM_9HtfrIsIJLyKTBD5FGKZ9UWUrPDe_FIquLZ3f8_hoQA_qm2RJnIRs2kub/exec',
-          {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: scriptData.toString(),
-          }
-        );
-
+        trackLead('contact_page_fallback', formData.subject || 'contact_form');
         setStatusMessage({
           type: 'success',
           text: 'Thank you! Your message has been sent successfully. Our team will get back to you shortly.',
@@ -139,11 +137,13 @@ export default function ContactContent({ initialSettings = null }) {
                 {/* Row 1: Your Name & E-mail Address */}
                 <div className={styles.formRow}>
                   <div className={styles.formGroup}>
+                    <label htmlFor="name" className="sr-only">Your name</label>
                     <input
                       type="text"
                       name="name"
                       id="name"
                       placeholder="Your name"
+                      aria-label="Your name"
                       className={styles.formInput}
                       value={formData.name}
                       onChange={handleChange}
@@ -151,11 +151,13 @@ export default function ContactContent({ initialSettings = null }) {
                     />
                   </div>
                   <div className={styles.formGroup}>
+                    <label htmlFor="email" className="sr-only">Email address</label>
                     <input
                       type="email"
                       name="email"
                       id="email"
                       placeholder="E-mail address"
+                      aria-label="Email address"
                       className={styles.formInput}
                       value={formData.email}
                       onChange={handleChange}
@@ -167,22 +169,26 @@ export default function ContactContent({ initialSettings = null }) {
                 {/* Row 2: Phone number & Subject */}
                 <div className={styles.formRow}>
                   <div className={styles.formGroup}>
+                    <label htmlFor="phone" className="sr-only">Phone number</label>
                     <input
                       type="tel"
                       name="phone"
                       id="phone"
                       placeholder="Phone number"
+                      aria-label="Phone number"
                       className={styles.formInput}
                       value={formData.phone}
                       onChange={handleChange}
                     />
                   </div>
                   <div className={styles.formGroup}>
+                    <label htmlFor="subject" className="sr-only">Subject</label>
                     <input
                       type="text"
                       name="subject"
                       id="subject"
                       placeholder="Subject"
+                      aria-label="Subject"
                       className={styles.formInput}
                       value={formData.subject}
                       onChange={handleChange}
@@ -193,10 +199,12 @@ export default function ContactContent({ initialSettings = null }) {
 
                 {/* Row 3: Textarea for Message */}
                 <div className={`${styles.formGroup} ${styles.textareaGroup}`}>
+                  <label htmlFor="message" className="sr-only">Your message</label>
                   <textarea
                     name="message"
                     id="message"
                     placeholder="Your message"
+                    aria-label="Your message"
                     className={styles.formTextarea}
                     rows={5}
                     value={formData.message}

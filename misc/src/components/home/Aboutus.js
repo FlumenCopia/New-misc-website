@@ -16,7 +16,7 @@ export default function AboutSection({
   buttonText = 'READ MORE',
 }) {
   const defaultParagraphs = [
-    `As a results-focused digital marketing agency in Thiruvananthapuram (Trivandrum), Kerala, we craft custom SEO, social media marketing, Google Ads, and web development solutions for growing brands. By blending the 3 C’s of marketing—Customer, Company, Competitor—with modern search, AI visibility, and performance strategy, we help businesses in Kerala and worldwide realize their full digital potential.`,
+    `As a top-rated digital marketing agency and web & mobile app development company in Thiruvananthapuram (Trivandrum)—serving Kanjirampara, Kazhakootam, Technopark, Kowdiar, Pattom, and Neyyattinkara—MiscArchive partners with ambitious brands across Kerala and India. By combining the 3 C’s of marketing (Customer, Company, Competitor) with technical SEO, AEO, Google Ads, social media marketing, Next.js web platforms, and Android/iOS mobile apps, we drive measurable digital growth.`,
   ];
 
   const contentParagraphs = paragraphs && paragraphs.length > 0 ? paragraphs : defaultParagraphs;

@@ -8,14 +8,14 @@ import AboutBanner from '@/components/about/AboutBanner';
 import LogosSection from '@/components/home/Logo';
 import JsonLd from '@/components/common/JsonLd';
 import { getClientLogos, getServices, getSettings, getTeamMembers } from "@/lib/api";
-import { buildMetadata, getBreadcrumbSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'About MiscArchive | Digital Marketing & IT Agency in Thiruvananthapuram',
+  title: 'About MiscArchive | Digital Marketing, Web & Mobile App Agency in Thiruvananthapuram',
   description:
-    'Meet the leadership and digital team behind MiscArchive in Kanjirampara, Thiruvananthapuram (Trivandrum), Kerala—specialists in SEO, SMM, Google Ads, and custom web development.',
+    'Meet the leadership, SEO strategists, and engineering team behind MiscArchive in Kanjirampara, Thiruvananthapuram (Trivandrum)—serving Kerala and India with digital marketing, websites & mobile apps.',
   path: '/about',
-  keywords: 'About MiscArchive, Digital Marketing Team Thiruvananthapuram, Trivandrum Marketing Agency',
+  keywords: 'About MiscArchive, Digital Marketing Team Thiruvananthapuram, Web & Mobile App Agency Kerala India',
 });
 
 export default async function page() {
@@ -28,6 +28,7 @@ export default async function page() {
 
   return (
     <div>
+        <JsonLd data={getWebPageSchema({ title: metadata.title, description: metadata.description, url: '/about', type: 'AboutPage' })} />
         <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'About Us', url: '/about' }])} />
         <Header settings={initialSettings} services={initialServices} />
         <AboutBanner />

@@ -4,40 +4,29 @@ import FooterSection from "@/components/common/Footer";
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
 import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getFaqSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Digital Marketing Agency in Thiruvananthapuram & Trivandrum | MiscArchive',
+  title: 'Best Digital Marketing Agency in Thiruvananthapuram, Kerala & India | MiscArchive',
   description:
-    'Partner with MiscArchive—a results-driven digital marketing agency in Thiruvananthapuram (Trivandrum) offering SEO, AEO, Google Ads (SEM), social media marketing & email growth.',
+    'Partner with MiscArchive—a full-service digital marketing agency in Thiruvananthapuram (Trivandrum) serving Technopark, Kazhakootam, Kowdiar, Neyyattinkara, Kerala & India with SEO, AEO, Google Ads & SMM.',
   path: '/services/digital-marketing',
   keywords:
-    'best digital marketing agency in thiruvananthapuram, digital marketing company in trivandrum, SEO thiruvananthapuram, performance marketing kerala, MiscArchive',
+    'best digital marketing agency in thiruvananthapuram, digital marketing company in trivandrum, digital marketing agency in kerala, digital marketing agency india, SEO AEO SMM Google Ads, MiscArchive',
 });
-
-const dmFaqs = [
-  {
-    question: 'Why choose MiscArchive for digital marketing in Thiruvananthapuram?',
-    answer:
-      'MiscArchive combines local market expertise in Thiruvananthapuram (Trivandrum) with full-funnel execution across technical SEO, Answer Engine Optimization (AEO), Google Ads, Meta Ads, and conversion-focused web design.',
-  },
-  {
-    question: 'What digital marketing services are included in your packages?',
-    answer:
-      'Our core offerings include Search Engine Optimization (SEO), Search Engine Marketing (SEM / Google Ads), Social Media Marketing (SMM), Email Marketing Automation, Analytics Attribution, and Landing Page Optimization.',
-  },
-];
 
 export default async function DigitalMarketingPage() {
   const service = await getUnifiedService('digital-marketing');
 
   return (
     <div>
+      <JsonLd data={getWebPageSchema({ title: metadata.title, description: metadata.description, url: '/services/digital-marketing' })} />
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Digital Marketing', url: '/services/digital-marketing' }])} />
-      <JsonLd data={getServiceSchema({ name: 'Digital Marketing Services in Thiruvananthapuram', description: metadata.description, url: '/services/digital-marketing', serviceType: 'Digital Marketing Agency' })} />
-      <JsonLd data={getFaqSchema(dmFaqs)} />
+      <JsonLd data={getServiceSchema({ name: 'Digital Marketing Services in Thiruvananthapuram, Kerala & India', description: metadata.description, url: '/services/digital-marketing', serviceType: 'Digital Marketing Agency' })} />
       <Header />
-      <CommonServiceTemplate service={service} slug="digital-marketing" />
+      <main>
+        <CommonServiceTemplate service={service} slug="digital-marketing" />
+      </main>
       <FooterSection />
     </div>
   );

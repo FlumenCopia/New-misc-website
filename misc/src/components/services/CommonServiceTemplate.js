@@ -204,9 +204,9 @@ export default function CommonServiceTemplate({
             <div className={styles.stratLeftCol}>
               {/* Card 1: Why Partner With Us - Clean text panel */}
               <div className={styles.whyPartnerCard}>
-                <h3 className={styles.whyPartnerTitle}>
+                <h2 className={styles.whyPartnerTitle}>
                   {whyPartner?.title || 'Why Partner With Us'}
-                </h3>
+                </h2>
 
                 <div className={styles.whyPartnerList}>
                   {(whyPartner?.points || [
@@ -224,11 +224,11 @@ export default function CommonServiceTemplate({
 
               {/* Card 2: Simple, light-background contact block */}
               <div className={styles.contactBlock}>
-                <h3 className={styles.contactBlockTitle}>
+                <h2 className={styles.contactBlockTitle}>
                   {uniqueRequirement?.title && !uniqueRequirement.title.includes('unique\nrequirement')
                     ? uniqueRequirement.title
                     : 'Have a project in mind?'}
-                </h3>
+                </h2>
 
                 <p className={styles.contactBlockDesc}>
                   {uniqueRequirement?.subtitle ||
@@ -293,7 +293,7 @@ export default function CommonServiceTemplate({
                     },
                   ]).map((stepItem, idx) => (
                     <div key={`strat-step-${idx}`} className={styles.stratStepCol}>
-                      <h4 className={styles.stratStepTitle}>{stepItem.title}</h4>
+                      <h3 className={styles.stratStepTitle}>{stepItem.title}</h3>
                       <p className={styles.stratStepDesc}>{stepItem.description}</p>
                     </div>
                   ))}
@@ -306,10 +306,10 @@ export default function CommonServiceTemplate({
               {/* Block 2: OUR SERVICES (Clean editorial service list) */}
               <div className={styles.stratServicesBlock}>
                 {/* Headline: Our Web Development Services */}
-                <h3 className={styles.stratServicesTitle}>
+                <h2 className={styles.stratServicesTitle}>
                   Our {title}{' '}
                   <span className={styles.stratGoldenText}>Services</span>
-                </h3>
+                </h2>
 
                 {/* Subtitle */}
                 <p className={styles.stratServicesSubtitle}>
@@ -349,7 +349,7 @@ export default function CommonServiceTemplate({
                       >
                         <div className={styles.editorialServiceContent}>
                           <div className={styles.editorialServiceNameRow}>
-                            <h4 className={styles.editorialServiceName}>{srv.title}</h4>
+                            <h3 className={styles.editorialServiceName}>{srv.title}</h3>
                             <span className={styles.editorialServiceArrow} aria-hidden="true">→</span>
                           </div>
                           <p className={styles.editorialServiceDesc}>{srv.description}</p>

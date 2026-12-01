@@ -31,6 +31,9 @@ export default function ServicesSection({
   });
 
   useEffect(() => {
+    if (initialServices && Array.isArray(initialServices) && initialServices.length > 0) {
+      return;
+    }
     getServices(true)
       .then((data) => {
         if (data && Array.isArray(data) && data.length > 0) {
@@ -38,7 +41,7 @@ export default function ServicesSection({
         }
       })
       .catch(() => {});
-  }, [limit]);
+  }, [limit, initialServices]);
 
   return (
     <section className={styles.servicesSection} id="services">
@@ -70,8 +73,12 @@ export default function ServicesSection({
                 <div className={styles.imageWrapper}>
                   <img
                     src={service.image}
-                    alt={service.title}
+                    alt={`${service.title} — MiscArchive Thiruvananthapuram`}
                     className={styles.cardImage}
+                    width={420}
+                    height={280}
+                    loading="lazy"
+                    decoding="async"
                   />
                   <span className={styles.numberWatermark}>{service.num}</span>
                 </div>

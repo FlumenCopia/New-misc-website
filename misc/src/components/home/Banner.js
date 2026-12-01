@@ -27,8 +27,11 @@ export default function Banner({ initialBanners }) {
   const bannerRef = useRef(null);
   const router = useRouter();
 
-  // Fetch / sync banners from CMS API dynamically without artificial limits
+  // Fetch / sync banners only if initialBanners wasn't populated by SSR
   useEffect(() => {
+    if (initialBanners && Array.isArray(initialBanners) && initialBanners.length > 0) {
+      return;
+    }
     getBanners()
       .then((data) => {
         if (data && Array.isArray(data) && data.length > 0) {
@@ -47,7 +50,7 @@ export default function Banner({ initialBanners }) {
         }
       })
       .catch(() => {});
-  }, []);
+  }, [initialBanners]);
 
   useEffect(() => {
     const checkScreen = () => setIsMobile(window.innerWidth <= 580);
@@ -117,6 +120,13 @@ export default function Banner({ initialBanners }) {
               backgroundImage: `url("${bgImg}")`,
             }}
             onClick={() => slide.path && router.push(slide.path)}
+            onKeyDown={(e) => {
+              if (slide.path && (e.key === 'Enter' || e.key === ' ')) {
+                e.preventDefault();
+                router.push(slide.path);
+              }
+            }}
+            tabIndex={slide.path ? 0 : undefined}
             role="button"
             aria-label={slide.description || 'MiscArchive Digital Marketing Agency in Thiruvananthapuram'}
           />

@@ -4,14 +4,15 @@ import FooterSection from "@/components/common/Footer";
 import ServicesPage from '@/components/services/ServicesPage';
 import JsonLd from '@/components/common/JsonLd';
 import { getServices, getServiceBySlug, getSettings } from '@/lib/api';
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Digital Marketing, SEO & Web Development Services in Thiruvananthapuram | MiscArchive',
+  title: 'Digital Marketing, SEO, Web & Mobile App Development Services in Thiruvananthapuram, Kerala | MiscArchive',
   description:
-    'Explore MiscArchive services in Thiruvananthapuram (Trivandrum): SEO, Google Ads (SEM), social media marketing, custom web development, graphic design & audio production.',
+    'Explore MiscArchive services across Thiruvananthapuram (Trivandrum), Kerala, and India: SEO, Google Ads (SEM), SMM, custom Next.js websites, Android & iOS mobile apps, and branding.',
   path: '/services',
-  keywords: 'Digital Marketing Services Thiruvananthapuram, SEO Services Trivandrum, Web Development Kerala',
+  keywords:
+    'Digital Marketing Services Thiruvananthapuram, SEO Company Trivandrum, Web & Mobile App Development Kerala India, Branding Agency',
 });
 
 export default async function page() {
@@ -23,8 +24,9 @@ export default async function page() {
 
   return (
     <div>
+      <JsonLd data={getWebPageSchema({ title: metadata.title, description: metadata.description, url: '/services' })} />
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }])} />
-      <JsonLd data={getServiceSchema({ name: 'Digital Marketing & IT Solutions', description: 'End-to-end digital marketing, SEO, web engineering, and branding in Thiruvananthapuram.', url: '/services', serviceType: 'Digital Marketing Services' })} />
+      <JsonLd data={getServiceSchema({ name: 'Digital Marketing, Web & Mobile App Development', description: metadata.description, url: '/services', serviceType: 'Digital Marketing and Software Development' })} />
       <Header settings={settings} services={services} />
       <ServicesPage initialServices={services} initialMainService={mainService} />
       <FooterSection settings={settings} />

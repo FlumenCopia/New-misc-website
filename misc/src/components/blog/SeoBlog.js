@@ -54,7 +54,7 @@ export default function SeoBlog() {
                 <p>
                   We are delighted to hear from you and are excited to learn more about your project or business...
                 </p>
-                <Link href="#" className="btn btn-primary mt-3">Get In Touch</Link>
+                <Link href="/contact" className="btn btn-primary mt-3">Get In Touch</Link>
               </div>
             </div>
           </div>

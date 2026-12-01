@@ -1,24 +1,25 @@
-# MiscArchive — Digital Marketing, SEO, Web Engineering & Creative Agency
+# MiscArchive — Digital Marketing, SEO, Web & Mobile App Development Agency
 
-> MiscArchive is a full-service digital marketing, search engine optimization (SEO), Answer Engine Optimization (AEO), performance marketing, web development, branding, and audio production agency headquartered in Thiruvananthapuram (Trivandrum), Kerala, India.
+> MiscArchive is a full-service digital marketing agency, search engine optimization (SEO) company, Answer Engine Optimization (AEO) specialist, and custom web & mobile app development company headquartered in Thiruvananthapuram (Trivandrum), serving clients across Kerala and India.
 
 ## Agency Details
 - **Official Name:** MiscArchive
 - **Website:** https://miscarchive.com/
 - **Headquarters:** Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030, India
-- **Regional Hub:** Neyyattinkara, South Thiruvananthapuram, Kerala
+- **Thiruvananthapuram Coverage:** Kanjirampara, Kazhakootam, Technopark, Kowdiar, Pattom, Kesavadasapuram, Vazhuthacaud, Vellayambalam, Sasthamangalam, Neyyattinkara, Nedumangad, Attingal, Balaramapuram, Nemom, Vizhinjam
+- **Regional Reach:** Thiruvananthapuram (Trivandrum) → Kerala → India & Global
 - **Phone:** +91 8907634900, +91 8848608726
 - **Email:** contact@miscarchive.com
 - **Business Hours:** Monday–Saturday, 9:30 AM – 6:30 PM IST
 
 ## Core Services
-- [Digital Marketing Agency in Thiruvananthapuram](https://miscarchive.com/services/digital-marketing): Full-funnel digital marketing strategy, campaign analytics, and ROI-driven brand growth.
-- [Search Engine Optimization (SEO) & AEO](https://miscarchive.com/services/digital-marketing/seo): Technical SEO, local SEO in Thiruvananthapuram, Google Business Profile optimization, schema markup, and AI search optimization.
+- [Digital Marketing Agency in Thiruvananthapuram & Kerala](https://miscarchive.com/services/digital-marketing): Full-funnel digital marketing strategy, campaign analytics, and ROI-driven growth across Thiruvananthapuram, Kerala, and India.
+- [Search Engine Optimization (SEO) & AEO Company](https://miscarchive.com/services/digital-marketing/seo): Technical SEO, local SEO in Thiruvananthapuram/Trivandrum, schema markup, and AI search optimization.
 - [Search Engine Marketing (SEM / Google Ads)](https://miscarchive.com/services/digital-marketing/sem): High-ROI Google Search Ads, Display, and PPC lead generation.
 - [Social Media Marketing (SMM)](https://miscarchive.com/services/digital-marketing/smm): Instagram, Facebook, LinkedIn, and Meta Ads growth and community engagement.
 - [Email Marketing & Automation](https://miscarchive.com/services/digital-marketing/email): Automated drip sequences, customer retention, and lifecycle campaigns.
-- [Web Development](https://miscarchive.com/services/web-development): Custom Next.js websites, responsive corporate portals, and high-converting e-commerce applications.
-- [Graphic Designing & Branding](https://miscarchive.com/services/graphic-designing): Brand identity, logos, packaging, and digital creatives.
+- [Web & Mobile App Development](https://miscarchive.com/services/web-development): Custom Next.js websites, e-commerce portals, Android & iOS mobile apps (React Native / Flutter), and cloud-scalable web software.
+- [Graphic Designing & Branding](https://miscarchive.com/services/graphic-designing): Brand identity, logos, packaging, UI/UX, and digital campaign creatives.
 - [Misc Audible](https://miscarchive.com/services/miscaudibles): Podcast production, audiobook narration, sound design, and sonic branding.
 
 ## Key Pages
@@ -26,6 +27,6 @@
 - [About Us](https://miscarchive.com/about)
 - [Services Overview](https://miscarchive.com/services)
 - [Neyyattinkara Division](https://miscarchive.com/Neyyattinkara)
-- [Digital Marketing & SEO Blog](https://miscarchive.com/blog)
+- [Digital Marketing, SEO & Tech Blog](https://miscarchive.com/blog)
 - [Careers](https://miscarchive.com/career)
 - [Contact Us](https://miscarchive.com/contact)

@@ -76,7 +76,7 @@ const Rpablog = () => {
                   Use the form below to send us a message. We aim to respond quickly. Let us know how we can assist you in achieving your business goals.
                 </p>
                 <p>Thank you for considering our services. We look forward to hearing from you soon!</p>
-                <Link href="#" className="btn btn-outline-light mt-3">Get In Touch</Link>
+                <Link href="/contact" className="btn btn-outline-light mt-3">Get In Touch</Link>
               </div>
             </div>
           </div>

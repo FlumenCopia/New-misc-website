@@ -184,64 +184,64 @@ export const fallbackServicesCatalog = [
     isActive: true,
   },
   {
-    title: 'Web Development',
+    title: 'Web & Mobile App Development',
     slug: 'web-development',
     route: '/services/web-development',
     iconImage: '/assets/images/services/service-card-03.webp',
-    badge: 'ENGINEERING & UI/UX',
-    taglineLines: ['Websites That Look Good', 'and Work Better.', 'Built to Scale.'],
+    badge: 'WEB & MOBILE ENGINEERING',
+    taglineLines: ['Websites & Mobile Apps', 'Engineered to Perform.', 'Built to Scale.'],
     shortDescription:
-      'Websites that look good and work better. We build ultra-fast, responsive, and conversion-optimized websites engineered for seamless user experiences and rock-solid scalability.',
+      'MiscArchive builds ultra-fast websites, custom web platforms, and native/cross-platform Android & iOS mobile apps for startups and enterprises across Thiruvananthapuram (Trivandrum), Kerala, and India.',
     fullDescriptionHtml: `
       <div class="service-rich-body">
-        <h3>Websites That Look Good and Work Better</h3>
-        <p>A website is often the first interaction someone has with your brand. We design and develop websites that are not only visually appealing, but also functional, fast, and easy to navigate on every screen size.</p>
+        <h3>Web &amp; Mobile App Development Built for Growth</h3>
+        <p>Your website and mobile application are the core digital storefronts of your business. Serving businesses across Technopark, Kazhakootam, Kowdiar, Neyyattinkara, wider Thiruvananthapuram, Kerala, and India, we engineer digital products that look distinctive, load in milliseconds, and convert visitors seamlessly across desktop, Android, and iOS.</p>
         
-        <h4>Engineering Excellence</h4>
+        <h4>Full-Stack Web &amp; Mobile Engineering</h4>
         <ul>
-          <li><strong>High Performance Architecture:</strong> Built on modern frameworks like Next.js and React with sub-second page loads.</li>
-          <li><strong>Mobile-First & Responsive:</strong> Fluid layouts meticulously tuned for smartphones, tablets, and wide desktop displays.</li>
-          <li><strong>SEO & Accessibility Built-In:</strong> Clean semantic HTML, structured schema markup, and WCAG accessibility standards.</li>
+          <li><strong>Next.js &amp; React Web Architecture:</strong> High-speed, SEO-first websites and enterprise portals engineered for sub-second Core Web Vitals.</li>
+          <li><strong>Android &amp; iOS Mobile App Development:</strong> Scalable cross-platform (React Native, Flutter) and native mobile apps designed for smooth everyday use.</li>
+          <li><strong>SEO, AEO &amp; Accessibility Built-In:</strong> Semantic HTML5, valid JSON-LD structured data, and WCAG 2.2 AA accessible interfaces.</li>
         </ul>
 
-        <h4>Full-Stack Capabilities</h4>
-        <p>From bespoke brand showcase websites to dynamic headless CMS platforms and interactive web portals, our engineering team delivers maintainable code that scales with your growth.</p>
+        <h4>Scalable Solutions for Kerala &amp; India</h4>
+        <p>From custom e-commerce stores and SaaS dashboards to customer-facing booking and loyalty mobile applications, our Thiruvananthapuram engineering team ships reliable, maintainable code built to scale.</p>
       </div>
     `,
     features: [
-      'Intuitive UX/UI & Clear Information Architecture',
-      'Mobile-Friendly Ultra-Responsive Layouts',
-      'SEO-Ready Semantic Code & Speed Optimization',
-      'Sub-Second Performance & High Core Web Vitals',
-      'Conversion-Optimized Sales Funnels & CTAs',
-      'Custom Headless CMS & API Integrations',
+      'Custom Next.js Websites & Corporate Portals',
+      'Android & iOS Mobile App Development (React Native / Flutter)',
+      'SEO-Ready Semantic Architecture & Speed Optimization',
+      'Sub-Second Core Web Vitals & Mobile-First UX/UI',
+      'Conversion-Optimized E-Commerce & Payment Integrations',
+      'Headless CMS, Cloud APIs & Maintenance Support',
     ],
     approach: {
       badge: 'OUR APPROACH',
       titleHighlight: 'Approach',
       subtitle:
-        'We follow an engineering-driven, user-first approach to architect and build high-performance websites that convert visitors into customers.',
+        'We follow an engineering-driven, user-first process to architect and launch high-performance web applications and mobile apps across Thiruvananthapuram, Kerala, and India.',
       steps: [
         {
           step: '01',
           title: 'UX Architecture & Planning',
-          description: 'Blueprint intuitive user journeys, wireframes, and responsive layout structures.',
+          description: 'Blueprint intuitive web & mobile app user journeys, wireframes, and scalable system structures.',
         },
         {
           step: '02',
-          title: 'Modern Agile Engineering',
-          description: 'Develop ultra-fast, clean semantic code using modern Next.js and React frameworks.',
+          title: 'Web & Mobile App Engineering',
+          description: 'Build ultra-fast, clean code using Next.js, React, React Native, Flutter, and cloud APIs.',
         },
         {
           step: '03',
-          title: 'Speed & Conversion Tuning',
-          description: 'Rigorous cross-device testing, SEO optimization, and sub-second page performance.',
+          title: 'Speed, SEO & App Store Launch',
+          description: 'Rigorous QA testing, Core Web Vitals tuning, App Store/Play Store readiness, and ongoing support.',
         },
       ],
     },
     uniqueRequirement: {
-      title: 'Have a project in mind?',
-      subtitle: 'Our engineering team is ready to discuss your goals and architect a tailored solution.',
+      title: 'Planning a website or mobile app?',
+      subtitle: 'Our Thiruvananthapuram web and mobile engineering team is ready to architect a custom solution for your business.',
       btnText: 'Talk to Our Team',
       btnRoute: '/contact',
     },
@@ -249,32 +249,32 @@ export const fallbackServicesCatalog = [
       {
         step: '01',
         title: 'Custom Web Applications',
-        description: 'Scalable Next.js and React full-stack solutions.',
+        description: 'Scalable Next.js and React websites built for speed and SEO.',
       },
       {
         step: '02',
-        title: 'E-commerce Portals',
-        description: 'High-conversion stores with seamless checkouts.',
+        title: 'Mobile App Development',
+        description: 'Android & iOS apps built with React Native, Flutter, and modern APIs.',
       },
       {
         step: '03',
-        title: 'UI/UX Design',
-        description: 'User-centered interfaces with fluid animations.',
+        title: 'E-commerce Portals',
+        description: 'High-conversion online stores and mobile shopping experiences.',
       },
       {
         step: '04',
-        title: 'Headless CMS',
-        description: 'Easy content editing with lightning fast loads.',
+        title: 'UI/UX Design & Prototyping',
+        description: 'Mobile-first interfaces crafted for engagement and retention.',
       },
       {
         step: '05',
-        title: 'Speed & Core Vitals',
-        description: 'Sub-second optimization and SEO performance.',
+        title: 'Headless CMS & APIs',
+        description: 'Unified backend content and data APIs for web and mobile apps.',
       },
       {
         step: '06',
         title: 'Cloud & Maintenance',
-        description: 'Proactive updates, security, and monitoring.',
+        description: 'Proactive security updates, performance tuning, and uptime monitoring.',
       },
     ],
     order: 2,

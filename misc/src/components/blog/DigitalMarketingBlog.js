@@ -1,3 +1,4 @@
+import Link from 'next/link';
 // components/DigitalMarketing.js or pages/digital-marketing.js
 
 import React from 'react';
@@ -62,7 +63,7 @@ const DigitalMarketingBlog = () => {
                   Join the ranks of businesses that have experienced unparalleled success with us.
                   Contact us today to embark on your journey to digital greatness.
                 </p>
-                <a href="#" className="hamburger-menu">Get In Touch</a>
+                <Link href="/contact" className="hamburger-menu">Get In Touch</Link>
               </div>
             </div>
           </div>

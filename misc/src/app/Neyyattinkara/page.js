@@ -9,18 +9,18 @@ import ProcessSection from '@/components/Neyyattinkara/ProcessSection';
 import WorkWith from '@/components/Neyyattinkara/WorkWith';
 import JsonLd from '@/components/common/JsonLd';
 import { getSettings, getPageBySlug } from "@/lib/api";
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export async function generateMetadata() {
   const page = await getPageBySlug('neyyattinkara');
   return buildMetadata({
-    title: page?.metaTitle || 'Digital Marketing & Creative Agency in Neyyattinkara, Thiruvananthapuram | MiscArchive',
+    title: page?.metaTitle || 'Digital Marketing, Web & Mobile App Agency in Neyyattinkara, Thiruvananthapuram | MiscArchive',
     description:
       page?.metaDescription ||
-      'Looking for the top digital marketing agency in Neyyattinkara, Thiruvananthapuram? MiscArchive provides expert SEO, branding, web development, social media, and creative production.',
+      'Looking for the top digital marketing, SEO, web & mobile app development agency in Neyyattinkara, Thiruvananthapuram? Serving Balaramapuram, Poovar, Parassala, Nedumangad & South Kerala.',
     path: '/Neyyattinkara',
     keywords:
-      'Digital Marketing Neyyattinkara, SEO Neyyattinkara, Digital Marketing South Thiruvananthapuram, Web Development Kerala',
+      'Digital Marketing Neyyattinkara, SEO Neyyattinkara, Web & Mobile App Development South Thiruvananthapuram, Balaramapuram Poovar Parassala Nedumangad Kerala',
   });
 }
 
@@ -55,6 +55,7 @@ export default async function NeyyattinkaraPage() {
 
   return (
     <div>
+      <JsonLd data={getWebPageSchema({ title: pageData?.metaTitle || 'Digital Marketing Agency in Neyyattinkara, Thiruvananthapuram', description: pageData?.metaDescription || 'Local SEO, social media marketing, web & mobile app development serving Neyyattinkara and South Thiruvananthapuram.', url: '/Neyyattinkara' })} />
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Neyyattinkara Hub', url: '/Neyyattinkara' }])} />
       <JsonLd data={getServiceSchema({ name: 'Digital Marketing & Creative Services in Neyyattinkara, Thiruvananthapuram', description: 'Local SEO, social media marketing, branding, and web development serving Neyyattinkara and South Thiruvananthapuram.', url: '/Neyyattinkara', serviceType: 'Digital Marketing Agency' })} />
       <Header settings={settings} />

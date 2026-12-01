@@ -1,5 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
-
 /* ==========================================================================
    SECTION 1: DIGITAL MARKETING IS CRUCIAL FOR MANY REASONS (3-COLUMN x 2-ROW)
    ========================================================================== */
@@ -11,7 +9,7 @@
   overflow: hidden;
   padding: 100px 0 110px 0;
   color: #111827;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-family: var(--font-jakarta), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 .container {

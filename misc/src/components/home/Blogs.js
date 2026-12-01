@@ -31,6 +31,9 @@ export default function BlogSection({ initialBlogs }) {
   });
 
   useEffect(() => {
+    if (initialBlogs && Array.isArray(initialBlogs) && initialBlogs.length > 0) {
+      return;
+    }
     getBlogs({ limit: 6 })
       .then((data) => {
         if (data && Array.isArray(data) && data.length > 0) {
@@ -38,7 +41,7 @@ export default function BlogSection({ initialBlogs }) {
         }
       })
       .catch(() => {});
-  }, []);
+  }, [initialBlogs]);
 
   if (blogs.length === 0) {
     return null;
@@ -64,7 +67,15 @@ export default function BlogSection({ initialBlogs }) {
             <article key={blog.id} className={styles.card}>
               <div className={styles.imageWrapper}>
                 <Link href={blog.link}>
-                  <img src={blog.image} alt={blog.title} className={styles.cardImage} />
+                  <img
+                    src={blog.image}
+                    alt={blog.title}
+                    className={styles.cardImage}
+                    width={420}
+                    height={260}
+                    loading="lazy"
+                    decoding="async"
+                  />
                 </Link>
                 <span className={styles.categoryBadge}>{blog.category}</span>
               </div>

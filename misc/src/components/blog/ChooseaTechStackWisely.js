@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import React from 'react'
 
 const ChooseaTechStackWisely = () => {
@@ -206,7 +207,7 @@ const ChooseaTechStackWisely = () => {
                                     Please send us a message using the form. We respond quickly and are ready to help you achieve
                                     your goals.
                                 </p>
-                                <Link href="#" className="hamburger-menu">Get In Touch</Link>  
+                                <Link href="/contact" className="hamburger-menu">Get In Touch</Link>  
 
                             </div>
                         </div>

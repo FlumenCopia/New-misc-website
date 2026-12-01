@@ -62,7 +62,9 @@ export default function LogosSection({ initialLogos }) {
                 <img
                   src={src}
                   alt={alt}
-                  loading="eager"
+                  width={150}
+                  height={64}
+                  loading="lazy"
                   decoding="async"
                   className={styles.logoImage}
                 />

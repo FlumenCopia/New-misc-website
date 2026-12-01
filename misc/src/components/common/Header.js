@@ -56,8 +56,11 @@ export default function Header({ settings: initialSettings, services: initialSer
     }
   }, [initialSettings]);
 
-  // Dynamically fetch all active services from CMS so any newly added services immediately show up
+  // Fetch active services client-side only if not provided by SSR
   useEffect(() => {
+    if (initialServices && Array.isArray(initialServices) && initialServices.length > 0) {
+      return;
+    }
     getServices(true)
       .then((cmsServices) => {
         if (cmsServices && Array.isArray(cmsServices) && cmsServices.length > 0) {
@@ -74,7 +77,7 @@ export default function Header({ settings: initialSettings, services: initialSer
         }
       })
       .catch(() => {});
-  }, []);
+  }, [initialServices]);
 
   const lastScrollY = useRef(0);
   const lastTime = useRef(Date.now());
@@ -193,18 +196,18 @@ export default function Header({ settings: initialSettings, services: initialSer
               </ul>
 
               <div className="navbar-right">
-                <a
-                  href="#"
+                <button
+                  type="button"
                   className="enquiry-btn"
-                  onClick={(e) => {
-                    e.preventDefault();
+                  style={{ cursor: 'pointer' }}
+                  onClick={() => {
                     setSidebarOpen(true);
                     setMenuOpen(false);
                   }}
                 >
-                  <i className="fa-regular fa-paper-plane"></i>
+                  <i className="fa-regular fa-paper-plane" aria-hidden="true"></i>
                   ENQUIRY
-                </a>
+                </button>
               </div>
             </div>
           </div>

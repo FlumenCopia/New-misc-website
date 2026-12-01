@@ -3,6 +3,24 @@ export const SITE_NAME = 'MiscArchive';
 export const DEFAULT_OG_IMAGE = `${SITE_URL}/assets/images/MISC-BANNER.jpg`;
 export const DEFAULT_LOGO_URL = `${SITE_URL}/assets/images/logo22.png`;
 
+export const TVM_LOCAL_AREAS = [
+  'Kanjirampara',
+  'Kazhakootam',
+  'Technopark',
+  'Kowdiar',
+  'Pattom',
+  'Kesavadasapuram',
+  'Vazhuthacaud',
+  'Vellayambalam',
+  'Sasthamangalam',
+  'Neyyattinkara',
+  'Nedumangad',
+  'Attingal',
+  'Balaramapuram',
+  'Nemom',
+  'Vizhinjam',
+];
+
 /**
  * Ensures any relative or absolute image path resolves to an absolute HTTPS URL for OpenGraph/Schema.
  */
@@ -118,6 +136,19 @@ export function getGlobalSchemas(settings = null) {
         email,
         telephone: phones[0],
         sameAs,
+        knowsAbout: [
+          'Digital Marketing',
+          'Search Engine Optimization (SEO)',
+          'Answer Engine Optimization (AEO)',
+          'Generative Engine Optimization (GEO)',
+          'Social Media Marketing (SMM)',
+          'Search Engine Marketing (SEM)',
+          'Web Development',
+          'Mobile App Development',
+          'Android & iOS App Development',
+          'Graphic Design & Branding',
+          'Audio Production',
+        ],
         contactPoint: [
           {
             '@type': 'ContactPoint',
@@ -132,7 +163,7 @@ export function getGlobalSchemas(settings = null) {
       {
         '@type': ['ProfessionalService', 'LocalBusiness'],
         '@id': `${SITE_URL}/#localbusiness`,
-        name: 'MiscArchive — Digital Marketing Agency in Thiruvananthapuram',
+        name: 'MiscArchive — Digital Marketing, Web & Mobile App Development Agency in Thiruvananthapuram',
         image: DEFAULT_OG_IMAGE,
         url: SITE_URL,
         telephone: phones[0],
@@ -154,7 +185,7 @@ export function getGlobalSchemas(settings = null) {
         areaServed: [
           { '@type': 'City', name: 'Thiruvananthapuram' },
           { '@type': 'City', name: 'Trivandrum' },
-          { '@type': 'City', name: 'Neyyattinkara' },
+          ...TVM_LOCAL_AREAS.map((area) => ({ '@type': 'Place', name: `${area}, Thiruvananthapuram` })),
           { '@type': 'State', name: 'Kerala' },
           { '@type': 'Country', name: 'India' },
         ],
@@ -170,13 +201,13 @@ export function getGlobalSchemas(settings = null) {
         parentOrganization: { '@id': `${SITE_URL}/#organization` },
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
-          name: 'Digital Marketing & IT Services',
+          name: 'Digital Marketing, Web & Mobile App Development Services',
           itemListElement: [
             {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Digital Marketing in Thiruvananthapuram',
+                name: 'Digital Marketing Agency in Thiruvananthapuram, Kerala & India',
                 url: `${SITE_URL}/services/digital-marketing`,
               },
             },
@@ -184,7 +215,7 @@ export function getGlobalSchemas(settings = null) {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Search Engine Optimization (SEO)',
+                name: 'Search Engine Optimization (SEO) & AEO Services',
                 url: `${SITE_URL}/services/digital-marketing/seo`,
               },
             },
@@ -208,7 +239,7 @@ export function getGlobalSchemas(settings = null) {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Web Development Services',
+                name: 'Website & Mobile App Development (Android, iOS, Next.js)',
                 url: `${SITE_URL}/services/web-development`,
               },
             },
@@ -218,6 +249,14 @@ export function getGlobalSchemas(settings = null) {
                 '@type': 'Service',
                 name: 'Graphic Designing & Branding',
                 url: `${SITE_URL}/services/graphic-designing`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Audio Production & Sonic Branding (Misc Audible)',
+                url: `${SITE_URL}/services/miscaudibles`,
               },
             },
           ],
@@ -232,6 +271,21 @@ export function getGlobalSchemas(settings = null) {
         inLanguage: 'en-IN',
       },
     ],
+  };
+}
+
+export function getWebPageSchema({ title, description, url = '/', type = 'WebPage' }) {
+  const fullUrl = url.startsWith('http') ? url : `${SITE_URL}${url === '/' ? '' : url}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': type,
+    '@id': `${fullUrl}#webpage`,
+    url: fullUrl,
+    name: title,
+    description,
+    isPartOf: { '@id': `${SITE_URL}/#website` },
+    about: { '@id': `${SITE_URL}/#localbusiness` },
+    inLanguage: 'en-IN',
   };
 }
 
@@ -262,23 +316,8 @@ export function getServiceSchema({ name, description, url, serviceType }) {
       { '@type': 'City', name: 'Thiruvananthapuram' },
       { '@type': 'City', name: 'Trivandrum' },
       { '@type': 'State', name: 'Kerala' },
+      { '@type': 'Country', name: 'India' },
     ],
-  };
-}
-
-export function getFaqSchema(faqs = []) {
-  if (!faqs || faqs.length === 0) return null;
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqs.map((f) => ({
-      '@type': 'Question',
-      name: f.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: f.answer,
-      },
-    })),
   };
 }
 
@@ -298,6 +337,9 @@ export function getBlogPostingSchema({
       isoDate = parsed.toISOString();
     }
   }
+  const fullUrl = url.startsWith('http') ? url : `${SITE_URL}${url}`;
+  const isIndividual = author && !/team|miscarchive|misc archive/i.test(author);
+
   return {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -306,17 +348,24 @@ export function getBlogPostingSchema({
     image: [toAbsoluteUrl(image)],
     datePublished: isoDate,
     dateModified: isoDate,
-    author: {
-      '@type': 'Organization',
-      name: author || 'MiscArchive Team',
-      url: SITE_URL,
-    },
+    author: isIndividual
+      ? {
+          '@type': 'Person',
+          name: author,
+          worksFor: { '@id': `${SITE_URL}/#organization` },
+        }
+      : {
+          '@type': 'Organization',
+          name: author || 'MiscArchive Team',
+          url: SITE_URL,
+        },
     publisher: { '@id': `${SITE_URL}/#organization` },
     mainEntityOfPage: {
       '@type': 'WebPage',
-      '@id': url.startsWith('http') ? url : `${SITE_URL}${url}`,
+      '@id': `${fullUrl}#webpage`,
     },
     articleSection: category,
+    inLanguage: 'en-IN',
   };
 }
 
@@ -333,11 +382,11 @@ export function buildBlogPageMetadata(blog, slug, defaultTitle = '') {
     blog?.seoDescription ||
     blog?.excerpt ||
     blog?.shortDescription ||
-    `Read ${resolvedTitle} — practical digital marketing, SEO, web development, and growth insights from MiscArchive Thiruvananthapuram.`;
+    `Read ${resolvedTitle} — digital marketing, SEO, web & mobile app development insights from MiscArchive Thiruvananthapuram, Kerala.`;
   const keywords =
     blog?.seoKeywords && Array.isArray(blog.seoKeywords) && blog.seoKeywords.length > 0
       ? blog.seoKeywords.join(', ')
-      : `${resolvedTitle}, ${blog?.category || 'Digital Marketing'}, MiscArchive, Thiruvananthapuram`;
+      : `${resolvedTitle}, ${blog?.category || 'Digital Marketing'}, MiscArchive, Thiruvananthapuram, Kerala, India`;
 
   return buildMetadata({
     title: `${resolvedTitle} | MiscArchive`,

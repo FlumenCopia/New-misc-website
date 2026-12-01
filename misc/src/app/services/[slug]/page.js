@@ -5,7 +5,7 @@ import FooterSection from '@/components/common/Footer';
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
 import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema } from '@/lib/seo';
+import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -14,14 +14,14 @@ export async function generateMetadata({ params }) {
 
   if (!service) {
     return buildMetadata({
-      title: 'Our Services | MiscArchive Thiruvananthapuram',
-      description: 'Explore tailored digital marketing, engineering, and design services from MiscArchive.',
+      title: 'Our Services | MiscArchive Thiruvananthapuram, Kerala',
+      description: 'Explore tailored digital marketing, SEO, web & mobile app development, and design services from MiscArchive.',
       path: `/services/${slug || ''}`,
     });
   }
 
   return buildMetadata({
-    title: `${service.title} in Thiruvananthapuram | MiscArchive Services`,
+    title: `${service.title} in Thiruvananthapuram, Kerala | MiscArchive Services`,
     description: service.shortDescription,
     path: service.route || `/services/${slug}`,
     keywords: service.features ? service.features.join(', ') : service.title,
@@ -41,6 +41,7 @@ export default async function ServiceDynamicPage({ params }) {
 
   return (
     <div>
+      <JsonLd data={getWebPageSchema({ title: `${service.title} | MiscArchive`, description: service.shortDescription, url: pageUrl })} />
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: service.title, url: pageUrl }])} />
       <JsonLd data={getServiceSchema({ name: service.title, description: service.shortDescription, url: pageUrl, serviceType: service.title })} />
       <Header />

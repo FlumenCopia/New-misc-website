@@ -100,8 +100,12 @@ const ServicesPage = ({ initialServices, initialMainService }) => {
                   <div className={styles.imageWrapper}>
                     <img
                       src={service.image}
-                      alt={service.title}
+                      alt={`${service.title} — MiscArchive Thiruvananthapuram`}
                       className={styles.cardImage}
+                      width={420}
+                      height={280}
+                      loading="lazy"
+                      decoding="async"
                     />
                     <span className={styles.numberWatermark}>{service.num}</span>
                   </div>

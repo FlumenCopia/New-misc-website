@@ -1,3 +1,4 @@
+import Link from 'next/link';
 // components/DigitalMarketing.js or pages/digital-marketing.js
 
 import React from 'react';
@@ -163,7 +164,7 @@ credibility, visibility, and organic traffic.
                                     Please send us a message using the form. We respond quickly and are ready to help you achieve
                                     your goals.
                                 </p>
-                                {/* <Link href="#" className="hamburger-menu">Get In Touch</Link> */}
+                                {/* <Link href="/contact" className="hamburger-menu">Get In Touch</Link> */}
                             </div>
                         </div>
                     </div>

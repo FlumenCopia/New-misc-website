@@ -53,7 +53,7 @@ export default function Neyyattinkaratemplate({ heroHeading, heroSubheading }) {
           </div>
 
           <div className={styles.panelStatement}>
-            <h3 className={styles.panelTitle}>Neyyattinkara Office</h3>
+            <h2 className={styles.panelTitle}>Neyyattinkara Office</h2>
             <p className={styles.panelDescription}>
               Direct on-ground access to agency-grade creative strategy, performance marketing, and digital engineering.
             </p>

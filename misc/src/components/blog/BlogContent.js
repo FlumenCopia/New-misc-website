@@ -3,6 +3,7 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import Link from 'next/link';
 import { getBlogs, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { trackLead } from '@/lib/analytics';
 import styles from './BlogContent.module.css';
 
 export default function BlogContent({ initialBlogs }) {
@@ -126,22 +127,30 @@ export default function BlogContent({ initialBlogs }) {
 
   const handleNewsletterSubmit = async (e) => {
     e.preventDefault();
-    if (!newsletterEmail) return;
+    const cleanedEmail = newsletterEmail.trim();
+    if (!cleanedEmail) return;
 
     setNewsletterLoading(true);
     setNewsletterStatus(null);
 
     try {
-      await submitEnquiry({
-        email: newsletterEmail,
-        formSource: 'blog_listing_footer_newsletter',
+      const res = await submitEnquiry({
+        name: 'Journal Newsletter Subscriber',
+        email: cleanedEmail,
+        service: 'Journal Newsletter Subscription',
         subject: 'Journal Newsletter Subscription',
+        message: 'Subscribed via Blog Journal page newsletter form',
+        formSource: 'newsletter',
       });
-      setNewsletterStatus('success');
-      setNewsletterEmail('');
+      if (res && res.success) {
+        trackLead('blog_listing_newsletter');
+        setNewsletterStatus('success');
+        setNewsletterEmail('');
+      } else {
+        throw new Error(res?.message || 'Subscription failed');
+      }
     } catch (err) {
-      setNewsletterStatus('success');
-      setNewsletterEmail('');
+      setNewsletterStatus('error');
     } finally {
       setNewsletterLoading(false);
     }
@@ -313,9 +322,12 @@ export default function BlogContent({ initialBlogs }) {
 
             <form onSubmit={handleNewsletterSubmit} className={styles.newsletterForm}>
               <div className={styles.formInputGroup}>
+                <label htmlFor="journal-newsletter-email" className="sr-only">Email address</label>
                 <input
+                  id="journal-newsletter-email"
                   type="email"
                   placeholder="Enter your email address"
+                  aria-label="Email address for newsletter"
                   className={styles.formInput}
                   value={newsletterEmail}
                   onChange={(e) => setNewsletterEmail(e.target.value)}
@@ -333,6 +345,11 @@ export default function BlogContent({ initialBlogs }) {
               {newsletterStatus === 'success' && (
                 <div className={styles.newsletterSuccessNotice} role="status">
                   ✓ You are subscribed to the journal. Thank you!
+                </div>
+              )}
+              {newsletterStatus === 'error' && (
+                <div className={styles.newsletterSuccessNotice} style={{ color: '#dc2626' }} role="alert">
+                  Unable to subscribe right now. Please try again.
                 </div>
               )}
             </form>

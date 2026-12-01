@@ -5,6 +5,8 @@ import { SITE_URL } from '@/lib/seo';
 
 export const revalidate = 3600;
 
+const BUILD_DATE = new Date('2026-12-01T00:00:00Z');
+
 function getStaticBlogSlugs() {
   try {
     const blogDir = path.join(process.cwd(), 'src', 'app', 'blog');
@@ -19,8 +21,6 @@ function getStaticBlogSlugs() {
 }
 
 export default async function sitemap() {
-  const now = new Date();
-
   const coreRoutes = [
     { path: '/', priority: 1.0, changeFrequency: 'weekly' },
     { path: '/services/digital-marketing', priority: 0.95, changeFrequency: 'weekly' },
@@ -29,7 +29,7 @@ export default async function sitemap() {
     { path: '/services/digital-marketing/smm', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/services/digital-marketing/email', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/services', priority: 0.9, changeFrequency: 'weekly' },
-    { path: '/services/web-development', priority: 0.85, changeFrequency: 'monthly' },
+    { path: '/services/web-development', priority: 0.9, changeFrequency: 'weekly' },
     { path: '/services/graphic-designing', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/services/miscaudibles', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/Neyyattinkara', priority: 0.85, changeFrequency: 'weekly' },
@@ -47,26 +47,24 @@ export default async function sitemap() {
     const fullUrl = r.path === '/' ? `${SITE_URL}/` : `${SITE_URL}${r.path}`;
     urlMap.set(fullUrl, {
       url: fullUrl,
-      lastModified: now,
+      lastModified: BUILD_DATE,
       changeFrequency: r.changeFrequency,
       priority: r.priority,
     });
   }
 
-  // Add all static blog directory routes
   for (const slug of getStaticBlogSlugs()) {
     const fullUrl = `${SITE_URL}/blog/${encodeURIComponent(slug).replace(/%26/g, '&')}`;
     if (!urlMap.has(fullUrl)) {
       urlMap.set(fullUrl, {
         url: fullUrl,
-        lastModified: now,
+        lastModified: BUILD_DATE,
         changeFrequency: 'monthly',
         priority: 0.65,
       });
     }
   }
 
-  // Merge active CMS services & published blogs dynamically
   try {
     const [cmsServices, cmsBlogs] = await Promise.all([
       getServices(true),
@@ -81,7 +79,7 @@ export default async function sitemap() {
         if (!urlMap.has(fullUrl) && !route.startsWith('http')) {
           urlMap.set(fullUrl, {
             url: fullUrl,
-            lastModified: s.updatedAt ? new Date(s.updatedAt) : now,
+            lastModified: s.updatedAt ? new Date(s.updatedAt) : BUILD_DATE,
             changeFrequency: 'monthly',
             priority: 0.8,
           });
@@ -93,14 +91,13 @@ export default async function sitemap() {
       for (const b of cmsBlogs) {
         if (!b?.slug) continue;
         const fullUrl = `${SITE_URL}/blog/${encodeURIComponent(b.slug)}`;
-        // Avoid case-insensitive duplicates with static blog folders
         const alreadyExists = Array.from(urlMap.keys()).some(
           (k) => k.toLowerCase() === fullUrl.toLowerCase()
         );
         if (!alreadyExists) {
           urlMap.set(fullUrl, {
             url: fullUrl,
-            lastModified: b.updatedAt ? new Date(b.updatedAt) : now,
+            lastModified: b.updatedAt ? new Date(b.updatedAt) : BUILD_DATE,
             changeFrequency: 'monthly',
             priority: 0.7,
           });
@@ -108,7 +105,7 @@ export default async function sitemap() {
       }
     }
   } catch {
-    // Graceful fallback to static entries if CMS API is momentarily unavailable during build
+    // Fallback to static entries when CMS API is unreachable during offline build
   }
 
   return Array.from(urlMap.values());

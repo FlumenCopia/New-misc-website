@@ -79,28 +79,50 @@ a {
   -webkit-tap-highlight-color: transparent;
 }
 
-a:focus,
-a:active,
-a:focus-visible,
-button:focus,
-button:active,
-button:focus-visible {
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+a:focus:not(:focus-visible),
+button:focus:not(:focus-visible) {
   outline: none !important;
   box-shadow: none !important;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 2px solid #f5a623 !important;
+  outline-offset: 2px !important;
+}
+
 .main-navbar a,
 .main-navbar a:hover,
-.main-navbar a:focus,
+.main-navbar a:focus:not(:focus-visible),
 .main-navbar a:active,
-.main-navbar a:focus-visible,
 .main-navbar button,
 .main-navbar button:hover,
-.main-navbar button:focus,
-.main-navbar button:active,
-.main-navbar button:focus-visible {
+.main-navbar button:focus:not(:focus-visible),
+.main-navbar button:active {
   outline: none !important;
   box-shadow: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+.main-navbar a:focus-visible,
+.main-navbar button:focus-visible {
+  outline: 2px solid #f5a623 !important;
+  outline-offset: 2px !important;
   -webkit-tap-highlight-color: transparent !important;
 }
 
