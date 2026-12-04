@@ -18,7 +18,7 @@ const ContentThatConverts = () => {
                   />
                 </figure> */}
 
-                                <h3>Content That Converts: What Actually Works in 2026</h3>
+                                <h2>Content That Converts: What Actually Works in 2026</h2>
                                 <small>january 29, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

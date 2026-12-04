@@ -12,8 +12,8 @@ function LocalGrowthPowerhouses() {
   <div className="row">
     <div className="col-xs-12">
 
-                <h3>How to Turn Short Videos Into Local Growth Powerhouses
-                </h3>
+                <h2>How to Turn Short Videos Into Local Growth Powerhouses
+                </h2>
                 <small>december 28, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 
@@ -38,7 +38,7 @@ function LocalGrowthPowerhouses() {
 
       <hr />
 
-      <h4>Why You Can’t Ignore Short-Form Videos in 2025</h4>
+      <h3>Why You Can’t Ignore Short-Form Videos in 2025</h3>
 
       <p><strong>1. Your Customers Are Watching More Short Videos Than Ever</strong></p>
 
@@ -82,7 +82,7 @@ function LocalGrowthPowerhouses() {
 
       <hr />
 
-      <h4>Top 5 Use Cases That Work Brilliantly for Local Brands</h4>
+      <h3>Top 5 Use Cases That Work Brilliantly for Local Brands</h3>
 
       <p><strong>1. Showcase Your Products in Action</strong></p>
 
@@ -138,7 +138,7 @@ function LocalGrowthPowerhouses() {
 
       <hr />
 
-      <h4>How to Get Started With Short Videos (Without Overthinking It)</h4>
+      <h3>How to Get Started With Short Videos (Without Overthinking It)</h3>
 
       <p><strong>1. Stick to Simple, Snackable Clips</strong></p>
 
@@ -185,7 +185,7 @@ function LocalGrowthPowerhouses() {
 
       <hr />
 
-      <h4>Final Push: Your Brand Deserves to Be Seen</h4>
+      <h3>Final Push: Your Brand Deserves to Be Seen</h3>
 
       <p>Short-form videos aren’t “optional marketing.”</p>
 

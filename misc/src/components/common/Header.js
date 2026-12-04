@@ -30,6 +30,25 @@ function getServiceTitle(service) {
   return title;
 }
 
+const DEFAULT_SERVICES_NAV = [
+  { title: "Digital Marketing", href: "/services/digital-marketing", slug: "digital-marketing" },
+  { title: "Web Development", href: "/services/web-development", slug: "web-development" },
+  { title: "Mobile App Development", href: "/services/mobile-app-development", slug: "mobile-app-development" },
+  { title: "SEO", href: "/services/digital-marketing/seo", slug: "seo" },
+  { title: "Graphic Designing", href: "/services/graphic-designing", slug: "graphic-designing" },
+  { title: "Branding", href: "/services/branding", slug: "branding" },
+  { title: "Misc Audible", href: "/services/miscaudibles", slug: "miscaudibles" },
+  { title: "RPA / AI", href: "/services/rpa-ai", slug: "rpa-ai" },
+  { title: "Neyyattinkara Hub", href: "/Neyyattinkara", slug: "neyyattinkara" },
+];
+
+function appendBranchIfMissing(list) {
+  const hasNeyyattinkara = list.some((s) => s.href === "/Neyyattinkara" || s.slug === "neyyattinkara");
+  return hasNeyyattinkara
+    ? list
+    : [...list, { title: "Neyyattinkara Hub", href: "/Neyyattinkara", slug: "neyyattinkara" }];
+}
+
 export default function Header({ settings: initialSettings, services: initialServices }) {
   const [settings, setSettings] = useState(initialSettings || null);
   const [servicesList, setServicesList] = useState(() => {
@@ -41,9 +60,9 @@ export default function Header({ settings: initialSettings, services: initialSer
           href: getServiceHref(s),
           slug: s.slug,
         }));
-      if (active.length > 0) return active;
+      if (active.length > 0) return appendBranchIfMissing(active);
     }
-    return [];
+    return DEFAULT_SERVICES_NAV;
   });
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -72,7 +91,7 @@ export default function Header({ settings: initialSettings, services: initialSer
               slug: s.slug,
             }));
           if (activeServices.length > 0) {
-            setServicesList(activeServices);
+            setServicesList(appendBranchIfMissing(activeServices));
           }
         }
       })
@@ -125,26 +144,38 @@ export default function Header({ settings: initialSettings, services: initialSer
               <Link href="/" className="navbar-brand">
                 <img
                   src={resolveMediaUrl(settings?.logos?.whiteNonSticky) || "/assets/images/logo2.png"}
-                  alt="Logo White (Non-Sticky)"
+                  alt="MiscArchive Logo"
                   className="logo-ns-white"
+                  width={180}
+                  height={46}
+                  decoding="async"
                 />
 
                 <img
                   src={resolveMediaUrl(settings?.logos?.blackNonSticky) || "/assets/images/42.png"}
-                  alt="Logo Black (Non-Sticky)"
+                  alt="MiscArchive Logo"
                   className="logo-ns-black"
+                  width={180}
+                  height={46}
+                  decoding="async"
                 />
 
                 <img
                   src={resolveMediaUrl(settings?.logos?.whiteSticky) || "/assets/images/logo22.png"}
-                  alt="Logo White (Sticky)"
+                  alt="MiscArchive Logo"
                   className="logo-s-white"
+                  width={180}
+                  height={46}
+                  decoding="async"
                 />
 
                 <img
                   src={resolveMediaUrl(settings?.logos?.blackSticky) || "/assets/images/4.png"}
-                  alt="Logo Black (Sticky)"
+                  alt="MiscArchive Logo"
                   className="logo-s-black"
+                  width={180}
+                  height={46}
+                  decoding="async"
                 />
               </Link>
             </div>
@@ -188,7 +219,7 @@ export default function Header({ settings: initialSettings, services: initialSer
                   </ul>
                 </li>
 
-                <li><Link href={settings?.externalLinks?.audibles || "https://audible.miscarchive.com/"} onClick={() => setMenuOpen(false)}>MISC AUDIBLE</Link></li>
+                <li><Link href="/services/miscaudibles" onClick={() => setMenuOpen(false)}>MISC AUDIBLE</Link></li>
 
                 <li><Link href="/blog" onClick={() => setMenuOpen(false)}>BLOG</Link></li>
                 <li><Link href="/career" onClick={() => setMenuOpen(false)}>CAREERS</Link></li>

@@ -211,7 +211,7 @@
         "Flutter"
       ],
       "order": 7,
-      "isActive": false
+      "isActive": true
     },
     {
       "title": "RPA / AI",
@@ -227,7 +227,7 @@
         "Custom Bots"
       ],
       "order": 8,
-      "isActive": false
+      "isActive": true
     },
     {
       "title": "Property Listing",

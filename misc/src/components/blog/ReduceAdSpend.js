@@ -18,7 +18,7 @@ const ReduceAdSpend = () => {
                   />
                 </figure> */}
 
-                                <h3>How to Reduce Ad Spend While Increasing Conversions in 2026</h3>
+                                <h2>How to Reduce Ad Spend While Increasing Conversions in 2026</h2>
                                 <small>january 21, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

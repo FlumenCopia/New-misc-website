@@ -12,8 +12,8 @@ const BrandTrustMakesAdsWork = () => {
                             <div className="blog-post">
 
 
-                                <h3>How Brand Trust Makes Ads Work
-                                </h3>
+                                <h2>How Brand Trust Makes Ads Work
+                                </h2>
                                 <small>March 1, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl54.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -45,7 +45,7 @@ const BrandTrustMakesAdsWork = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why You Can’t Ignore Trust Anymore</h4>
+                                <h3>Why You Can’t Ignore Trust Anymore</h3>
 
                                 <p>Think about the last time you bought something online from a new brand.
                                      You probably checked the website. Scrolled a bit. Looked for reviews.
@@ -64,7 +64,7 @@ const BrandTrustMakesAdsWork = () => {
 
                                 
 
-                                <h4>5 Ways Performance Marketing Falls Apart Without Trust</h4>
+                                <h3>5 Ways Performance Marketing Falls Apart Without Trust</h3>
 
                                 <p><b>1. Interest Doesn’t Become Action</b></p>
 
@@ -96,7 +96,7 @@ const BrandTrustMakesAdsWork = () => {
                                  <br/>
 
 
-                                 <h4>What Changes When Trust Is Built</h4>
+                                 <h3>What Changes When Trust Is Built</h3>
 
                                 <p>When trust exists, ads feel familiar. Decisions happen faster. People don’t overthink every step.</p>
 
@@ -107,7 +107,7 @@ const BrandTrustMakesAdsWork = () => {
                                 <br/>
 
                               
-                               <h4>How to Start Fixing This</h4>
+                               <h3>How to Start Fixing This</h3>
 
                                <p>Before increasing ad spend, slow down and ask:</p>
                                <p>1.Does my website feel credible within five seconds? <br/>
@@ -189,7 +189,7 @@ const BrandTrustMakesAdsWork = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

@@ -23,7 +23,7 @@ const Inside2026 = () => {
                   />
                 </figure> */}
 
-                                <h3>Inside 2026: The Quiet Role Generative AI Plays in Digital Marketing</h3>
+                                <h2>Inside 2026: The Quiet Role Generative AI Plays in Digital Marketing</h2>
                                 <small>january 09, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                      
 

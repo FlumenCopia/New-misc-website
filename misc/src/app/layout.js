@@ -2,6 +2,7 @@ import WhatsAppButton from "@/components/common/WhatsappButton";
 import ScrollToTopButton from "@/components/common/ScrollToTopButton";
 import JsonLd from "@/components/common/JsonLd";
 import { getGlobalSchemas, SITE_URL, DEFAULT_OG_IMAGE } from "@/lib/seo";
+import { getSettings } from "@/lib/api";
 import { Geist, Geist_Mono, Outfit, Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 
@@ -40,11 +41,11 @@ export const viewport = {
 export const metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Best Digital Marketing, Web & Mobile App Agency in Thiruvananthapuram, Kerala | MiscArchive',
+    default: 'Digital Marketing & App Agency in Trivandrum | MiscArchive',
     template: '%s',
   },
   description:
-    'MiscArchive is a digital marketing agency, SEO company, and web & mobile app development firm in Thiruvananthapuram (Trivandrum), serving businesses across Kerala and India.',
+    'MiscArchive is a digital marketing, SEO, and web & mobile app agency in Kanjirampara, Thiruvananthapuram helping brands across Kerala & India.',
   icons: {
     icon: '/favicon.ico',
     apple: '/assets/images/logo22.png',
@@ -68,7 +69,8 @@ export const metadata = {
   },
 };
 
-export default function RootLayout({ children }) {
+export default async function RootLayout({ children }) {
+  const settings = await getSettings();
   return (
     <html lang="en">
       <head>
@@ -83,7 +85,7 @@ export default function RootLayout({ children }) {
           `}
         </Script>
 
-        <JsonLd data={getGlobalSchemas()} />
+        <JsonLd data={getGlobalSchemas(settings)} />
 
         <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossOrigin="anonymous" />
         <link rel="stylesheet" href="/assets/css/animate.css" />

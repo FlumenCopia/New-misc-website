@@ -14,9 +14,9 @@ const ContentStrategyEngine = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Turn Forums and Communities into Your Best
+                                <h2>How to Turn Forums and Communities into Your Best
                                     Content Strategy Engine
-                                </h3>
+                                </h2>
                                 <small>November 6, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                                 <p>Ever feel like you’re posting great content, but no one’s really listening? You keep
                                     showing up online, trying new ideas, adjusting hashtags, but the engagement still
@@ -32,8 +32,8 @@ const ContentStrategyEngine = () => {
                                     discussions into impactful, significant material.</p>
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Reasons to Pay Attention to Forums
-                                </h4>
+                                <h3>Reasons to Pay Attention to Forums
+                                </h3>
 
                                 <p style={{ textIndent: '-10px', paddingLeft: '30px' }}>
                                     ● Many brands miss the genuine conversation taking place elsewhere because they are too preoccupied with polished facts.
@@ -64,13 +64,13 @@ const ContentStrategyEngine = () => {
                                 <p>Ignoring these discussions will leave you wondering rather than really comprehending,
                                     which is similar to trying to do marketing with noise-cancelling <b><a href='https://twitter.com/misc_archive' style={{ textDecoration: 'underline' }}>headphones..</a></b></p>
 
-                                <h4>Ways to Transform Discussions into Content
-                                </h4>
+                                <h3>Ways to Transform Discussions into Content
+                                </h3>
                                 <p>Good content addresses actual needs rather than merely coming up with creative
                                     concepts. You can locate those needs more quickly with the aid of forums and
                                     communities. Here's how to include them into your plan.</p>
-                                <h4>1. Listen Before You Speak
-                                </h4>
+                                <h3>1. Listen Before You Speak
+                                </h3>
                                 <p>Joining a few vibrant communities in your niche is a good place to start. Pay attention
                                     to the questions that individuals ask and the way they speak.
                                 </p>
@@ -83,8 +83,8 @@ const ContentStrategyEngine = () => {
 
 
 
-                                <h4>2. Recognise Emotions
-                                </h4>
+                                <h3>2. Recognise Emotions
+                                </h3>
 
                                 <p>Every inquiry evokes a feeling, whether it is exhilaration ("This finally worked!"), worry
                                     ("Am I doing this wrong?"), or frustration ("Why can't I get followers?").)</p>
@@ -96,7 +96,7 @@ const ContentStrategyEngine = () => {
                                     authentic</p>
 
 
-                                <h4>3. Test Concepts in Groups</h4>
+                                <h3>3. Test Concepts in Groups</h3>
 
 
                                 <p>Try discussing the topic in a community thread before devoting effort to a lengthy blog
@@ -104,8 +104,8 @@ const ContentStrategyEngine = () => {
                                     you've discovered something worthwhile.In essence, it is free audience research, but
                                     instead of courteous survey responses, it uses candid thoughts.</p>
 
-                                <h4>4. Turn FAQs into Evergreen Content
-                                </h4>
+                                <h3>4. Turn FAQs into Evergreen Content
+                                </h3>
                                 <p>Every popular question in a forum can become evergreen content for your brand.
                                 </p>
                                 <p>Create simple guides, posts, or short-form content around problems that keep coming
@@ -118,8 +118,8 @@ const ContentStrategyEngine = () => {
                                 <p>This way, your audience is literally giving you your next set of content ideas.
                                 </p>
 
-                                <h4>5. Create Your Own Area
-                                </h4>
+                                <h3>5. Create Your Own Area
+                                </h3>
                                 <p>You can create a community instead of just joining one.
                                 </p>
 
@@ -130,16 +130,16 @@ const ContentStrategyEngine = () => {
                                 <p>Don't be too promotional and keep it informal.. When people feel safe to share, your
                                     brand becomes part of their everyday discussion—not just another post in their feed.</p>
 
-                                <h4>Why This Works
-                                </h4>
+                                <h3>Why This Works
+                                </h3>
                                 <p>Because forums and communities remind us what content is truly about people. When
                                     you listen to what they talk about and use that to guide your strategy, your content
                                     becomes less like marketing and more like conversation.</p>
 
                                 <p>That shift builds trust. And trust is what drives real engagement.</p>
 
-                                <h4>Time to Get Started
-                                </h4>
+                                <h3>Time to Get Started
+                                </h3>
 
                                 <p>Here’s something simple you can do right now: join two or three forums in your niche.
                                     Spend a few minutes a day reading what people say, what questions come up again and
@@ -215,7 +215,7 @@ const ContentStrategyEngine = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

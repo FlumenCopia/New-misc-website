@@ -4,6 +4,23 @@ import { useEffect, useRef, useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { getBanners, resolveMediaUrl } from '@/lib/api';
 
+const FALLBACK_BANNERS = [
+  {
+    desktopImg: '/assets/images/Bannermisc.jpg',
+    mobileImg: '/assets/images/MISC-PHONE-BANNER3.jpg',
+    path: '/services/digital-marketing',
+    theme: 'light',
+    description: 'MiscArchive — Digital Marketing, Web & Mobile App Agency in Thiruvananthapuram',
+  },
+  {
+    desktopImg: '/assets/images/flumenxbanner.webp',
+    mobileImg: '/assets/images/flumenx-mobilebanner.webp',
+    path: '/services/web-development',
+    theme: 'dark',
+    description: 'MiscArchive & FlumenX Technology Solutions',
+  },
+];
+
 export default function Banner({ initialBanners }) {
   const [slides, setSlides] = useState(() => {
     if (initialBanners && Array.isArray(initialBanners) && initialBanners.length > 0) {
@@ -18,11 +35,10 @@ export default function Banner({ initialBanners }) {
         }));
       }
     }
-    return [];
+    return FALLBACK_BANNERS;
   });
 
   const [current, setCurrent] = useState(0);
-  const [isMobile, setIsMobile] = useState(false);
   const [inBanner, setInBanner] = useState(true);
   const bannerRef = useRef(null);
   const router = useRouter();
@@ -51,13 +67,6 @@ export default function Banner({ initialBanners }) {
       })
       .catch(() => {});
   }, [initialBanners]);
-
-  useEffect(() => {
-    const checkScreen = () => setIsMobile(window.innerWidth <= 580);
-    checkScreen();
-    window.addEventListener('resize', checkScreen);
-    return () => window.removeEventListener('resize', checkScreen);
-  }, []);
 
   // Dynamic Autoplay timer:
   // - 1st banner (main banner, current === 0): wait 5s (5000ms) before scrolling to 2nd banner
@@ -110,28 +119,53 @@ export default function Banner({ initialBanners }) {
 
   return (
     <div className="banner-carousel" ref={bannerRef}>
-      {slides.map((slide, index) => {
-        const bgImg = isMobile ? (slide.mobileImg || slide.desktopImg) : slide.desktopImg;
-        return (
-          <div
-            key={index}
-            className={`banner-slide ${index === current ? 'active' : ''}`}
+      {slides.map((slide, index) => (
+        <div
+          key={index}
+          className={`banner-slide ${index === current ? 'active' : ''}`}
+          onClick={() => slide.path && router.push(slide.path)}
+          onKeyDown={(e) => {
+            if (slide.path && (e.key === 'Enter' || e.key === ' ')) {
+              e.preventDefault();
+              router.push(slide.path);
+            }
+          }}
+          tabIndex={slide.path ? 0 : undefined}
+          role="button"
+          aria-label={slide.description || 'MiscArchive Digital Marketing Agency in Thiruvananthapuram'}
+        >
+          <picture
             style={{
-              backgroundImage: `url("${bgImg}")`,
+              position: 'absolute',
+              inset: 0,
+              width: '100%',
+              height: '100%',
+              display: 'block',
+              pointerEvents: 'none',
             }}
-            onClick={() => slide.path && router.push(slide.path)}
-            onKeyDown={(e) => {
-              if (slide.path && (e.key === 'Enter' || e.key === ' ')) {
-                e.preventDefault();
-                router.push(slide.path);
-              }
-            }}
-            tabIndex={slide.path ? 0 : undefined}
-            role="button"
-            aria-label={slide.description || 'MiscArchive Digital Marketing Agency in Thiruvananthapuram'}
-          />
-        );
-      })}
+          >
+            {slide.mobileImg && slide.mobileImg !== slide.desktopImg && (
+              <source media="(max-width: 580px)" srcSet={slide.mobileImg} />
+            )}
+            <img
+              src={slide.desktopImg}
+              alt={slide.description || 'MiscArchive Digital Marketing Agency in Thiruvananthapuram'}
+              width={1920}
+              height={820}
+              fetchPriority={index === 0 ? 'high' : 'auto'}
+              loading={index === 0 ? 'eager' : 'lazy'}
+              decoding="async"
+              style={{
+                width: '100%',
+                height: '100%',
+                objectFit: 'cover',
+                objectPosition: 'center center',
+                display: 'block',
+              }}
+            />
+          </picture>
+        </div>
+      ))}
 
       {/* PREV BUTTON */}
       <button

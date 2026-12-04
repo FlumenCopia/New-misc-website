@@ -23,7 +23,7 @@ const HowLinkedIn = () => {
                   />
                 </figure> */}
 
-                                <h3>How LinkedIn Can Help Your Business Grow</h3>
+                                <h2>How LinkedIn Can Help Your Business Grow</h2>
                                 <small>january 05, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                      
 

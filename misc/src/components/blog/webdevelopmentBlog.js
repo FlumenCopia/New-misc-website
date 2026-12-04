@@ -23,7 +23,7 @@ const WebdevelopmentBlog = () => {
                   />
                 </figure> */}
 
-                                <h3>Why web development is essential to your internet presence?</h3>
+                                <h2>Why web development is essential to your internet presence?</h2>
                                 <small>August 23, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>
@@ -35,7 +35,7 @@ const WebdevelopmentBlog = () => {
                                     compelling customer journey.
                                 </p>
 
-                                <h4>Why Web Development Matters ?</h4>
+                                <h3>Why Web Development Matters ?</h3>
                                 <p>
                                     First impressions matter. When a visitor lands on your site, you have just a few seconds to grab
                                     their attention. A well-developed website ensures:
@@ -64,7 +64,7 @@ const WebdevelopmentBlog = () => {
                   />
                 </figure> */}
 
-                                <h4>The Foundation of Brand Identity </h4>
+                                <h3>The Foundation of Brand Identity </h3>
                                 <p>
                                     A potential customer's first encounter with your brand is frequently through your website. Think
                                     of it as your virtual storefront. The functionality, structure, and design all represent the ideals of
@@ -80,7 +80,7 @@ const WebdevelopmentBlog = () => {
 
 
 
-                                <h4>Frontend and Backend – A Balanced Symphony </h4>
+                                <h3>Frontend and Backend – A Balanced Symphony </h3>
                                 <p>
                                     Web development has two primary sides:
 
@@ -109,7 +109,7 @@ const WebdevelopmentBlog = () => {
                                     seamlessly.
                                 </p>
 
-                                <h4>SEO-First Development Approach</h4>
+                                <h3>SEO-First Development Approach</h3>
 
                                 <p>
                                     There is no meaning behind a great website if it does not appear in search results.For this
@@ -132,7 +132,7 @@ const WebdevelopmentBlog = () => {
                                 <p style={{marginTop:'20px'}}>Being an experienced Digital Marketing company in Trivandrum, Misc Archive combines its
                                     marketing insights with technical expertise to build websites that rank well and convert better.
                                 </p>
-                                <h4>Responsive Design is Non-Negotiable</h4>
+                                <h3>Responsive Design is Non-Negotiable</h3>
                                 <p>For online access, more than 70% of people utilize smartphones.Whether on a desktop, tablet,
                                     or mobile device, a responsive website instantly adjusts to the screen size.Google also favors
                                     mobile-friendly websites, boosting your visibility. So if your site isn’t optimized for all devices,
@@ -140,8 +140,8 @@ const WebdevelopmentBlog = () => {
 
                                 <p>Our team makes sure that every project is thoroughly tested on a variety of devices and
                                     browsers to provide a consistent platform experience.</p>
-                                <h4>Web Development and Content Management Systems (CMS)
-                                </h4>
+                                <h3>Web Development and Content Management Systems (CMS)
+                                </h3>
                                 <p>Depending on your business needs, choosing the right CMS can empower your team to
                                     manage and update content without relying on developers every time. Platforms like
                                     WordPress, Webflow, Shopify, and custom-built CMS options offer flexibility and control</p>
@@ -149,8 +149,8 @@ const WebdevelopmentBlog = () => {
                                     blog, an e-commerce store, or a portfolio site, we craft solutions tailored to your
                                     needs—something that distinguishes us as a go-to Digital Marketing company in Trivandrum.
                                 </p>
-                                <h4>Security and Performance
-                                </h4>
+                                <h3>Security and Performance
+                                </h3>
                                 <p>Cybersecurity threats are real. An outdated plugin or a poorly coded backend can make your
                                     website vulnerable to attacks. Our development team implements:
                                 </p>
@@ -167,15 +167,15 @@ const WebdevelopmentBlog = () => {
                                 <p style={{marginTop:'20px'}}>Security fosters trust and is more than just a technical necessity. What about performance? That
 encourages users to return. Conversions can be lost for every second of loading time..</p>
 
-<h4>Integration with Digital Marketing
-</h4>
+<h3>Integration with Digital Marketing
+</h3>
 <p>At the core of any digital marketing strategy is a solid website. Your content strategy, social
 media traffic, and sponsored advertisements all reside there. Your entire marketing campaign
 may be ruined if your website is unresponsive, unclear, or malfunctioning.
 </p>
 <p>That’s why working with a full-service Digital Marketing company in Trivandrum like Misc
 Archive ensures end-to-end alignment between your design, development, and marketing goals.</p>
-<h4>Future-Ready Development: Embracing the Latest Trends</h4>
+<h3>Future-Ready Development: Embracing the Latest Trends</h3>
 <p>Technology evolves rapidly. Progressive Web Apps (PWAs), voice search compatibility,
 AI-driven chatbots, and immersive web experiences using 3D and AR are becoming the norm.
 Future-ready websites aren’t just reactive—they're proactive.
@@ -198,7 +198,7 @@ scalable and adaptable.
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

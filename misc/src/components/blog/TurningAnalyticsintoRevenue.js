@@ -18,7 +18,7 @@ const TurningAnalyticsintoRevenue = () => {
                   />
                 </figure> */}
 
-                                <h3>Data-Driven Marketing: Turning Analytics into Revenue</h3>
+                                <h2>Data-Driven Marketing: Turning Analytics into Revenue</h2>
                                 <small>january 23, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

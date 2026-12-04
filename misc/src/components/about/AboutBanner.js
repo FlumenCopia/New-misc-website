@@ -21,11 +21,11 @@ const AboutBanner = () => {
 
           {/* Heading */}
           <h1 className={styles.title}>
-            ABOUT <span className={styles.highlight}>US</span>
+            ABOUT <span className={styles.highlight}>MISCARCHIVE</span>
           </h1>
 
           {/* Subtitle / Tagline */}
-          <p className={styles.subtitle}>People. Ideas. Digital Growth.</p>
+          <p className={styles.subtitle}>Digital Marketing, Web &amp; Mobile App Team in Thiruvananthapuram.</p>
         </div>
       </div>
     </header>

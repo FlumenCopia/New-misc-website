@@ -11,8 +11,8 @@ const ChooseaTechStackWisely = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Choose the Right Website
-                                </h3>
+                                <h2>How to Choose the Right Website
+                                </h2>
                                 <small>March 16, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl59.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -40,7 +40,7 @@ const ChooseaTechStackWisely = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Choice Has Long-Term Impact</h4>
+                                <h3>Why This Choice Has Long-Term Impact</h3>
 
                                 <p>Your tech stack is the part of your website no one sees, but everyone experiences.
                                      It influences how fast pages load, how stable the site feels, and how confidently you can make changes.
@@ -56,7 +56,7 @@ const ChooseaTechStackWisely = () => {
 
                                     <br />
 
-                                <h4>What Goes Wrong When It’s an Afterthought</h4>
+                                <h3>What Goes Wrong When It’s an Afterthought</h3>
                                 <p>Most tech stack issues don’t appear on day one. They surface over time.
                                      Content updates get postponed because “it’s complicated.” Features feel fragile.
                                      Security updates are delayed because no one wants to break anything.</p>
@@ -69,7 +69,7 @@ const ChooseaTechStackWisely = () => {
  
                                 <br/>
 
-                                <h4>Five Ground Rules for Choosing Well</h4>
+                                <h3>Five Ground Rules for Choosing Well</h3>
 
                                 <p><b>1. Let the Website’s Job Decide</b></p>
 
@@ -103,7 +103,7 @@ const ChooseaTechStackWisely = () => {
                                  <br/>
 
 
-                                 <h4>How to Move Forward Without Getting Technical</h4>
+                                 <h3>How to Move Forward Without Getting Technical</h3>
 
                                 <p>You don’t need to learn frameworks. You need clarity.</p>
                                 <p>Ask:</p>
@@ -200,7 +200,7 @@ const ChooseaTechStackWisely = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

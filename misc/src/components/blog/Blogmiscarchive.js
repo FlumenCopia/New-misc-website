@@ -15,12 +15,12 @@ const Blogmiscarchive = () => {
                             <div className="blog-post">
 
 
-                                <h3>Why Choosing the Right Digital Marketing Company in Trivandrum Matters for Your Business Growth</h3>
+                                <h2>Why Choosing the Right Digital Marketing Company in Trivandrum Matters for Your Business Growth</h2>
                                 <small>September 03, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                                 <p>
                                     In today's digital-first world, businesses cannot afford to ignore the importance of a strong online presence. From local startups to well-established enterprises, every brand is now competing for visibility, engagement, and conversions on digital platforms. But how do you make sure your business stands out in this highly competitive landscape? The answer lies in choosing the right Digital Marketing company in Trivandrum.
                                 </p>
-                                <h4>The Digital Shift in Trivandrum</h4>
+                                <h3>The Digital Shift in Trivandrum</h3>
                                 <p>Kerala's capital city of Trivandrum is becoming a center for innovation and technology.
                                     With the rise of Technopark and the influx of young entrepreneurs, the city has witnessed a surge
                                     in demand for digital marketing services. Businesses here are rapidly realizing that traditional methods of
@@ -29,7 +29,7 @@ const Blogmiscarchive = () => {
                                 </p>
                                 <p>That's where a reputed Digital Marketing company in Trivandrum can play a transformative role.</p>
 
-                                <h4>What Does a Digital Marketing Company Do?</h4>
+                                <h3>What Does a Digital Marketing Company Do?</h3>
                                 <p>A digital marketing company offers a suite of online marketing services aimed at building brand awareness, driving traffic, and converting leads. These services typically include:
                                 </p>
                                 <p><b>Search Engine Optimization (SEO)</b></p>
@@ -41,29 +41,29 @@ const Blogmiscarchive = () => {
                                 <p><b>Online Reputation Management</b></p>
 
                                 <p style={{ marginTop: '5px' }}>When you hire an experienced Digital Marketing company in Trivandrum, you get access to a team of professionals who understand both the local market and the global trends. This is crucial when crafting customized strategies that align with your business goals.</p>
-                                <h4>Why Local Expertise Matters</h4>
+                                <h3>Why Local Expertise Matters</h3>
                                 <p>While digital marketing is a global game, local knowledge is still incredibly valuable. A Digital Marketing company in Trivandrum understands the behavior, preferences, and culture of the regional audience. Because of this, they are able to develop campaigns that more successfully appeal to your target audience.</p>
                                 <p>For example, content crafted in Malayalam or localized campaigns for Onam or other Kerala-specific festivals can significantly boost engagement and sales. This kind of cultural insight cannot be replicated by agencies operating outside the region.
                                 </p>
-                                <h4>Real Results with a Strategic Approach
-                                </h4>
+                                <h3>Real Results with a Strategic Approach
+                                </h3>
                                 <p>One of the biggest mistakes small businesses make is trying to handle digital marketing on their own or hiring freelancers without a cohesive strategy. A professional Digital Marketing company in Trivandrum can help you develop a clear plan, track metrics, and adjust campaigns in real time.
                                 </p>
                                 <p>
                                     Let’s say you’re launching a new product. The agency can coordinate your website content, social media posts, email blasts, and influencer partnerships all under one umbrella strategy. The result? Better brand recall, more clicks, and increased conversions.
 
                                 </p>
-                                <h4>Cost-Effective Marketing That Scales
-                                </h4>
+                                <h3>Cost-Effective Marketing That Scales
+                                </h3>
                                 <p>Compared to traditional media like newspapers, radio, or TV, digital marketing is more affordable and offers measurable results. This is especially beneficial for small businesses and startups in Trivandrum that have limited budgets.
                                 </p>
                                 <p>
                                     A reliable Digital Marketing company in Trivandrum will help you get the best ROI by choosing the most effective channels for your business — whether it’s Google Ads, Facebook campaigns, or organic content marketing. Plus, digital marketing allows you to scale your efforts as your business grows.
 
                                 </p>
-                                <h4>
+                                <h3>
                                     Key Things to Look for in a Digital Marketing Company in Trivandrum
-                                </h4>
+                                </h3>
                                 <p>Selecting the appropriate agency is essential to the success of your brand. Here are a few things to consider:
                                 </p>
                                 <h5>1. Proven Track Record
@@ -92,8 +92,8 @@ const Blogmiscarchive = () => {
                                 </h5>
                                 <p>As mentioned earlier, local understanding makes a big difference. A Trivandrum-based agency will know how to position your brand effectively for regional and national success.
                                 </p>
-                                <h4>Future-Proof Your Business
-                                </h4>
+                                <h3>Future-Proof Your Business
+                                </h3>
                                 <p>With AI, voice search, and ever-changing algorithms, the digital landscape is constantly evolving. Partnering with a forward-thinking Digital Marketing company in Trivandrum ensures that your business stays ahead of trends.
                                 </p>
                                 <p>They’ll help you:
@@ -114,7 +114,7 @@ const Blogmiscarchive = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

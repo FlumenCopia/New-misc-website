@@ -15,7 +15,10 @@ const WhatsAppButton = ({ phoneNumber }) => {
   }, [phoneNumber]);
 
   const whatsappNumber = number.replace(/\D/g, '');
-  const whatsappLink = `https://wa.me/${whatsappNumber}`;
+  const prefill = encodeURIComponent(
+    'Hi MiscArchive, I would like to discuss digital marketing, SEO, or website/app development for my business.'
+  );
+  const whatsappLink = `https://wa.me/${whatsappNumber}?text=${prefill}`;
 
   return (
     <a 

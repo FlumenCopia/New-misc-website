@@ -77,6 +77,10 @@ export default function ServicesNeyyattinkara() {
                   src={service.image}
                   alt={service.title}
                   className={styles.cardImage}
+                  width={420}
+                  height={280}
+                  loading="lazy"
+                  decoding="async"
                 />
                 <span className={styles.numberWatermark}>{service.num}</span>
               </div>

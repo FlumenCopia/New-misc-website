@@ -3385,11 +3385,11 @@ color: #ffffff;
 
   .mobile-nav-close {
     position: absolute;
-    top: 10px;
-    right: 12px;
+    top: 8px;
+    right: 10px;
     z-index: 2;
-    width: 34px;
-    height: 34px;
+    width: 44px;
+    height: 44px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -3539,12 +3539,18 @@ color: #ffffff;
   transform: translateY(0) scale(1);
 }
 
-.scroll-to-top:hover,
-.scroll-to-top:focus {
+.scroll-to-top:hover {
   background: #FFB300;
   transform: translateY(-2px) scale(1.03);
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
-  outline: none;
+}
+
+.scroll-to-top:focus-visible {
+  background: #FFB300;
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.16);
+  outline: 3px solid #171717;
+  outline-offset: 2px;
 }
 
 .scroll-to-top i {

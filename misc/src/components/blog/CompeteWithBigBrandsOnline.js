@@ -18,7 +18,7 @@ const CompeteWithBigBrandsOnline = () => {
                   />
                 </figure> */}
 
-                                <h3>How Local Businesses Can Compete with Big Brands Online</h3>
+                                <h2>How Local Businesses Can Compete with Big Brands Online</h2>
                                 <small>February 3, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

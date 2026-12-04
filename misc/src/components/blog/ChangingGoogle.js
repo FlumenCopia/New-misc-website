@@ -20,7 +20,7 @@ const ChangingGoogle = () => {
                   />
                 </figure> */}
 
-                                <h3>How AI Search Is Changing Google Rankings</h3>
+                                <h2>How AI Search Is Changing Google Rankings</h2>
                                 <small>january 14, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

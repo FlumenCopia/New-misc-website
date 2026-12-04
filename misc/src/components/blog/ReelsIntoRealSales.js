@@ -10,8 +10,8 @@ function ReelsIntoRealSales() {
   <div className="row">
     <div className="col-xs-12">
 
-                <h3>How to Turn Everyday Reels Into Real Sales
-                </h3>
+                <h2>How to Turn Everyday Reels Into Real Sales
+                </h2>
                 <small>december 26, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 
@@ -44,7 +44,7 @@ function ReelsIntoRealSales() {
 
       <hr />
 
-      <h4>Why Your Instagram Reels Need to Sell, Not Just Look Good</h4>
+      <h3>Why Your Instagram Reels Need to Sell, Not Just Look Good</h3>
 
       <p>Your customers aren’t scrolling Instagram just to kill time anymore.</p>
       <p>They scroll → discover → decide → buy.</p>
@@ -67,7 +67,7 @@ function ReelsIntoRealSales() {
 
       <hr />
 
-      <h4>Five Ways to Turn Reels Into a Sales Engine</h4>
+      <h3>Five Ways to Turn Reels Into a Sales Engine</h3>
 
       <p><strong>1. Capture Attention Fast; Really Fast</strong></p>
       <p>People scroll like they’re late for a train.</p>
@@ -112,7 +112,7 @@ function ReelsIntoRealSales() {
 
       <hr />
 
-      <h4>Why Kerala Brands Should Prioritise This Today</h4>
+      <h3>Why Kerala Brands Should Prioritise This Today</h3>
 
       <p>
         If you’re a business in Kerala, especially in competitive pockets like Trivandrum; Instagram isn’t just a social platform anymore.
@@ -142,7 +142,7 @@ function ReelsIntoRealSales() {
 
       <hr />
 
-      <h4>A Simple Starting Plan (No Overthinking Needed)</h4>
+      <h3>A Simple Starting Plan (No Overthinking Needed)</h3>
 
       <p style={{ textIndent: '-10px', paddingLeft: '30px' }}> ● Choose 2–3 products that already sell well offline. </p>
       <p style={{ textIndent: '-10px', paddingLeft: '30px' }}> ● Film short clips showing them in real use. </p>
@@ -156,7 +156,7 @@ function ReelsIntoRealSales() {
 
       <hr />
 
-      <h4>Your Next Customer Might Be Watching a Reel Right Now</h4>
+      <h3>Your Next Customer Might Be Watching a Reel Right Now</h3>
 
       <p>You don’t need viral content.</p>
       <p>You just need content that gently moves the viewer from interest → curiosity → purchase.</p>

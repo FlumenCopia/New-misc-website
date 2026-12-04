@@ -11,8 +11,8 @@ const BuiltaVisualIdentity = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Build a Visual Identity That Works
-                                </h3>
+                                <h2>How to Build a Visual Identity That Works
+                                </h2>
                                 <small>February 27, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl53.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -41,7 +41,7 @@ const BuiltaVisualIdentity = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>The Real Problem No One Talks About</h4>
+                                <h3>The Real Problem No One Talks About</h3>
 
                                 <p>In digital marketing, attention is rented, not owned. You get a few seconds. Sometimes less.
                                    </p>
@@ -59,7 +59,7 @@ const BuiltaVisualIdentity = () => {
 
                                     <br />
 
-                                <h4>Why You Can’t Ignore Visual Identity</h4>
+                                <h3>Why You Can’t Ignore Visual Identity</h3>
                                 <p>When visuals are inconsistent, every campaign has to work harder than it should.
                                     Your ads feel disconnected. Your social posts don’t build momentum. Your website doesn’t reinforce memory.
                                     </p>
@@ -72,7 +72,7 @@ const BuiltaVisualIdentity = () => {
  
                                 <br/>
 
-                                <h4>5 Ways Visual Identity Actually Helps</h4>
+                                <h3>5 Ways Visual Identity Actually Helps</h3>
 
                                 <p><b>1. It Creates Instant Recognition</b></p>
 
@@ -105,7 +105,7 @@ const BuiltaVisualIdentity = () => {
                                  <br/>
 
 
-                                 <h4>What Happens When You Skip This Step</h4>
+                                 <h3>What Happens When You Skip This Step</h3>
 
                                 <p>Without a visual foundation, every new campaign feels like starting from zero. No accumulated trust. No visual memory. Just effort without compounding returns.</p>
 
@@ -114,7 +114,7 @@ const BuiltaVisualIdentity = () => {
                                 <br/>
 
 
-                                <p><h4>How to Start (Without Overthinking It)</h4></p>
+                                <p><h3>How to Start (Without Overthinking It)</h3></p>
                                 <p>You don’t need a dramatic rebrand tomorrow. Start by asking:</p>
                                 <p>Does my website feel like my social media? <br/>
                                         Do my ads visually belong to my brand? <br/>
@@ -196,7 +196,7 @@ const BuiltaVisualIdentity = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

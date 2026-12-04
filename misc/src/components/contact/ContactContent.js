@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import styles from './ContactContent.module.css';
-import { getSettings, submitEnquiry } from '@/lib/api';
+import { getSettings, submitEnquiryWithFallback } from '@/lib/api';
 import { trackLead } from '@/lib/analytics';
 
 export default function ContactContent({ initialSettings = null }) {
@@ -51,45 +51,20 @@ export default function ContactContent({ initialSettings = null }) {
     };
 
     try {
-      const res = await submitEnquiry(payload);
-      if (res && res.success) {
-        trackLead('contact_page', formData.subject || 'contact_form');
-        setStatusMessage({
-          type: 'success',
-          text: 'Thank you! Your message has been sent successfully. Our team will get back to you shortly.',
-        });
-        setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
-        setLoading(false);
-        return;
-      }
-      throw new Error(res?.message || 'Submission error');
-    } catch (err) {
-      // Server-side fallback relay
-      try {
-        const relayRes = await fetch('/api/enquiry-fallback', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(payload),
-        });
-        const relayJson = await relayRes.json();
-        if (!relayRes.ok || !relayJson.success) {
-          throw new Error('Relay failed');
-        }
-
-        trackLead('contact_page_fallback', formData.subject || 'contact_form');
-        setStatusMessage({
-          type: 'success',
-          text: 'Thank you! Your message has been sent successfully. Our team will get back to you shortly.',
-        });
-        setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
-      } catch (fallbackErr) {
-        setStatusMessage({
-          type: 'error',
-          text: 'Something went wrong while sending your message. Please try calling us directly.',
-        });
-      } finally {
-        setLoading(false);
-      }
+      const res = await submitEnquiryWithFallback(payload);
+      trackLead(res.viaFallback ? 'contact_page_fallback' : 'contact_page', formData.subject || 'contact_form');
+      setStatusMessage({
+        type: 'success',
+        text: 'Thank you! Your message has been sent successfully. Our team will get back to you shortly.',
+      });
+      setFormData({ name: '', email: '', phone: '', subject: '', message: '' });
+    } catch {
+      setStatusMessage({
+        type: 'error',
+        text: 'Something went wrong while sending your message. Please try calling us directly.',
+      });
+    } finally {
+      setLoading(false);
     }
   };
 
@@ -100,10 +75,10 @@ export default function ContactContent({ initialSettings = null }) {
       ------------------------------------------------------------------- */}
       <section className={styles.heroBanner}>
         <div className={styles.heroContainer}>
-          {/* Main Title: CONTACT US (CONTACT in black, US in orange) */}
+          {/* Main Title: CONTACT MISCARCHIVE */}
           <h1 className={styles.heroTitle}>
-            <span className={styles.titleContact}>CONTACT</span>
-            <span className={styles.titleUs}>US</span>
+            <span className={styles.titleContact}>CONTACT </span>
+            <span className={styles.titleUs}>MISCARCHIVE</span>
           </h1>
 
           {/* Subtitle */}
@@ -280,10 +255,18 @@ export default function ContactContent({ initialSettings = null }) {
                   </div>
                   <h3 className={styles.infoCardTitle}>Call Us</h3>
                   <div className={styles.infoCardBody}>
-                    <a href={`tel:${phone1.replace(/\s+/g, '')}`} className={styles.infoLink}>
+                    <a
+                      href={`tel:${phone1.replace(/\s+/g, '')}`}
+                      className={styles.infoLink}
+                      onClick={() => trackLead('phone_click', phone1)}
+                    >
                       {phone1}
                     </a>
-                    <a href={`tel:${phone2.replace(/\s+/g, '')}`} className={styles.infoLink}>
+                    <a
+                      href={`tel:${phone2.replace(/\s+/g, '')}`}
+                      className={styles.infoLink}
+                      onClick={() => trackLead('phone_click', phone2)}
+                    >
                       {phone2}
                     </a>
                   </div>
@@ -299,7 +282,11 @@ export default function ContactContent({ initialSettings = null }) {
                   </div>
                   <h3 className={styles.infoCardTitle}>Email Us</h3>
                   <div className={styles.infoCardBody}>
-                    <a href={`mailto:${email}`} className={styles.infoLink}>
+                    <a
+                      href={`mailto:${email}`}
+                      className={styles.infoLink}
+                      onClick={() => trackLead('email_click', email)}
+                    >
                       {email}
                     </a>
                   </div>

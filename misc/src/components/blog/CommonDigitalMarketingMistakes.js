@@ -18,7 +18,7 @@ const CommonDigitalMarketingMistakes = () => {
                   />
                 </figure> */}
 
-                                <h3>Common Digital Marketing Mistakes Businesses Still Make</h3>
+                                <h2>Common Digital Marketing Mistakes Businesses Still Make</h2>
                                 <small>january 31, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { getSettings, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { getSettings, resolveMediaUrl, submitEnquiryWithFallback } from '@/lib/api';
 import { trackLead } from '@/lib/analytics';
 import styles from './Footer.module.css';
 
@@ -27,7 +27,7 @@ export default function FooterSection({ settings: initialSettings }) {
     setSubmittingNewsletter(true);
     setNewsletterError('');
     try {
-      const res = await submitEnquiry({
+      const res = await submitEnquiryWithFallback({
         name: 'Newsletter Subscriber',
         email: cleanedEmail,
         service: 'Newsletter Subscription',
@@ -35,15 +35,11 @@ export default function FooterSection({ settings: initialSettings }) {
         message: `Newsletter signup from footer: ${cleanedEmail}`,
         formSource: 'newsletter',
       });
-      if (res && res.success) {
-        trackLead('footer_newsletter');
-        setSubscribed(true);
-        setEmailInput('');
-        setTimeout(() => setSubscribed(false), 5000);
-      } else {
-        throw new Error(res?.message || 'Unable to subscribe');
-      }
-    } catch (_) {
+      trackLead(res.viaFallback ? 'footer_newsletter_fallback' : 'footer_newsletter');
+      setSubscribed(true);
+      setEmailInput('');
+      setTimeout(() => setSubscribed(false), 5000);
+    } catch {
       setNewsletterError('Unable to subscribe right now. Please try again.');
     } finally {
       setSubmittingNewsletter(false);
@@ -128,8 +124,8 @@ export default function FooterSection({ settings: initialSettings }) {
               <div className={styles.itemContent}>
                 <h3 className={styles.itemTitle}>PHONE</h3>
                 <p className={styles.itemText}>
-                  <a href={`tel:${phone1.replace(/\s+/g, '')}`}>{phone1}</a><br />
-                  <a href={`tel:${phone2.replace(/\s+/g, '')}`}>{phone2}</a>
+                  <a href={`tel:${phone1.replace(/\s+/g, '')}`} onClick={() => trackLead('phone_click', phone1)}>{phone1}</a><br />
+                  <a href={`tel:${phone2.replace(/\s+/g, '')}`} onClick={() => trackLead('phone_click', phone2)}>{phone2}</a>
                 </p>
               </div>
             </div>
@@ -145,7 +141,7 @@ export default function FooterSection({ settings: initialSettings }) {
               <div className={styles.itemContent}>
                 <h3 className={styles.itemTitle}>E-MAIL</h3>
                 <p className={styles.itemText}>
-                  <a href={`mailto:${email}`}>{email}</a>
+                  <a href={`mailto:${email}`} onClick={() => trackLead('email_click', email)}>{email}</a>
                 </p>
               </div>
             </div>
@@ -180,6 +176,10 @@ export default function FooterSection({ settings: initialSettings }) {
                   src={logoSrc}
                   alt="Miscarchive Logo"
                   className={styles.footerLogo}
+                  width={180}
+                  height={46}
+                  loading="lazy"
+                  decoding="async"
                 />
               </Link>
               <p className={styles.brandText}>
@@ -194,6 +194,8 @@ export default function FooterSection({ settings: initialSettings }) {
                 <li><Link href="/">Home</Link></li>
                 <li><Link href="/about">About Us</Link></li>
                 <li><Link href="/services">Services</Link></li>
+                <li><Link href="/portfolio">Portfolio</Link></li>
+                <li><Link href="/pricing">Pricing</Link></li>
                 <li><Link href="/services/miscaudibles">Misc Audible</Link></li>
                 <li><Link href="/blog">Blog</Link></li>
                 <li><Link href="/career">Careers</Link></li>
@@ -279,7 +281,7 @@ export default function FooterSection({ settings: initialSettings }) {
                   className={styles.newsletterInput}
                   aria-label="Email address for newsletter"
                 />
-                <button type="submit" className={styles.newsletterSubmit} aria-label="Subscribe to newsletter">
+                <button type="submit" disabled={submittingNewsletter} className={styles.newsletterSubmit} aria-label="Subscribe to newsletter">
                   <svg viewBox="0 0 24 24" fill="none" stroke="#000000" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="5" y1="12" x2="19" y2="12"></line>
                     <polyline points="12 5 19 12 12 19"></polyline>

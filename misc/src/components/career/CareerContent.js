@@ -2,7 +2,7 @@
 
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { getCareers, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { getCareers, resolveMediaUrl, submitEnquiryWithFallback } from '@/lib/api';
 import { trackLead } from '@/lib/analytics';
 import styles from './CareerContent.module.css';
 
@@ -31,15 +31,29 @@ export default function CareerContent({ initialCareers }) {
   const [submitError, setSubmitError] = useState('');
 
   useEffect(() => {
-    getCareers()
-      .then((data) => {
-        const parsed = parseCareers(data);
-        if (parsed.length > 0) {
-          setCareers(parsed);
-        }
-      })
-      .catch(() => {});
-  }, []);
+    if (parseCareers(initialCareers).length === 0) {
+      getCareers()
+        .then((data) => {
+          const parsed = parseCareers(data);
+          if (parsed.length > 0) {
+            setCareers(parsed);
+          }
+        })
+        .catch(() => {});
+    }
+  }, [initialCareers]);
+
+  useEffect(() => {
+    if (!applyingJob && !selectedFlyer) return;
+    const onKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setApplyingJob(null);
+        setSelectedFlyer(null);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [applyingJob, selectedFlyer]);
 
   const openPositions = careers.filter(
     (c) => c.status === 'open' || c.status === 'actively_hiring' || !c.status
@@ -84,7 +98,7 @@ export default function CareerContent({ initialCareers }) {
         .filter(Boolean)
         .join('\n');
 
-      await submitEnquiry({
+      const res = await submitEnquiryWithFallback({
         name: formData.name,
         email: formData.email,
         phone: formData.phone,
@@ -93,8 +107,9 @@ export default function CareerContent({ initialCareers }) {
         formSource: 'career_apply',
       });
 
-      trackLead('career_apply', applyingJob.title);
+      trackLead(res.viaFallback ? 'career_apply_fallback' : 'career_apply', applyingJob.title);
       setSubmitSuccess(true);
+      setFormData({ name: '', email: '', phone: '', portfolioUrl: '', note: '' });
       setTimeout(() => {
         setApplyingJob(null);
         setSubmitSuccess(false);
@@ -238,13 +253,26 @@ export default function CareerContent({ initialCareers }) {
                     <div className={styles.jobRightCol}>
                       <div
                         className={styles.flyerPreviewWrap}
+                        role="button"
+                        tabIndex={0}
+                        aria-label={`View ${career.title} recruitment flyer`}
                         onClick={() => setSelectedFlyer(flyerSrc)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' || e.key === ' ') {
+                            e.preventDefault();
+                            setSelectedFlyer(flyerSrc);
+                          }
+                        }}
                         title="Click to preview recruitment flyer"
                       >
                         <img
                           src={flyerSrc}
                           alt={`${career.title} Recruitment Flyer`}
                           className={styles.flyerImg}
+                          width={260}
+                          height={340}
+                          loading="lazy"
+                          decoding="async"
                         />
                         <div className={styles.flyerOverlay}>
                           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
@@ -278,6 +306,7 @@ export default function CareerContent({ initialCareers }) {
           <a
             href="mailto:contact@miscarchive.com?subject=Spontaneous%20Job%20Application%20-%20Miscarchive"
             className={styles.spontaneousBtn}
+            onClick={() => trackLead('career_email_click', 'spontaneous_application')}
           >
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
@@ -326,8 +355,9 @@ export default function CareerContent({ initialCareers }) {
                   )}
 
                   <div className={styles.formGroup}>
-                    <label className={styles.formLabel}>Full Name *</label>
+                    <label htmlFor="career-name" className={styles.formLabel}>Full Name *</label>
                     <input
+                      id="career-name"
                       type="text"
                       required
                       placeholder="e.g. Rahul Sharma"
@@ -338,8 +368,9 @@ export default function CareerContent({ initialCareers }) {
                   </div>
 
                   <div className={styles.formGroup}>
-                    <label className={styles.formLabel}>Email Address *</label>
+                    <label htmlFor="career-email" className={styles.formLabel}>Email Address *</label>
                     <input
+                      id="career-email"
                       type="email"
                       required
                       placeholder="e.g. rahul@example.com"
@@ -350,8 +381,9 @@ export default function CareerContent({ initialCareers }) {
                   </div>
 
                   <div className={styles.formGroup}>
-                    <label className={styles.formLabel}>Phone Number *</label>
+                    <label htmlFor="career-phone" className={styles.formLabel}>Phone Number *</label>
                     <input
+                      id="career-phone"
                       type="tel"
                       required
                       placeholder="e.g. +91 98765 43210"
@@ -362,8 +394,9 @@ export default function CareerContent({ initialCareers }) {
                   </div>
 
                   <div className={styles.formGroup}>
-                    <label className={styles.formLabel}>Portfolio / LinkedIn / CV Link *</label>
+                    <label htmlFor="career-portfolio" className={styles.formLabel}>Portfolio / LinkedIn / CV Link *</label>
                     <input
+                      id="career-portfolio"
                       type="url"
                       required
                       placeholder="https://linkedin.com/in/... or Google Drive link"
@@ -374,8 +407,9 @@ export default function CareerContent({ initialCareers }) {
                   </div>
 
                   <div className={styles.formGroup}>
-                    <label className={styles.formLabel}>Brief Cover Note</label>
+                    <label htmlFor="career-note" className={styles.formLabel}>Brief Cover Note</label>
                     <textarea
+                      id="career-note"
                       placeholder="Tell us a little bit about yourself..."
                       value={formData.note}
                       onChange={(e) => setFormData({ ...formData, note: e.target.value })}
@@ -414,7 +448,7 @@ export default function CareerContent({ initialCareers }) {
             >
               ✕
             </button>
-            <img src={selectedFlyer} alt="Recruitment Flyer Full View" />
+            <img src={selectedFlyer} alt="Recruitment Flyer Full View" decoding="async" />
           </div>
         </div>
       )}

@@ -10,8 +10,8 @@ function QuietlyDamage() {
 <div className="container blog-mobile-padding">
   <div className="row">
     <div className="col-xs-12">
-                <h3>How a Poor Website Can Quietly Damage Your Brand
-                </h3>
+                <h2>How a Poor Website Can Quietly Damage Your Brand
+                </h2>
                 <small>january 04, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

@@ -11,8 +11,8 @@ const RetargetingWontSaveBadAds = () => {
                             <div className="blog-post">
 
 
-                                <h3>Why Retargeting Won’t Save Bad Ads
-                                </h3>
+                                <h2>Why Retargeting Won’t Save Bad Ads
+                                </h2>
                                 <small>March 3, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl55.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -52,7 +52,7 @@ const RetargetingWontSaveBadAds = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why the First Impression Matters Most</h4>
+                                <h3>Why the First Impression Matters Most</h3>
 
                                 <p>Retargeting depends on memory.
                                      If the first experience didn’t land, if the message was unclear or the site felt off people remember that feeling.
@@ -65,7 +65,7 @@ const RetargetingWontSaveBadAds = () => {
 
                                     <br />
 
-                                <h4>Why Retargeting Struggles to Fix Campaigns</h4>
+                                <h3>Why Retargeting Struggles to Fix Campaigns</h3>
                                 <p>When retargeting fails, it’s usually not the tool’s fault. 
                                     It’s what it’s being asked to carry.
                                 </p>
@@ -84,7 +84,7 @@ const RetargetingWontSaveBadAds = () => {
  
                                 <br/>
 
-                                <h4>Where Retargeting Actually Helps</h4>
+                                <h3>Where Retargeting Actually Helps</h3>
 
                                 <p>Retargeting works best when it plays a supporting role. When the message is clear.
                                      When the experience feels smooth. When the brand already feels familiar.</p>
@@ -94,7 +94,7 @@ const RetargetingWontSaveBadAds = () => {
                                 
                                 <br/>
 
-                                <h4>What to Fix Before You Retarget</h4>
+                                <h3>What to Fix Before You Retarget</h3>
                                 <p>Before spending another rupee chasing visitors, pause and ask:</p>
                                 <p>1. Did they understand what you offer immediately? <br/>
                                 2. Did the site feel trustworthy and easy to use? <br/>
@@ -183,7 +183,7 @@ const RetargetingWontSaveBadAds = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

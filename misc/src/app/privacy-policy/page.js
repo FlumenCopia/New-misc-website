@@ -2,6 +2,7 @@ import React from 'react';
 import Header from '@/components/common/Header';
 import FooterSection from '@/components/common/Footer';
 import JsonLd from '@/components/common/JsonLd';
+import { getServices, getSettings } from '@/lib/api';
 import { buildMetadata, getBreadcrumbSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
@@ -11,11 +12,12 @@ export const metadata = buildMetadata({
   path: '/privacy-policy',
 });
 
-export default function PrivacyPolicyPage() {
+export default async function PrivacyPolicyPage() {
+  const [settings, services] = await Promise.all([getSettings(), getServices(true)]);
   return (
     <div>
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Privacy Policy', url: '/privacy-policy' }])} />
-      <Header />
+      <Header settings={settings} services={services} />
       <div>
         <header className="yellow-bg">
           <div className="container" style={{ paddingTop: '130px' }}>
@@ -65,7 +67,7 @@ export default function PrivacyPolicyPage() {
           </div>
         </div>
       </div>
-      <FooterSection />
+      <FooterSection settings={settings} />
     </div>
   );
 }

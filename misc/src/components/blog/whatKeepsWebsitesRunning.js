@@ -11,8 +11,8 @@ const KeepsWebsitesRunning = () => {
                             <div className="blog-post">
 
 
-                                <h3>A Guide to What Keeps Websites Running
-                                </h3>
+                                <h2>A Guide to What Keeps Websites Running
+                                </h2>
                                 <small>February 25, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl52.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -42,7 +42,7 @@ const KeepsWebsitesRunning = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Is Easy to Miss (But Costly)</h4>
+                                <h3>Why This Is Easy to Miss (But Costly)</h3>
 
                                 <p>When a website is planned, most attention goes to visuals. How modern it looks. Whether the colours feel right.
                                      If the copy sounds good. All valid priorities but incomplete ones.
@@ -64,7 +64,7 @@ const KeepsWebsitesRunning = () => {
 
                                     <br />
 
-                                <h4>What Backend Stability Really Means</h4>
+                                <h3>What Backend Stability Really Means</h3>
                                 <p>Think of your website like a shop. Customers see the shelves and displays,
                                      but their experience depends on what’s happening in the back room.
                                      If stock is misplaced or systems are messy, service slows down, even if the shop looks great.</p>
@@ -77,7 +77,7 @@ const KeepsWebsitesRunning = () => {
  
                                 <br/>
 
-                                <h4>5 Ways Backend Stability Affects Your Business</h4>
+                                <h3>5 Ways Backend Stability Affects Your Business</h3>
 
                                 <p><b>1. Speed Feels Reliable</b></p>
 
@@ -115,7 +115,7 @@ const KeepsWebsitesRunning = () => {
                                  <br/>
 
 
-                                 <h4>How to Think About This Without Being Technical</h4>
+                                 <h3>How to Think About This Without Being Technical</h3>
 
                                 <p>You don’t need to understand servers or databases. Just notice patterns.</p>
                                 <p>Does your site slow down at certain times? <br/>
@@ -204,7 +204,7 @@ const KeepsWebsitesRunning = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

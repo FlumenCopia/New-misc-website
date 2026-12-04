@@ -12,12 +12,12 @@ import { getBanners, getClientLogos, getServices, getSettings, getBlogs } from "
 import { buildMetadata, getBreadcrumbSchema, getWebPageSchema } from "@/lib/seo";
 
 export const metadata = buildMetadata({
-  title: 'Best Digital Marketing, Web & Mobile App Agency in Thiruvananthapuram, Kerala | MiscArchive',
+  title: 'Best Digital Marketing Agency in Trivandrum | MiscArchive',
   description:
-    'Looking for the best digital marketing agency or web & mobile app development company in Thiruvananthapuram (Trivandrum), Kerala, and India? MiscArchive delivers SEO, AEO, Google Ads, SMM, Next.js websites & Android/iOS apps.',
+    'MiscArchive is a full-service digital marketing, web & mobile app agency in Thiruvananthapuram helping businesses in Kerala & India grow via SEO, Ads & Next.js.',
   path: '/',
   keywords:
-    'best digital marketing agency in thiruvananthapuram, digital marketing company in trivandrum, web and mobile app development thiruvananthapuram, SEO company kerala, digital marketing agency india, Technopark Kazhakootam Kowdiar Pattom Neyyattinkara, MiscArchive',
+    'best digital marketing agency in thiruvananthapuram, digital marketing company in trivandrum, web and mobile app development thiruvananthapuram, SEO company kerala, digital marketing agency india, Kanjirampara Kazhakootam Technopark Kowdiar Pattom Neyyattinkara, MiscArchive',
 });
 
 export default async function Home() {
@@ -36,7 +36,11 @@ export default async function Home() {
       <Header settings={initialSettings} services={initialServices} />
       <main>
         <Banner initialBanners={initialBanners} />
-        <AboutSection headingTag="h1" />
+        <AboutSection
+          headingTag="h1"
+          title="Best Digital Marketing & App Agency in Thiruvananthapuram"
+          highlightWord="Thiruvananthapuram"
+        />
         <LogosSection initialLogos={initialLogos} />
         <ServicesSection initialServices={initialServices} limit={null} />
         <DigitalMarketingSection />

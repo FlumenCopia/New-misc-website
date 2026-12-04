@@ -15,8 +15,8 @@ const WhyHumanCreativity
                                 <div className="blog-post">
 
 
-                                    <h3>Why Human Creativity Is Still Vital in the Age of AI Marketing?
-                                    </h3>
+                                    <h2>Why Human Creativity Is Still Vital in the Age of AI Marketing?
+                                    </h2>
                                     <small>November 5, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                     <p>Have you ever had the impression that everything on the internet these days sounds the
@@ -34,9 +34,9 @@ const WhyHumanCreativity
 
                                     <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
 
-                                    <h4>Why Is It Important?
+                                    <h3>Why Is It Important?
 
-                                    </h4>
+                                    </h3>
                                     <p>Letting AI do all your marketing is like letting someone else speak for your brand
                                         without knowing what you really care about. Sure, they sound right—but is it you?</p>
 
@@ -47,8 +47,8 @@ const WhyHumanCreativity
                                         thing. And without it, your marketing quickly becomes background noise.
                                     </p>
 
-                                    <h4>Humans and AI: A Perfect Duo
-                                    </h4>
+                                    <h3>Humans and AI: A Perfect Duo
+                                    </h3>
 
                                     <p>Think of AI as your assistant—it can collect data, notice patterns, and save you time. But
                                         you’re still the director. You decide what the story is about and how it should make
@@ -59,8 +59,8 @@ const WhyHumanCreativity
                                         together, your content becomes smart and human—something machines alone can’t
                                         create.</p>
 
-                                    <h4>5 Reasons Your Creativity Still Wins
-                                    </h4>
+                                    <h3>5 Reasons Your Creativity Still Wins
+                                    </h3>
 
                                     <h6>1. It Creates Genuine Connections
                                     </h6>
@@ -96,8 +96,8 @@ const WhyHumanCreativity
                                         brings honesty. It makes your brand sound human—something no bot can ever fully
                                         copy.
                                     </p>
-                                    <h4>How to Keep Creativity Alive (Even with AI Everywhere)
-                                    </h4>
+                                    <h3>How to Keep Creativity Alive (Even with AI Everywhere)
+                                    </h3>
                                     <p>You don’t need to fight AI. You just need to use it smartly.
                                     </p>
 
@@ -117,8 +117,8 @@ const WhyHumanCreativity
                                         that is perfect for modern marketing.
                                     </p>
 
-                                    <h4>The Real Takeaway
-                                    </h4>
+                                    <h3>The Real Takeaway
+                                    </h3>
                                     <p>The goal is not to beat AI. The objective is to use it without losing your humanity. AI
                                         brings the data, but you bring the meaning, the warmth, and the story that people
                                         remember.</p>
@@ -188,7 +188,7 @@ const WhyHumanCreativity
                         <div className="row">
                             <div className="col-xs-12">
                                 <div className="content-box">
-                                    <h3>Discover how we can assist you!</h3>
+                                    <h2>Discover how we can assist you!</h2>
                                     <p>
                                         We are delighted to hear from you and are excited to learn more about your project or business.
                                         Our team is always eager to provide top-notch digital marketing services tailored to your needs.

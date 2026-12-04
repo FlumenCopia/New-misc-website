@@ -22,7 +22,7 @@ const Transforming_Digital = () => {
                   />
                 </figure> */}
 
-                                <h3>How Voice Search is Transforming Digital Marketing</h3>
+                                <h2>How Voice Search is Transforming Digital Marketing</h2>
                                 <small>October 27, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>
@@ -42,14 +42,14 @@ const Transforming_Digital = () => {
 
 
 
-                                <h4>Why You Can’t Ignore Voice Search</h4>
+                                <h3>Why You Can’t Ignore Voice Search</h3>
                                 <p>
                                     Voice searches are natural, conversational, and often location-based. Instead of typing “best pizza Delhi,” someone might ask, “Where can I get the best pizza near me?” Ignoring this trend means missing local customers, losing visibility, and falling behind those competitors who adapt faster.
 
                                 </p>
 
 
-                                <h4>Top 5 Ways Voice Search Impacts Marketing</h4>
+                                <h3>Top 5 Ways Voice Search Impacts Marketing</h3>
                                 <h6>1. Long-Tail Keywords Are Essential</h6>
 
 
@@ -103,7 +103,7 @@ const Transforming_Digital = () => {
 
 
 
-                                <h4>How to Start Optimizing for Voice Search</h4>
+                                <h3>How to Start Optimizing for Voice Search</h3>
 
                                 <p>Voice search isn’t complicated. It's about thinking like your audience:</p>
                                 <ul>
@@ -118,7 +118,7 @@ const Transforming_Digital = () => {
 <p>Start with your key pages, then expand to FAQs, blog posts, and product descriptions in a conversational tone.</p>
 
 
-                                <h4>Final Thought</h4>
+                                <h3>Final Thought</h3>
 
 
 <p>Voice search is no longer the future; it’s the now. Brands that embrace it can connect with audiences faster, deliver meaningful experiences, and stay visible in a voice-first world.</p>
@@ -145,7 +145,7 @@ const Transforming_Digital = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

@@ -133,6 +133,19 @@ export async function getBlogs({ page = 1, limit = 50, search = '', category = '
   return await fetchFromCms(`/blogs${query}`);
 }
 
+export async function getAllBlogs({ status = 'published', maxPages = 10 } = {}) {
+  const all = [];
+  const limit = 100;
+  for (let page = 1; page <= maxPages; page += 1) {
+    const query = `?page=${page}&limit=${limit}&status=${encodeURIComponent(status)}`;
+    const batch = await fetchFromCms(`/blogs${query}`);
+    if (!Array.isArray(batch) || batch.length === 0) break;
+    all.push(...batch);
+    if (batch.length < limit) break;
+  }
+  return all;
+}
+
 /**
  * Fetch single blog by slug or ID
  */
@@ -164,7 +177,7 @@ export async function getNavigation(placement = 'header') {
 }
 
 /**
- * Submit contact or sidebar enquiry
+ * Submit contact or sidebar enquiry to primary CMS API
  */
 export async function submitEnquiry(payload) {
   const url = `${API_URL}/enquiries`;
@@ -173,5 +186,40 @@ export async function submitEnquiry(payload) {
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(payload),
   });
-  return await res.json();
+  let data = null;
+  try {
+    data = await res.json();
+  } catch {
+    data = null;
+  }
+  if (!res.ok || !data?.success) {
+    throw new Error(data?.message || `Enquiry submission failed (${res.status})`);
+  }
+  return data;
+}
+
+/**
+ * Submit enquiry with automatic failover to Next.js /enquiry-relay when CMS API is unreachable.
+ */
+export async function submitEnquiryWithFallback(payload) {
+  try {
+    const data = await submitEnquiry(payload);
+    return { ...data, viaFallback: false };
+  } catch {
+    const relayRes = await fetch('/enquiry-relay', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    let relayData = null;
+    try {
+      relayData = await relayRes.json();
+    } catch {
+      relayData = null;
+    }
+    if (!relayRes.ok || !relayData?.success) {
+      throw new Error(relayData?.message || 'Fallback relay failed');
+    }
+    return { ...relayData, viaFallback: true };
+  }
 }

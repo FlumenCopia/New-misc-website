@@ -14,16 +14,16 @@ const Aidrivensearchresults = () => {
                             <div className="blog-post">
 
 
-                                <h3>Where did my visitors disappear to? Exploring how AI-driven search
-                                    results are changing visitor behaviour  </h3>
+                                <h2>Where did my visitors disappear to? Exploring how AI-driven search
+                                    results are changing visitor behaviour  </h2>
                                 <small>November 3, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 
 
-                                <h4>Learn the key differences between SEO and AEO — and how to make your
-                                    content both searchable and speakable.  </h4>
+                                <h3>Learn the key differences between SEO and AEO — and how to make your
+                                    content both searchable and speakable.  </h3>
 
-                                <h4>A 2025-ready guide from Misc Archive   </h4>
+                                <h3>A 2025-ready guide from Misc Archive   </h3>
                                 <p>when you log into Google Analytics, your heart full of hope, only to see your hard-won
                                     organic traffic chart looking flatter than a week-old pancake? You did all the right things:
                                     great content, solid SEO. Yet, the clicks are still dropping. It feels like your visitors have
@@ -58,9 +58,9 @@ and human-magnetic.
 
 
 
-                                <h4>Five Ways to Turn AI Summaries into High-Quality Traffic
+                                <h3>Five Ways to Turn AI Summaries into High-Quality Traffic
 
-                                </h4>
+                                </h3>
 
                                 <h6>1. Shift from 'Keyword Focus' to 'Answer Authority'</h6>
                                 <p>The old way was to cram a keyword like "best project management software" into a
@@ -147,7 +147,7 @@ respects and high-intent visitors click.  </p>
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

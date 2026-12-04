@@ -14,15 +14,15 @@ const SEOandAEO = () => {
                             <div className="blog-post">
 
 
-                                <h3>SEO vs AEO: How to Win Both the Screen and the Speaker in 2025  </h3>
+                                <h2>SEO vs AEO: How to Win Both the Screen and the Speaker in 2025  </h2>
                                 <small>November 02, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 
 
-                                <h4>Learn the key differences between SEO and AEO — and how to make your
-                                    content both searchable and speakable.  </h4>
+                                <h3>Learn the key differences between SEO and AEO — and how to make your
+                                    content both searchable and speakable.  </h3>
 
-                                <h4>A 2025-ready guide from Misc Archive   </h4>
+                                <h3>A 2025-ready guide from Misc Archive   </h3>
 
                                 <p>
                                     Don’t you hate when you pour your soul into writing the perfect blog post—only to have
@@ -41,7 +41,7 @@ const SEOandAEO = () => {
                                     audience on “read,” and how to make your content both searchable and speakable.
                                 </p>
 
-                                <h4>Why You Can’t Ignore the< a style={{  textDecoration: 'underline' }} href='https://www.linkedin.com/company/misc-archive/'> Voice Revolution</a> </h4>
+                                <h3>Why You Can’t Ignore the< a style={{  textDecoration: 'underline' }} href='https://www.linkedin.com/company/misc-archive/'> Voice Revolution</a> </h3>
                                 <p>Think about this: you’re cooking, your hands are covered in flour, and you ask your
                                     voice assistant for the best banana bread recipe. Does it read you a full-page SEO blog
                                     with 10 ads and a life story about someone’s grandmother? Nope. It gives you one
@@ -53,7 +53,7 @@ const SEOandAEO = () => {
                                 <p>Ignoring AEO today is like still advertising on billboards when your customers are
                                     scrolling on phones. It’s not just outdated—it’s a missed opportunity.</p>
 
-                                <h4>SEO vs. AEO: The Real Difference </h4>
+                                <h3>SEO vs. AEO: The Real Difference </h3>
 
 
                                 <p> <b>SEO (Search Engine Optimization)</b> helps you win the written world—ranking your
@@ -69,8 +69,8 @@ const SEOandAEO = () => {
                                 </p>
 
 
-                                <h4>Top 5 Ways to Transform Your Content for Both
-                                </h4>
+                                <h3>Top 5 Ways to Transform Your Content for Both
+                                </h3>
 
                                 <h6>1. Write Like You’re Talking to a Friend</h6>
                                 <p>When people use voice assistants, they ask real, full questions: “How do I bake cookies
@@ -116,8 +116,8 @@ const SEOandAEO = () => {
                                     answerable.
                                 </p>
 
-                                <h4>Turning Strategy into Connection
-                                </h4>
+                                <h3>Turning Strategy into Connection
+                                </h3>
                                 <p>The real win here isn’t technical—it’s emotional. When you master both SEO and AEO,
                                     your content becomes intuitive. It shows up when people need it, not just when they
                                     search for it. That’s the kind of connection technology can’t fake—one where your brand
@@ -147,7 +147,7 @@ const SEOandAEO = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

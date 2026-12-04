@@ -13,6 +13,9 @@ const AboutUs = ({ initialTeam }) => {
   const [team, setTeam] = useState(Array.isArray(initialTeam) ? initialTeam : []);
 
   useEffect(() => {
+    if (Array.isArray(initialTeam) && initialTeam.length > 0) {
+      return;
+    }
     let isMounted = true;
     getTeamMembers(true).then((data) => {
       if (isMounted && data && Array.isArray(data)) {
@@ -20,7 +23,7 @@ const AboutUs = ({ initialTeam }) => {
       }
     }).catch(() => {});
     return () => { isMounted = false; };
-  }, []);
+  }, [initialTeam]);
 
   return (
     <>

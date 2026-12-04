@@ -11,8 +11,8 @@ const StrategyBeatsAdSpend = () => {
                             <div className="blog-post">
 
 
-                                <h3>Top 5 Reasons Strategy Beats Ad Spend
-                                </h3>
+                                <h2>Top 5 Reasons Strategy Beats Ad Spend
+                                </h2>
                                 <small>March 28, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl62.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -36,7 +36,7 @@ const StrategyBeatsAdSpend = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Matters More Than You Think</h4>
+                                <h3>Why This Matters More Than You Think</h3>
 
                                 <p>Creative strategy isn’t a buzzword. It’s the thinking that shapes why you’re showing up, not just where.
 
@@ -61,7 +61,7 @@ const StrategyBeatsAdSpend = () => {
 
                                     <br/>
 
-                                    <h4>What Happens When You Ignore Strategy</h4>
+                                    <h3>What Happens When You Ignore Strategy</h3>
                                     <p>At first, it doesn’t look like failure.
                                 You still get impressions. Maybe even clicks. But engagement feels shallow. 
                                 Leads don’t convert. Costs keep rising.
@@ -73,7 +73,7 @@ const StrategyBeatsAdSpend = () => {
                                     <p>That’s when marketing turns exhausting.</p>
                                     <br/>
                                     
-                                    <h4>Top 5 Reasons Creative Strategy Wins</h4>
+                                    <h3>Top 5 Reasons Creative Strategy Wins</h3>
                                     <p><b>1. It Gives Meaning to Your Message</b></p>
                                     <p>Strategy defines what you stand for. Without it, even good visuals feel empty.
                                          With it, simple ideas feel powerful.
@@ -104,7 +104,7 @@ const StrategyBeatsAdSpend = () => {
 
                                 
 
-                                <h4>How to Start Thinking Differently</h4>
+                                <h3>How to Start Thinking Differently</h3>
                                 <p>You don’t need complex frameworks. Start by asking:
                                 </p>
                                 <p>Who are we actually talking to? <br/>
@@ -116,7 +116,7 @@ const StrategyBeatsAdSpend = () => {
 
                                 <br/>
 
-                                <h4>One Last Thought</h4>
+                                <h3>One Last Thought</h3>
                                 <p>Ad budgets can amplify ideas, but only strategy gives them direction.</p>
                                 <p><b>Let Misc Archive help you turn your ideas into stories that connect and convert.</b></p>
                                 <p>Because real growth starts with clarity, not cash.</p>
@@ -190,7 +190,7 @@ const StrategyBeatsAdSpend = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

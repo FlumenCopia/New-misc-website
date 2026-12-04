@@ -2,6 +2,7 @@ import express, { Application, Request, Response } from "express";
 import cors from "cors";
 import path from "path";
 import { errorHandler } from "./middleware/errorHandler";
+import { authenticate } from "./middleware/authMiddleware";
 
 // Import route modules
 import authRoutes from "./routes/authRoutes";
@@ -25,11 +26,32 @@ import navigationRoutes from "./routes/navigationRoutes";
 import { seedWebsiteData } from "./utils/seedWebsite";
 
 const app: Application = express();
+app.set("trust proxy", 1);
 
 // Global Middleware
+const defaultOrigins = [
+  "https://miscarchive.com",
+  "https://www.miscarchive.com",
+  "http://localhost:3000",
+  "http://127.0.0.1:3000",
+  "http://localhost:3070",
+  "http://localhost:5173",
+  "http://127.0.0.1:5173",
+];
+const envCors = process.env.CORS_ORIGINS || process.env.CORS_ORIGIN;
+const allowedOrigins = envCors
+  ? envCors.split(",").map((o) => o.trim()).filter(Boolean)
+  : defaultOrigins;
+
 app.use(
   cors({
-    origin: "*", // Configurable for production
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigins.includes(origin)) {
+        callback(null, true);
+        return;
+      }
+      callback(new Error("Not allowed by CORS"));
+    },
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
   })
@@ -61,8 +83,8 @@ app.get("/api/health", (_req: Request, res: Response) => {
   });
 });
 
-// Seed endpoint for initializing authentic content
-app.post("/api/seed", async (_req: Request, res: Response) => {
+// Seed endpoint for initializing authentic content (admin-only)
+app.post("/api/seed", authenticate, async (_req: Request, res: Response) => {
   try {
     const summary = await seedWebsiteData({ verbose: true });
     res.status(200).json({
@@ -74,7 +96,7 @@ app.post("/api/seed", async (_req: Request, res: Response) => {
     res.status(500).json({
       success: false,
       message: "Seeding failed",
-      error: err.message,
+      ...(process.env.NODE_ENV !== "production" ? { error: err.message } : {}),
     });
   }
 });

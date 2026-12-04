@@ -20,7 +20,7 @@ const HighConvertingLanding = () => {
                   />
                 </figure> */}
 
-                                <h3>What Makes a High-Converting Landing Page in 2026</h3>
+                                <h2>What Makes a High-Converting Landing Page in 2026</h2>
                                 <small>january 10, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

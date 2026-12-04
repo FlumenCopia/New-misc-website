@@ -113,12 +113,18 @@ export function getGlobalSchemas(settings = null) {
     settings?.contact?.addressPrimary ||
     'Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030';
 
-  const sameAs = [
-    settings?.socialLinks?.instagram || 'https://www.instagram.com/misc_archive_/',
-    settings?.socialLinks?.facebook || 'https://www.facebook.com/miscarchives',
-    settings?.socialLinks?.linkedin || 'https://www.linkedin.com/company/misc-archive/',
-    settings?.socialLinks?.youtube || 'https://www.youtube.com/@miscarchive',
-  ].filter(Boolean);
+  const sameAs = Array.from(
+    new Set(
+      [
+        settings?.socialLinks?.instagram || 'https://www.instagram.com/misc_archive_/',
+        settings?.socialLinks?.facebook || 'https://www.facebook.com/miscarchives',
+        settings?.socialLinks?.linkedin || 'https://www.linkedin.com/company/misc-archive/',
+        settings?.socialLinks?.twitter || 'https://twitter.com/misc_archive',
+        'https://miscarchiveportfolio.com/',
+        settings?.socialLinks?.youtube,
+      ].filter(Boolean)
+    )
+  );
 
   return {
     '@context': 'https://schema.org',
@@ -127,12 +133,29 @@ export function getGlobalSchemas(settings = null) {
         '@type': 'Organization',
         '@id': `${SITE_URL}/#organization`,
         name: 'MiscArchive',
+        legalName: 'Misc Archive Private Limited',
         alternateName: ['Misc Archive', 'Miscarchive'],
         url: SITE_URL,
         logo: {
           '@type': 'ImageObject',
           url: DEFAULT_LOGO_URL,
+          width: 180,
+          height: 46,
         },
+        founder: [
+          {
+            '@type': 'Person',
+            '@id': `${SITE_URL}/about#anoop-krishna`,
+            name: 'Anoop Krishna',
+            jobTitle: 'CEO, Founder',
+          },
+          {
+            '@type': 'Person',
+            '@id': `${SITE_URL}/about#rohini-a-pillai`,
+            name: 'Rohini A Pillai',
+            jobTitle: 'Co-Founder, COO',
+          },
+        ],
         email,
         telephone: phones[0],
         sameAs,
@@ -163,7 +186,10 @@ export function getGlobalSchemas(settings = null) {
       {
         '@type': ['ProfessionalService', 'LocalBusiness'],
         '@id': `${SITE_URL}/#localbusiness`,
-        name: 'MiscArchive — Digital Marketing, Web & Mobile App Development Agency in Thiruvananthapuram',
+        name: 'MiscArchive',
+        legalName: 'Misc Archive Private Limited',
+        description:
+          'Digital marketing agency, SEO & AEO company, and custom Next.js web & Android/iOS mobile app development agency in Thiruvananthapuram, Kerala, India.',
         image: DEFAULT_OG_IMAGE,
         url: SITE_URL,
         telephone: phones[0],
@@ -239,8 +265,16 @@ export function getGlobalSchemas(settings = null) {
               '@type': 'Offer',
               itemOffered: {
                 '@type': 'Service',
-                name: 'Website & Mobile App Development (Android, iOS, Next.js)',
+                name: 'Website & Next.js Web Application Development',
                 url: `${SITE_URL}/services/web-development`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Mobile App Development (Android, iOS, Flutter & React Native)',
+                url: `${SITE_URL}/services/mobile-app-development`,
               },
             },
             {
@@ -249,6 +283,14 @@ export function getGlobalSchemas(settings = null) {
                 '@type': 'Service',
                 name: 'Graphic Designing & Branding',
                 url: `${SITE_URL}/services/graphic-designing`,
+              },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: {
+                '@type': 'Service',
+                name: 'Brand Strategy & Identity Design',
+                url: `${SITE_URL}/services/branding`,
               },
             },
             {
@@ -268,6 +310,14 @@ export function getGlobalSchemas(settings = null) {
         url: SITE_URL,
         name: 'MiscArchive',
         publisher: { '@id': `${SITE_URL}/#organization` },
+        potentialAction: {
+          '@type': 'SearchAction',
+          target: {
+            '@type': 'EntryPoint',
+            urlTemplate: `${SITE_URL}/blog?search={search_term_string}`,
+          },
+          'query-input': 'required name=search_term_string',
+        },
         inLanguage: 'en-IN',
       },
     ],
@@ -321,20 +371,143 @@ export function getServiceSchema({ name, description, url, serviceType }) {
   };
 }
 
+export function getFaqSchema(faqs = [], url = '/') {
+  const valid = (Array.isArray(faqs) ? faqs : []).filter((f) => (f?.q || f?.question) && (f?.a || f?.answer));
+  if (valid.length === 0) return null;
+  const fullUrl = url.startsWith('http') ? url : `${SITE_URL}${url === '/' ? '' : url}`;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    '@id': `${fullUrl}#faq`,
+    mainEntity: valid.map((f) => ({
+      '@type': 'Question',
+      name: (f.q || f.question).trim(),
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: (f.a || f.answer).trim(),
+      },
+    })),
+  };
+}
+
+export const FALLBACK_TEAM_MEMBERS = [
+  {
+    name: 'Anoop D Anil',
+    designation: 'Vice President, CFO',
+    bio: 'Executive leader directing financial strategy, corporate growth, and enterprise governance at MiscArchive.',
+    photoImage: '/assets/images/sunny.webp',
+    order: 0,
+    isActive: true,
+  },
+  {
+    name: 'Anoop Krishna',
+    designation: 'CEO, FOUNDER',
+    bio: 'Founder and Chief Executive Officer spearheading agency innovation, client partnerships, and creative technology.',
+    photoImage: '/assets/images/anoop.webp',
+    order: 1,
+    isActive: true,
+  },
+  {
+    name: 'Rohini A Pillai',
+    designation: 'Co-Founder, COO',
+    bio: 'Co-Founder and Chief Operating Officer overseeing operational excellence, agency delivery, and team execution.',
+    photoImage: '/assets/images/anju.webp',
+    order: 2,
+    isActive: true,
+  },
+];
+
+export function getPersonSchemas(members = [], pageUrl = '/about') {
+  const cmsActive = (Array.isArray(members) ? members : []).filter((m) => m && m.isActive !== false && m.name);
+  const active = cmsActive.length > 0 ? cmsActive : FALLBACK_TEAM_MEMBERS;
+  const fullPageUrl = `${SITE_URL}${pageUrl === '/' ? '' : pageUrl}`;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': active.map((m) => {
+      const slug = m.name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      const sameAs = Object.values(m.socialLinks || {}).filter(Boolean);
+      return {
+        '@type': 'Person',
+        '@id': `${fullPageUrl}#${slug}`,
+        name: m.name,
+        ...(m.designation ? { jobTitle: m.designation } : {}),
+        ...(m.bio ? { description: m.bio } : {}),
+        ...(m.photoImage ? { image: toAbsoluteUrl(m.photoImage) } : {}),
+        url: fullPageUrl,
+        worksFor: { '@id': `${SITE_URL}/#organization` },
+        ...(sameAs.length > 0 ? { sameAs } : {}),
+      };
+    }),
+  };
+}
+
+export function getJobPostingSchemas(jobs = []) {
+  const list = Array.isArray(jobs) ? jobs : Array.isArray(jobs?.data) ? jobs.data : [];
+  const open = list.filter((j) => j && j.title && (j.status === 'open' || j.status === 'actively_hiring' || !j.status));
+  if (open.length === 0) return null;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': open.map((job) => {
+      const desc = (job.descriptionHtml || job.description || `${job.title} opening at MiscArchive in Thiruvananthapuram, Kerala.`)
+        .replace(/<[^>]+>/g, ' ')
+        .replace(/\s+/g, ' ')
+        .trim();
+      const rawType = (job.employmentType || '').toUpperCase();
+      const employmentType = rawType.includes('PART') ? 'PART_TIME' : rawType.includes('INTERN') ? 'INTERN' : 'FULL_TIME';
+      const postedDate = job.createdAt ? new Date(job.createdAt).toISOString().split('T')[0] : '2026-11-19';
+      return {
+        '@type': 'JobPosting',
+        '@id': `${SITE_URL}/career#${job._id || job.title.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+        title: job.title,
+        description: desc,
+        datePosted: postedDate,
+        employmentType,
+        hiringOrganization: {
+          '@type': 'Organization',
+          '@id': `${SITE_URL}/#organization`,
+          name: 'MiscArchive',
+          sameAs: SITE_URL,
+          logo: DEFAULT_LOGO_URL,
+        },
+        jobLocation: {
+          '@type': 'Place',
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: 'Kanjirampara',
+            addressLocality: 'Thiruvananthapuram',
+            addressRegion: 'Kerala',
+            postalCode: '695030',
+            addressCountry: 'IN',
+          },
+        },
+        url: `${SITE_URL}/career`,
+      };
+    }),
+  };
+}
+
 export function getBlogPostingSchema({
   title,
   description,
   url,
   image,
   publishDate,
+  dateModified,
   author = 'MiscArchive Team',
   category = 'Digital Marketing',
 }) {
-  let isoDate = '2026-01-01';
+  let isoPublished = '2026-01-01';
   if (publishDate) {
     const parsed = new Date(publishDate);
     if (!Number.isNaN(parsed.getTime())) {
-      isoDate = parsed.toISOString();
+      isoPublished = parsed.toISOString();
+    }
+  }
+  let isoModified = isoPublished;
+  if (dateModified) {
+    const parsedMod = new Date(dateModified);
+    if (!Number.isNaN(parsedMod.getTime())) {
+      isoModified = parsedMod.toISOString();
     }
   }
   const fullUrl = url.startsWith('http') ? url : `${SITE_URL}${url}`;
@@ -346,18 +519,19 @@ export function getBlogPostingSchema({
     headline: title,
     description: description || title,
     image: [toAbsoluteUrl(image)],
-    datePublished: isoDate,
-    dateModified: isoDate,
+    datePublished: isoPublished,
+    dateModified: isoModified,
     author: isIndividual
       ? {
           '@type': 'Person',
           name: author,
+          url: `${SITE_URL}/about`,
           worksFor: { '@id': `${SITE_URL}/#organization` },
         }
       : {
           '@type': 'Organization',
           name: author || 'MiscArchive Team',
-          url: SITE_URL,
+          url: `${SITE_URL}/about`,
         },
     publisher: { '@id': `${SITE_URL}/#organization` },
     mainEntityOfPage: {
@@ -377,19 +551,27 @@ export function buildBlogPageMetadata(blog, slug, defaultTitle = '') {
     .split('-')
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ');
-  const resolvedTitle = blog?.seoTitle || blog?.title || defaultTitle || cleanTitleFromSlug || 'Blog Article';
-  const resolvedDescription =
+  const rawTitle = (blog?.seoTitle || blog?.title || defaultTitle || cleanTitleFromSlug || 'Blog Article').trim();
+  const finalTitle = rawTitle.length <= 46 && !rawTitle.includes('MiscArchive')
+    ? `${rawTitle} | MiscArchive`
+    : rawTitle;
+  const rawDesc =
     blog?.seoDescription ||
     blog?.excerpt ||
     blog?.shortDescription ||
-    `Read ${resolvedTitle} — digital marketing, SEO, web & mobile app development insights from MiscArchive Thiruvananthapuram, Kerala.`;
+    `Read ${rawTitle} — digital marketing, SEO, web & mobile app development insights from MiscArchive Thiruvananthapuram, Kerala.`;
+  const normalizedDesc = String(rawDesc).replace(/\s+/g, ' ').trim();
+  const resolvedDescription =
+    normalizedDesc.length > 158
+      ? `${normalizedDesc.slice(0, 155).replace(/\s+\S*$/, '')}...`
+      : normalizedDesc;
   const keywords =
     blog?.seoKeywords && Array.isArray(blog.seoKeywords) && blog.seoKeywords.length > 0
       ? blog.seoKeywords.join(', ')
-      : `${resolvedTitle}, ${blog?.category || 'Digital Marketing'}, MiscArchive, Thiruvananthapuram, Kerala, India`;
+      : `${rawTitle}, ${blog?.category || 'Digital Marketing'}, MiscArchive, Thiruvananthapuram, Kerala, India`;
 
   return buildMetadata({
-    title: `${resolvedTitle} | MiscArchive`,
+    title: finalTitle,
     description: resolvedDescription,
     path: `/blog/${slug}`,
     keywords,

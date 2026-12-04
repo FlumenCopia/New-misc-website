@@ -3,6 +3,7 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { getServices, resolveMediaUrl } from '@/lib/api';
+import { fallbackServicesCatalog } from '@/lib/servicesData';
 import styles from './Services.module.css';
 
 export default function ServicesSection({
@@ -27,7 +28,7 @@ export default function ServicesSection({
     if (initialServices && Array.isArray(initialServices) && initialServices.length > 0) {
       return formatServices(initialServices);
     }
-    return [];
+    return formatServices(fallbackServicesCatalog);
   });
 
   useEffect(() => {

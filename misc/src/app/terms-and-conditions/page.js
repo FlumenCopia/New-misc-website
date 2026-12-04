@@ -2,6 +2,7 @@ import FooterSection from '@/components/common/Footer';
 import Header from '@/components/common/Header';
 import TermsSection from '@/components/terms/TermsSection';
 import JsonLd from '@/components/common/JsonLd';
+import { getServices, getSettings } from '@/lib/api';
 import { buildMetadata, getBreadcrumbSchema } from '@/lib/seo';
 import React from 'react';
 
@@ -12,13 +13,14 @@ export const metadata = buildMetadata({
   path: '/terms-and-conditions',
 });
 
-function page() {
+async function page() {
+  const [settings, services] = await Promise.all([getSettings(), getServices(true)]);
   return (
     <div>
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Terms & Conditions', url: '/terms-and-conditions' }])} />
-      <Header />
+      <Header settings={settings} services={services} />
       <TermsSection />
-      <FooterSection />
+      <FooterSection settings={settings} />
     </div>
   );
 }

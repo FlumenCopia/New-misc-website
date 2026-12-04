@@ -15,8 +15,8 @@ const MicroViralitys
                                 <div className="blog-post">
 
 
-                                    <h3>How to Make Small Audiences Go Big: A Real Guide to Micro-Virality
-                                    </h3>
+                                    <h2>How to Make Small Audiences Go Big: A Real Guide to Micro-Virality
+                                    </h2>
                                     <small>November 8, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                     <p>Be honest,  have you ever poured your heart into a post, hit publish, and watched it disappear into the digital void?
@@ -37,9 +37,9 @@ const MicroViralitys
 
                                     <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
 
-                                    <h4>Why This Matters (and Why It’s Quietly Powerful)
+                                    <h3>Why This Matters (and Why It’s Quietly Powerful)
 
-                                    </h4>
+                                    </h3>
                                     <p>Once upon a time, one viral hit could carry your brand for months.
                                         Now? Audiences scroll fast, forget faster, and only stop when something feels familiar.
                                     </p>
@@ -53,7 +53,7 @@ const MicroViralitys
                                     </p>
 
 
-                                    <h4>What Micro-Virality Really Means</h4>
+                                    <h3>What Micro-Virality Really Means</h3>
 
 
 
@@ -77,7 +77,7 @@ const MicroViralitys
                     height={400}
                     layout="responsive"
                   /> */}
-                                    <h4>5 Ways to Build Your Own Micro-Viral Momentum</h4>
+                                    <h3>5 Ways to Build Your Own Micro-Viral Momentum</h3>
 
                                     <h6>1. Listen Before You Speak</h6>
 
@@ -115,7 +115,7 @@ const MicroViralitys
                                         Those invisible ripples often turn into real relationships and that’s worth more than empty impressions.
                                     </p>
 
-                                    <h4>5. Create for Belonging</h4>
+                                    <h3>5. Create for Belonging</h3>
                                     <p>The content that travels the farthest usually feels the closest.
                                         When your tone, visuals, and humor reflect your audience’s world, they treat your content like an inside secret.
                                     </p>
@@ -123,7 +123,7 @@ const MicroViralitys
                                         It’s not about breaking into culture, it’s about being part of it.
                                     </p>
 
-                                    <h4>The Quiet Power of Small Circles</h4>
+                                    <h3>The Quiet Power of Small Circles</h3>
                                     <p>Micro-virality isn’t about shrinking your ambition.
                                         It’s about focusing your energy where it matters; on people who genuinely want to engage, not just scroll.
                                     </p>
@@ -197,7 +197,7 @@ const MicroViralitys
                         <div className="row">
                             <div className="col-xs-12">
                                 <div className="content-box">
-                                    <h3>Discover how we can assist you!</h3>
+                                    <h2>Discover how we can assist you!</h2>
                                     <p>
                                         We are delighted to hear from you and are excited to learn more about your project or business.
                                         Our team is always eager to provide top-notch digital marketing services tailored to your needs.

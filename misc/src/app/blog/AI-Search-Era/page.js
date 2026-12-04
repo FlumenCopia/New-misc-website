@@ -21,7 +21,7 @@ export default async function page() {
     return (
                 <div>
             <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: blog?.title || 'Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era', url: `/blog/${SLUG}` }])} />
-            <JsonLd data={getBlogPostingSchema({ title: blog?.title || 'Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era', description: blog?.seoDescription || blog?.excerpt || blog?.shortDescription, url: `/blog/${SLUG}`, image: blog?.featuredImage || blog?.image, publishDate: blog?.publishDate || blog?.createdAt, author: blog?.author, category: blog?.category })} />
+            <JsonLd data={getBlogPostingSchema({ title: blog?.title || 'Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era', description: blog?.seoDescription || blog?.excerpt || blog?.shortDescription, url: `/blog/${SLUG}`, image: blog?.featuredImage || blog?.image, publishDate: blog?.publishDate || blog?.createdAt, dateModified: blog?.updatedAt || blog?.publishDate || blog?.createdAt, author: blog?.author, category: blog?.category })} />
             <Header />
             <Blogtitle title={blog?.title || "Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era"} />
             <CmsBlogArticle slug={SLUG} initialBlog={blog} fallback={<AISearchEra />} />

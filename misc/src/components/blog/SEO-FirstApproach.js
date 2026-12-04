@@ -10,8 +10,8 @@ function SEOFirstApproach() {
 <div className="container blog-mobile-padding">
   <div className="row">
     <div className="col-xs-12">
-                <h3>Building Visibility on YouTube: A Simple SEO-First Approach
-                </h3>
+                <h2>Building Visibility on YouTube: A Simple SEO-First Approach
+                </h2>
                 <small>december 30, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

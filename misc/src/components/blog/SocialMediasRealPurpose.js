@@ -11,8 +11,8 @@ const SocialMediasRealPurpose = () => {
                             <div className="blog-post">
 
 
-                                <h3>A Guide to Social Media’s Real Purpose
-                                </h3>
+                                <h2>A Guide to Social Media’s Real Purpose
+                                </h2>
                                 <small>March 12, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl58.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -38,7 +38,7 @@ const SocialMediasRealPurpose = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>The Problem Most Businesses Ignore</h4>
+                                <h3>The Problem Most Businesses Ignore</h3>
 
                                 <p>Somewhere along the way, social media got reduced to a sales machine.
                                      Post an offer. Push a discount. Repeat. When that doesn’t work, post more often 
@@ -58,7 +58,7 @@ const SocialMediasRealPurpose = () => {
 
                                     <br/>
 
-                                    <h4>So What Is Social Media Actually For?</h4>
+                                    <h3>So What Is Social Media Actually For?</h3>
                                     <p>Think of social media less like a billboard and more like a shared table. 
                                         You don’t dominate the conversation. You participate.</p>
                                     <p><b>1. It Builds Familiarity Over Time</b></p>
@@ -83,7 +83,7 @@ const SocialMediasRealPurpose = () => {
 
                                 
 
-                                <h4>Why This Matters More Than Metrics</h4>
+                                <h3>Why This Matters More Than Metrics</h3>
                                 <p>Businesses that work with the <b>best digital marketing agency in Trivandrum </b>often
                                      realise something important: social media works best when it’s not treated as a 
                                      standalone channel.
@@ -99,7 +99,7 @@ const SocialMediasRealPurpose = () => {
                                  <br/>
 
 
-                                 <h4>How to Use Social Media Without Burning Out</h4>
+                                 <h3>How to Use Social Media Without Burning Out</h3>
                                  <p>Stop trying to sound clever. <br />
                                   Start trying to sound honest.</p>
                                   <p>Share things you’ve learned the hard way. Say what your audience might already be thinking but hasn’t articulated yet.
@@ -176,7 +176,7 @@ const SocialMediasRealPurpose = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

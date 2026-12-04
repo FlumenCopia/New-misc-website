@@ -1,5 +1,19 @@
 import { getBlogBySlug, resolveMediaUrl } from './api';
 
+export const CONSOLIDATED_BLOG_REDIRECTS = {
+  'blog-misc-archive': '/blog/Digital-Marketing-tvm-blogs',
+  'digital-marketing-company': '/blog/Digital-Marketing-tvm-blogs',
+  'navigating-the-digital-future': '/blog/Digital-Marketing-tvm-blogs',
+  'unlocking-digital-success': '/blog/Digital-Marketing-tvm-blogs',
+  'unlocking-growth': '/blog/Digital-Marketing-tvm-blogs',
+  'digital-marketer-in-trivandrum': '/blog/Digital-Marketing-tvm-blogs',
+  'how-a-digital-markting-in-trivandrum': '/blog/Digital-Marketing-tvm-blogs',
+};
+
+export function isConsolidatedBlogSlug(slug = '') {
+  return Boolean(CONSOLIDATED_BLOG_REDIRECTS[String(slug || '').trim().toLowerCase()]);
+}
+
 /**
  * Curated catalog of blog posts with fallback metadata
  */

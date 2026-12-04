@@ -27,7 +27,7 @@ export default function Neyyattinkaratemplate({ heroHeading, heroSubheading }) {
             {heroHeading ? (
               heroHeading
             ) : (
-              <>MISC ARCHIVE ARRIVES IN <span className={styles.highlight}>NEYYATTINKARA</span></>
+              <>DIGITAL MARKETING &amp; WEB AGENCY IN <span className={styles.highlight}>NEYYATTINKARA</span></>
             )}
           </h1>
 

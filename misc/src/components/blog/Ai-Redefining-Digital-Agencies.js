@@ -11,8 +11,8 @@ const AiRedefiningDigitalAgencies = () => {
                             <div className="blog-post">
 
 
-                                <h3>How AI Is Redefining Digital Agencies in 2026
-                                </h3>
+                                <h2>How AI Is Redefining Digital Agencies in 2026
+                                </h2>
                                 <small>November 18, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl34.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -36,7 +36,7 @@ const AiRedefiningDigitalAgencies = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Shift Really Matters</h4>
+                                <h3>Why This Shift Really Matters</h3>
 
                                 <p>Here’s the problem most brands face today: they don’t know how much AI is too much.</p>
                                 <p>
@@ -47,7 +47,7 @@ const AiRedefiningDigitalAgencies = () => {
                                 <p>Ignore this balance, and you risk:
 
                                 </p>
-                                {/* <h4>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h4> */}
+                                {/* <h3>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h3> */}
                                 {/* <h6>1. Campaigns that feel cold and interchangeable</h6> */}
                                 <p>
                                     1. Campaigns that feel cold and interchangeable <br />
@@ -60,20 +60,20 @@ const AiRedefiningDigitalAgencies = () => {
                                 <p>In a crowded digital space, that’s not just inefficient, it’s dangerous.
                                 </p>
 
-                                <h4>What This Blog Will Help You Do</h4>
+                                <h3>What This Blog Will Help You Do</h3>
                                  <p>Think of AI as a powerful engine. On its own, it’s just noise. With the right driver, it gets you somewhere meaningful. 
                                     The goal here is to show you <b>five real ways AI is reshaping digital marketing agencies</b>, 
                                     so you know what to expect when working with a modern team like Misc Archive.</p>
 
                                     <br />
-                                <h4>1. Strategy Is Now Data-Led, Not Guess-Led</h4>
+                                <h3>1. Strategy Is Now Data-Led, Not Guess-Led</h3>
                                 <p>In 2026, strong agencies don’t “test and hope.” AI helps them analyze patterns, predict outcomes, 
                                     and make smarter calls early.</p>
                                 <p>It’s like checking the weather before planning a road trip; you still decide where to go, but you’re better prepared.</p>
                                 <p>Friendly advice: Ask agencies how AI supports their strategy process, not just their tools.</p>
 
 
-                                <h4>2. Creativity Still Needs Humans</h4>
+                                <h3>2. Creativity Still Needs Humans</h3>
 
                                     <p>AI can suggest headlines, formats, even visuals. But it can’t understand your audience’s 
                                         fears, humour, or values. That still takes human insight</p>
@@ -81,19 +81,19 @@ const AiRedefiningDigitalAgencies = () => {
                                     <p><b>If everything sounds perfect but feels empty, that’s a red flag.</b></p>
 
 
-                                <h4>3. Campaigns Don’t Wait to Improve Anymore</h4>
+                                <h3>3. Campaigns Don’t Wait to Improve Anymore</h3>
 
                                         <p>AI allows agencies to monitor ads and content in real time. If something underperforms,
                                              it’s flagged quickly before your budget disappears quietly.</p>
                                         <p><b>Think of it like a smoke alarm, not a firefighter.</b> It warns early so humans can act.</p>
 
-                                <h4>4. Reports Are Shorter, but Smarter</h4>
+                                <h3>4. Reports Are Shorter, but Smarter</h3>
                                 <p>No one wants 40-page PDFs anymore. AI helps agencies surface what actually matters:
                                      what’s working, what’s not, and what to do next.</p>
                                 <p>But interpretation still matters.</p>
                                 <p><b>Good agencies explain insights like a conversation, not a lecture.</b></p>
 
-                                <h4>5. Human Thinking Is the New Advantage</h4>
+                                <h3>5. Human Thinking Is the New Advantage</h3>
                                 <p>Ironically, as AI becomes common, human judgment becomes rare.</p>
                                 <p>Agencies that listen carefully, understand context, and think long-term stand out, especially
                                      the best digital marketing agency in Trivandrum or 
@@ -102,7 +102,7 @@ const AiRedefiningDigitalAgencies = () => {
 
                                 <br />
 
-                                <h4>How to Choose the Right Agency in 2026</h4>
+                                <h3>How to Choose the Right Agency in 2026</h3>
 
                                 <p>Before signing on, ask simple questions:</p>
 
@@ -179,7 +179,7 @@ const AiRedefiningDigitalAgencies = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

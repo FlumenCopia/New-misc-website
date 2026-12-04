@@ -10,8 +10,8 @@ function ReplaceMarketing() {
 <div className="container blog-mobile-padding">
   <div className="row">
     <div className="col-xs-12">
-                <h3>Will AI Replace Marketing People by 2026? The Truth Businesses Need to Know
-                </h3>
+                <h2>Will AI Replace Marketing People by 2026? The Truth Businesses Need to Know
+                </h2>
                 <small>january 01, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

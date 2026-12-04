@@ -51,8 +51,10 @@ export const errorHandler = (
   }
 
   const statusCode = err.statusCode || res.statusCode !== 200 ? res.statusCode : 500;
-  res.status(statusCode >= 400 ? statusCode : 500).json({
+  const resolvedStatus = statusCode >= 400 ? statusCode : 500;
+  const isProd500 = process.env.NODE_ENV === "production" && resolvedStatus >= 500;
+  res.status(resolvedStatus).json({
     success: false,
-    message: err.message || "Internal server error occurred.",
+    message: isProd500 ? "Internal server error occurred." : (err.message || "Internal server error occurred."),
   });
 };

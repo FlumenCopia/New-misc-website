@@ -11,8 +11,8 @@ const ChoosetheRightWebsite = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Choose the Right Website
-                                </h3>
+                                <h2>How to Choose the Right Website
+                                </h2>
                                 <small>February 7, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl50.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -43,7 +43,7 @@ const ChoosetheRightWebsite = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Choice Deserves Attention</h4>
+                                <h3>Why This Choice Deserves Attention</h3>
 
                                 <p>Your website is often the first place people go when they’re curious about your business. 
                                     If it feels stiff, outdated, or hard to navigate, they don’t usually complain. They just leave.
@@ -62,7 +62,7 @@ const ChoosetheRightWebsite = () => {
 
                                     <br />
 
-                                <h4>Static vs Dynamic - What It Really Means</h4>
+                                <h3>Static vs Dynamic - What It Really Means</h3>
                                 <p>A <b>static website </b>is simple and fixed. The content stays the same unless someone manually updates it.
                                      These sites are clean, fast, and work well when information doesn’t change often.</p>
 
@@ -75,7 +75,7 @@ const ChoosetheRightWebsite = () => {
  
                                 <br/>
 
-                                <h4>5 Things You Should Honestly Consider</h4>
+                                <h3>5 Things You Should Honestly Consider</h3>
 
                                 <p><b>1. How Often You Need Updates</b></p>
 
@@ -114,7 +114,7 @@ const ChoosetheRightWebsite = () => {
                                  <br/>
 
 
-                                 <h4>How to Decide Without Getting Overwhelmed</h4>
+                                 <h3>How to Decide Without Getting Overwhelmed</h3>
 
                                 <p>Start with one simple question: What do I want my website to actually do for my business?
                                      Not what others are doing. Not what sounds impressive.</p>
@@ -196,7 +196,7 @@ const ChoosetheRightWebsite = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

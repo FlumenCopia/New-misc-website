@@ -27,7 +27,7 @@ const FirstParty = () => {
                   />
                 </figure> */}
 
-                                <h3>How to Turn First-Party Data Into Hyper-Personalised Magic</h3>
+                                <h2>How to Turn First-Party Data Into Hyper-Personalised Magic</h2>
                                 <small>december 12, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 <p>Don’t you hate it when you spend hours planning a campaign… only for your 
@@ -48,7 +48,7 @@ const FirstParty = () => {
 
 
 
-                                <h4>Why Hyper-Personalisation Matters More Than Ever</h4>
+                                <h3>Why Hyper-Personalisation Matters More Than Ever</h3>
                      <p>Think about the last time a brand genuinely impressed you.</p>
 <p>Maybe they recommended something you actually needed… or sent an email that felt perfectly timed… or showed an ad that felt like it read your mind.</p>
 <p>That’s hyper-personalisation and it’s becoming the new expectation.</p>
@@ -56,7 +56,7 @@ const FirstParty = () => {
 <p>Today’s consumers expect brands to talk to them, not “people like them.” And with third-party cookies disappearing faster than your plans for the weekend, those old tracking tricks are no longer what they once were.</p>
 <p>This is where first-party data becomes your superpower; first-party data enables you to understand your audience directly, ethically, accurately, and without any reliance on third-party platforms.</p>
 
-<h4>5 Reasons First-Party Data Is Your New Best Friend</h4>
+<h3>5 Reasons First-Party Data Is Your New Best Friend</h3>
 <h5>1. It Helps You Understand Real People, Not Forgettable Numbers</h5>
 
 
@@ -89,7 +89,7 @@ For brands working with agencies like Misc Archive (yes, the best digital market
 Brands that rely on old systems will struggle, while those who build strong first-party data systems will thrive, especially with a strategic partner like the best digital marketing agency in Kerala guiding the way.
 </p>
 
-<h4>How to Get Started With Hyper-Personalisation (Without Overthinking It)</h4>
+<h3>How to Get Started With Hyper-Personalisation (Without Overthinking It)</h3>
 <p>You don’t need complicated systems on day one. Start small. Start human.</p>
 <h5>1. Map the moments that matter</h5>
 <p>Where do customers interact with you?</p>
@@ -116,7 +116,7 @@ Use insights to build content that feels personalised, not automated.
 Think: “You’re talking to a friend who gets you,” not “You’re receiving a system-generated message.”
 </p>
 
-<h4>Final Motivation — Your Personalised Future Starts Today</h4>
+<h3>Final Motivation — Your Personalised Future Starts Today</h3>
 <p>The brands that win tomorrow are the ones that start listening today.</p>
 <p>And with the right first-party data and a hyper-personalised approach, you’re not just doing digital marketing, you’re creating experiences people actually care about.</p>
 
@@ -210,7 +210,7 @@ Think: “You’re talking to a friend who gets you,” not “You’re receivin
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

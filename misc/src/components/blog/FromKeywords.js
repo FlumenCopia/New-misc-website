@@ -20,7 +20,7 @@ const FromKeywords = () => {
                   />
                 </figure> */}
 
-                                <h3>From Keywords to SXO: What SEO Looks Like in 2026</h3>
+                                <h2>From Keywords to SXO: What SEO Looks Like in 2026</h2>
                                 <small>january 13, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

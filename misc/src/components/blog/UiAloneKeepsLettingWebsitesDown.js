@@ -11,8 +11,8 @@ const UiAloneKeepsLettingWebsitesDown = () => {
                             <div className="blog-post">
 
 
-                                <h3>Why UI Alone Keeps Letting Websites Down
-                                </h3>
+                                <h2>Why UI Alone Keeps Letting Websites Down
+                                </h2>
                                 <small>March 20, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl60.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -33,7 +33,7 @@ const UiAloneKeepsLettingWebsitesDown = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Problem Goes Unnoticed</h4>
+                                <h3>Why This Problem Goes Unnoticed</h3>
 
                                 <p>Here’s the tricky part: when UX is missing, nothing breaks.
                                    </p>
@@ -56,7 +56,7 @@ const UiAloneKeepsLettingWebsitesDown = () => {
 
                                     <br/>
 
-                                    <h4>Five Reasons UI Without UX Falls Flat</h4>
+                                    <h3>Five Reasons UI Without UX Falls Flat</h3>
                                     
                                     <p><b>1. Looks Don’t Equal Direction</b></p>
                                     <p>UI is about visuals. UX is about guidance.</p>
@@ -94,7 +94,7 @@ const UiAloneKeepsLettingWebsitesDown = () => {
 
                                 
 
-                                <h4>How to Approach It Differently</h4>
+                                <h3>How to Approach It Differently</h3>
                                 <p>Start with people.
                                 </p>
                                 <p>Before colors, fonts, or layouts, understand how users think, what they’re trying to achieve, and where they hesitate.
@@ -179,7 +179,7 @@ const UiAloneKeepsLettingWebsitesDown = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

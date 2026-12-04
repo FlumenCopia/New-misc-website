@@ -2,14 +2,17 @@
 
 import React, { useState, useEffect, useMemo, useRef } from 'react';
 import Link from 'next/link';
-import { getBlogs, resolveMediaUrl, submitEnquiry } from '@/lib/api';
+import { getAllBlogs, resolveMediaUrl, submitEnquiryWithFallback } from '@/lib/api';
+import { fallbackBlogsCatalog, isConsolidatedBlogSlug } from '@/lib/blogsData';
 import { trackLead } from '@/lib/analytics';
 import styles from './BlogContent.module.css';
 
 export default function BlogContent({ initialBlogs }) {
   const formatBlogs = (list) => {
     if (!list || !Array.isArray(list)) return [];
-    return list.map((b) => ({
+    return list
+      .filter((b) => b && !isConsolidatedBlogSlug(b.slug))
+      .map((b) => ({
       image: resolveMediaUrl(b.featuredImage || b.image) || '/assets/images/blogs/bl63.webp',
       category: b.category || 'Digital Marketing',
       subCategory: b.subCategory || '',
@@ -34,10 +37,11 @@ export default function BlogContent({ initialBlogs }) {
     if (initialBlogs && Array.isArray(initialBlogs) && initialBlogs.length > 0) {
       return formatBlogs(initialBlogs);
     }
-    return [];
+    return formatBlogs(fallbackBlogsCatalog);
   });
 
   const [selectedCategory, setSelectedCategory] = useState('All');
+  const [searchQuery, setSearchQuery] = useState('');
   const [visibleCount, setVisibleCount] = useState(10); // 1 featured + 9 grid items
   const [isLoadingMore, setIsLoadingMore] = useState(false);
   const observerTargetRef = useRef(null);
@@ -46,8 +50,15 @@ export default function BlogContent({ initialBlogs }) {
   const [newsletterLoading, setNewsletterLoading] = useState(false);
 
   useEffect(() => {
+    if (typeof window !== 'undefined') {
+      const q = new URLSearchParams(window.location.search).get('search');
+      if (q) setSearchQuery(q.trim());
+    }
+    if (initialBlogs && Array.isArray(initialBlogs) && initialBlogs.length > 0) {
+      return;
+    }
     let isMounted = true;
-    getBlogs({ limit: 100 })
+    getAllBlogs({ status: 'published', maxPages: 10 })
       .then((data) => {
         if (isMounted && data && Array.isArray(data) && data.length > 0) {
           setBlogPosts(formatBlogs(data));
@@ -57,7 +68,7 @@ export default function BlogContent({ initialBlogs }) {
     return () => {
       isMounted = false;
     };
-  }, []);
+  }, [initialBlogs]);
 
   // Dynamically extract categories from articles
   const categories = useMemo(() => {
@@ -69,16 +80,28 @@ export default function BlogContent({ initialBlogs }) {
     return customCats.length > 0 ? ['All', ...customCats] : ['All', 'Digital Marketing', 'Web Development'];
   }, [blogPosts]);
 
-  // Filter posts based on active category
+  // Filter posts based on active category and optional ?search= query
   const filteredPosts = useMemo(() => {
-    if (selectedCategory === 'All') return blogPosts;
-    return blogPosts.filter((post) => {
-      const cat = (post.category || '').toLowerCase();
-      const sub = (post.subCategory || '').toLowerCase();
+    let list = blogPosts;
+    if (selectedCategory !== 'All') {
       const target = selectedCategory.toLowerCase();
-      return cat.includes(target) || sub.includes(target);
-    });
-  }, [blogPosts, selectedCategory]);
+      list = list.filter((post) => {
+        const cat = (post.category || '').toLowerCase();
+        const sub = (post.subCategory || '').toLowerCase();
+        return cat.includes(target) || sub.includes(target);
+      });
+    }
+    if (searchQuery) {
+      const q = searchQuery.toLowerCase();
+      list = list.filter(
+        (post) =>
+          (post.title || '').toLowerCase().includes(q) ||
+          (post.excerpt || '').toLowerCase().includes(q) ||
+          (post.category || '').toLowerCase().includes(q)
+      );
+    }
+    return list;
+  }, [blogPosts, selectedCategory, searchQuery]);
 
   // Featured article is the first item in the filtered set
   const featuredPost = filteredPosts[0] || null;
@@ -134,7 +157,7 @@ export default function BlogContent({ initialBlogs }) {
     setNewsletterStatus(null);
 
     try {
-      const res = await submitEnquiry({
+      const res = await submitEnquiryWithFallback({
         name: 'Journal Newsletter Subscriber',
         email: cleanedEmail,
         service: 'Journal Newsletter Subscription',
@@ -142,14 +165,10 @@ export default function BlogContent({ initialBlogs }) {
         message: 'Subscribed via Blog Journal page newsletter form',
         formSource: 'newsletter',
       });
-      if (res && res.success) {
-        trackLead('blog_listing_newsletter');
-        setNewsletterStatus('success');
-        setNewsletterEmail('');
-      } else {
-        throw new Error(res?.message || 'Subscription failed');
-      }
-    } catch (err) {
+      trackLead(res.viaFallback ? 'blog_listing_newsletter_fallback' : 'blog_listing_newsletter');
+      setNewsletterStatus('success');
+      setNewsletterEmail('');
+    } catch {
       setNewsletterStatus('error');
     } finally {
       setNewsletterLoading(false);
@@ -201,7 +220,11 @@ export default function BlogContent({ initialBlogs }) {
                   src={featuredPost.image}
                   alt={featuredPost.title}
                   className={styles.featuredImage}
+                  width={640}
+                  height={420}
                   loading="eager"
+                  fetchPriority="high"
+                  decoding="async"
                 />
               </Link>
 
@@ -253,7 +276,10 @@ export default function BlogContent({ initialBlogs }) {
                       src={post.image}
                       alt={post.title}
                       className={styles.cardImage}
+                      width={420}
+                      height={260}
                       loading="lazy"
+                      decoding="async"
                     />
                   </Link>
 

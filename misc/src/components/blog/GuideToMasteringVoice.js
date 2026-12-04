@@ -11,8 +11,8 @@ const GuideToMasteringVoice = () => {
                             <div className="blog-post">
 
 
-                                <h3>A Guide to Mastering Voice & Visual Search
-                                </h3>
+                                <h2>A Guide to Mastering Voice & Visual Search
+                                </h2>
                                 <small>January 31, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl42.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -40,7 +40,7 @@ const GuideToMasteringVoice = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Conversation Is Important</h4>
+                                <h3>Why This Conversation Is Important</h3>
 
                                 <p>Search engines are no longer just matching words. They’re interpreting <b>intent, context, location, and visuals</b> . 
                                     People speak naturally. They search visually. And they expect instant, accurate answers.</p>
@@ -51,7 +51,7 @@ const GuideToMasteringVoice = () => {
                                 <p>Ignoring this shift means:
 
                                 </p>
-                                {/* <h4>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h4> */}
+                                {/* <h3>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h3> */}
                                 {/* <h6>1. Campaigns that feel cold and interchangeable</h6> */}
                                 <p>
                                     1. Lower visibility in local searches <br />
@@ -63,7 +63,7 @@ const GuideToMasteringVoice = () => {
                                 <p>And in 2026, outdated content doesn’t just underperform; it disappears.
                                 </p>
                                 <br/>
-                                <h4>What Happens When Brands Don’t Adapt</h4>
+                                <h3>What Happens When Brands Don’t Adapt</h3>
                                  <p>When voice and visual search are ignored, your SEO efforts can feel like pushing a cart with square wheels. 
                                     You may publish blogs, optimise pages, and still wonder why results are slow.</p>
 
@@ -75,14 +75,14 @@ const GuideToMasteringVoice = () => {
 
                                     <br />
 
-                                <h4>How This Blog Helps You Move Forward</h4>
+                                <h3>How This Blog Helps You Move Forward</h3>
                                 <p>Instead of overwhelming you with technical jargon, this guide focuses on practical, human-friendly changes you can apply right away.
                                      Think of it as tuning your brand to speak the same language your audience already uses.</p>
 
                                 <p>Let’s break it down.</p>
 
 
-                                <h4>Top 5 Reasons Voice & Visual SEO Matters</h4>
+                                <h3>Top 5 Reasons Voice & Visual SEO Matters</h3>
 
                                 <p><b>1. People Search Like They Talk</b></p>
 
@@ -117,7 +117,7 @@ const GuideToMasteringVoice = () => {
                                  <br/>
 
 
-                                 <h4>How to Get Started (Without Stress)</h4>
+                                 <h3>How to Get Started (Without Stress)</h3>
 
                                 <p>You don’t need a full rebuild. Start small:</p>
 
@@ -131,7 +131,7 @@ const GuideToMasteringVoice = () => {
 
                                         <p>Think of your website like a guide; if it’s easy to follow, people (and search engines) stay longer.</p>
 
-                                <h4>Final Thought</h4>
+                                <h3>Final Thought</h3>
                                 <p>Voice and visual search are not trends waiting for approval.
                                      They’re already shaping how people discover brands often without screens or keyboards.</p>
                                 <p><b>Motivational Closing:</b></p>
@@ -207,7 +207,7 @@ const GuideToMasteringVoice = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

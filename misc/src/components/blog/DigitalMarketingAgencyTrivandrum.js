@@ -20,8 +20,8 @@ const DigitalMarketingAgencyTrivandrum = () => {
                   />
                 </figure> */}
 
-                                <h3>How a Digital Marketing Agency in Trivandrum Helps E-commerce
-Brands Grow</h3>
+                                <h2>How a Digital Marketing Agency in Trivandrum Helps E-commerce
+Brands Grow</h2>
                                 <small>january 11, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

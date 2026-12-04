@@ -1,6 +1,11 @@
 import jwt from "jsonwebtoken";
 
-const JWT_SECRET = process.env.JWT_SECRET || "miscarchive_jwt_secret_dev_key_2026";
+const configuredSecret = process.env.JWT_SECRET?.trim();
+if (process.env.NODE_ENV === "production" && !configuredSecret) {
+  throw new Error("[Security] JWT_SECRET environment variable must be configured in production.");
+}
+
+const JWT_SECRET = configuredSecret || "miscarchive_jwt_secret_dev_key_2026";
 const JWT_EXPIRES_IN = process.env.JWT_EXPIRES_IN || "7d";
 
 export interface TokenPayload {

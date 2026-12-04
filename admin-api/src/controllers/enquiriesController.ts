@@ -1,5 +1,6 @@
 import { Request, Response } from "express";
 import { Enquiry } from "../models/Enquiry";
+import { escapeRegex } from "../utils/security";
 
 export const getEnquiries = async (req: Request, res: Response): Promise<void> => {
   try {
@@ -12,7 +13,7 @@ export const getEnquiries = async (req: Request, res: Response): Promise<void> =
       filter.status = req.query.status;
     }
     if (req.query.search) {
-      const searchRegex = new RegExp(req.query.search as string, "i");
+      const searchRegex = new RegExp(escapeRegex(String(req.query.search).slice(0, 120)), "i");
       filter.$or = [
         { name: searchRegex },
         { email: searchRegex },

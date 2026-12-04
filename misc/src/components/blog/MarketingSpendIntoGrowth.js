@@ -11,8 +11,8 @@ const MarketingSpendIntoGrowth = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Turn Marketing Spend Into Growth
-                                </h3>
+                                <h2>How to Turn Marketing Spend Into Growth
+                                </h2>
                                 <small>February 6, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl49.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -35,7 +35,7 @@ const MarketingSpendIntoGrowth = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>The Problem Most Businesses Quietly Face</h4>
+                                <h3>The Problem Most Businesses Quietly Face</h3>
 
                                 <p>On the surface, things look fi ne. You’re “active” online. But behind the scenes, marketing often happens in pieces. 
                                     A social post here. A boosted ad there. A website update when time allows.</p>
@@ -50,7 +50,7 @@ const MarketingSpendIntoGrowth = () => {
 
                                     <br />
 
-                                <h4>Why You Can’t Ignore Digital Marketing Strategy</h4>
+                                <h3>Why You Can’t Ignore Digital Marketing Strategy</h3>
                                 <p>Think of digital marketing like telling your story in a crowded room.
                                      If your message keeps changing or isn’t clear people stop listening.</p>
 
@@ -64,7 +64,7 @@ const MarketingSpendIntoGrowth = () => {
 
                                 <br/>
 
-                                <h4>5 Reasons Hiring an Agency Supports Real Growth</h4>
+                                <h3>5 Reasons Hiring an Agency Supports Real Growth</h3>
 
                                                                 <br/>
 
@@ -104,7 +104,7 @@ const MarketingSpendIntoGrowth = () => {
                                  <br/>
 
 
-                                 <h4>How to Get Started Without the Stress</h4>
+                                 <h3>How to Get Started Without the Stress</h3>
 
                                 <p>Start by choosing an agency that listens fi rst. A reliable <b>digital marketing agency in 
                                     Thiruvananthapuram </b>will ask about your challenges,
@@ -184,7 +184,7 @@ const MarketingSpendIntoGrowth = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

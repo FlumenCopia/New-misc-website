@@ -23,7 +23,7 @@ const SmmBlog = () => {
                   />
                 </figure> */}
 
-                <h3>Why do Social Media Marketing?</h3>
+                <h2>Why do Social Media Marketing?</h2>
                 <small>October 27, 2024</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                 <p>
@@ -33,7 +33,7 @@ const SmmBlog = () => {
                   every business to have a very structured and active social media presence.
                 </p>
 
-                <h4>What exactly is social media marketing, then?</h4>
+                <h3>What exactly is social media marketing, then?</h3>
                 <p>
                   Social media marketing is the process of connecting with and communicating
                   with potential customers in order to ultimately increase sales and brand awareness.
@@ -51,7 +51,7 @@ const SmmBlog = () => {
                   />
                 </figure> */}
 
-                <h4>Why is social media marketing necessary?</h4>
+                <h3>Why is social media marketing necessary?</h3>
                 <p>
                   With the ability to reach a larger audience, social media platforms have become
                   an essential tool for many brands. Businesses may engage with their audience to:
@@ -64,7 +64,7 @@ const SmmBlog = () => {
                   <li>Build a community of followers to share and engage with your brand.</li>
                 </ul>
 
-                <h4>What do we do to help your brand take control of Social Media?</h4>
+                <h3>What do we do to help your brand take control of Social Media?</h3>
                 <ol>
                   <li><b>Social Strategy:</b>
                     <p>
@@ -105,7 +105,7 @@ const SmmBlog = () => {
                   </li>
                 </ol>
 
-                <h4>Why choose Misc Archive?</h4>
+                <h3>Why choose Misc Archive?</h3>
                 <p>
                   We are a growing digital agency with experienced and energetic marketing professionals always
                   ready to help you grow your brand. We offer services like Social Media Marketing, PPC, SEO,
@@ -122,7 +122,7 @@ const SmmBlog = () => {
           <div className="row">
             <div className="col-xs-12">
               <div className="content-box">
-                <h3>Discover how we can assist you!</h3>
+                <h2>Discover how we can assist you!</h2>
                 <p>
                   We are delighted to hear from you and are excited to learn more about your project or business.
                   Our team is always eager to provide top-notch digital marketing services tailored to your needs.

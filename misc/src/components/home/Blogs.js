@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { getBlogs, resolveMediaUrl } from '@/lib/api';
+import { fallbackBlogsCatalog } from '@/lib/blogsData';
 import styles from './Blogs.module.css';
 
 export default function BlogSection({ initialBlogs }) {
@@ -27,7 +28,7 @@ export default function BlogSection({ initialBlogs }) {
     if (initialBlogs && Array.isArray(initialBlogs) && initialBlogs.length > 0) {
       return mapBlogs(initialBlogs);
     }
-    return [];
+    return mapBlogs(fallbackBlogsCatalog.slice(0, 6));
   });
 
   useEffect(() => {

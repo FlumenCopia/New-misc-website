@@ -18,7 +18,7 @@ const SocialMediaMarketing = () => {
                   />
                 </figure> */}
 
-                                <h3>Social Media Marketing in 2026: Reach Is Dead, Community Wins</h3>
+                                <h2>Social Media Marketing in 2026: Reach Is Dead, Community Wins</h2>
                                 <small>january 17, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

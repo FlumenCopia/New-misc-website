@@ -1,18 +1,19 @@
 import { Request, Response } from "express";
 import mongoose from "mongoose";
 import { Blog } from "../models/Blog";
+import { escapeRegex } from "../utils/security";
 
 export const getBlogs = async (req: Request, res: Response): Promise<void> => {
   try {
     const page = Math.max(parseInt(req.query.page as string) || 1, 1);
-    const limit = Math.min(Math.max(parseInt(req.query.limit as string) || 20, 1), 100);
+    const limit = Math.min(Math.max(parseInt(req.query.limit as string) || 20, 1), 250);
     const skip = (page - 1) * limit;
 
     const filter: any = {};
 
     // Search by title or slug
     if (req.query.search) {
-      const searchRegex = new RegExp(req.query.search as string, "i");
+      const searchRegex = new RegExp(escapeRegex(String(req.query.search).slice(0, 120)), "i");
       filter.$or = [{ title: searchRegex }, { slug: searchRegex }, { excerpt: searchRegex }];
     }
 

@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
-import { getBlogs, getServices } from '@/lib/api';
+import { getAllBlogs, getServices } from '@/lib/api';
+import { isConsolidatedBlogSlug } from '@/lib/blogsData';
 import { SITE_URL } from '@/lib/seo';
 
 export const revalidate = 3600;
@@ -33,6 +34,8 @@ export default async function sitemap() {
     { path: '/services/graphic-designing', priority: 0.85, changeFrequency: 'monthly' },
     { path: '/services/miscaudibles', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/Neyyattinkara', priority: 0.85, changeFrequency: 'weekly' },
+    { path: '/portfolio', priority: 0.85, changeFrequency: 'monthly' },
+    { path: '/pricing', priority: 0.9, changeFrequency: 'monthly' },
     { path: '/about', priority: 0.8, changeFrequency: 'monthly' },
     { path: '/blog', priority: 0.85, changeFrequency: 'daily' },
     { path: '/career', priority: 0.7, changeFrequency: 'weekly' },
@@ -54,6 +57,7 @@ export default async function sitemap() {
   }
 
   for (const slug of getStaticBlogSlugs()) {
+    if (isConsolidatedBlogSlug(slug)) continue;
     const fullUrl = `${SITE_URL}/blog/${encodeURIComponent(slug).replace(/%26/g, '&')}`;
     if (!urlMap.has(fullUrl)) {
       urlMap.set(fullUrl, {
@@ -68,7 +72,7 @@ export default async function sitemap() {
   try {
     const [cmsServices, cmsBlogs] = await Promise.all([
       getServices(true),
-      getBlogs({ limit: 500 }),
+      getAllBlogs({ status: 'published', maxPages: 10 }),
     ]);
 
     if (Array.isArray(cmsServices)) {
@@ -89,8 +93,8 @@ export default async function sitemap() {
 
     if (Array.isArray(cmsBlogs)) {
       for (const b of cmsBlogs) {
-        if (!b?.slug) continue;
-        const fullUrl = `${SITE_URL}/blog/${encodeURIComponent(b.slug)}`;
+        if (!b?.slug || isConsolidatedBlogSlug(b.slug)) continue;
+        const fullUrl = `${SITE_URL}/blog/${encodeURIComponent(b.slug).replace(/%26/g, '&')}`;
         const alreadyExists = Array.from(urlMap.keys()).some(
           (k) => k.toLowerCase() === fullUrl.toLowerCase()
         );

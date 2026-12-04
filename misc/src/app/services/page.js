@@ -7,9 +7,9 @@ import { getServices, getServiceBySlug, getSettings } from '@/lib/api';
 import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Digital Marketing, SEO, Web & Mobile App Development Services in Thiruvananthapuram, Kerala | MiscArchive',
+  title: 'Digital Marketing, Web & App Services | MiscArchive',
   description:
-    'Explore MiscArchive services across Thiruvananthapuram (Trivandrum), Kerala, and India: SEO, Google Ads (SEM), SMM, custom Next.js websites, Android & iOS mobile apps, and branding.',
+    'Explore SEO, Google Ads, social media marketing, branding, Next.js websites & Android/iOS mobile app development by MiscArchive in Thiruvananthapuram.',
   path: '/services',
   keywords:
     'Digital Marketing Services Thiruvananthapuram, SEO Company Trivandrum, Web & Mobile App Development Kerala India, Branding Agency',

@@ -11,8 +11,8 @@ const GuidetoReadingAdMetrics = () => {
                             <div className="blog-post">
 
 
-                                <h3>A Practical Guide to Reading Ad Metrics
-                                </h3>
+                                <h2>A Practical Guide to Reading Ad Metrics
+                                </h2>
                                 <small>March 05 , 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl56.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -38,7 +38,7 @@ const GuidetoReadingAdMetrics = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why Looking at the Wrong Metrics Hurts Growth</h4>
+                                <h3>Why Looking at the Wrong Metrics Hurts Growth</h3>
 
                                 <p>When you focus on surface-level metrics, decisions become guesswork. 
                                     You might double down on ads that feel popular but don’t drive action.
@@ -56,7 +56,7 @@ const GuidetoReadingAdMetrics = () => {
 
                             
 
-                                <h4>Five Metrics That Actually Tell the Truth</h4>
+                                <h3>Five Metrics That Actually Tell the Truth</h3>
                                 <p>You don’t need to track everything your dashboard shows.
                                      You just need to track what reflects real behavior.</p>
 
@@ -98,7 +98,7 @@ const GuidetoReadingAdMetrics = () => {
                                  <br/>
 
 
-                                 <h4>How to Read Metrics Without Overthinking Them</h4>
+                                 <h3>How to Read Metrics Without Overthinking Them</h3>
 
                                 <p>Start simple. One campaign, one goal. Review results weekly, not hourly.
                                      Look at metrics together instead of in isolation.</p>
@@ -176,7 +176,7 @@ const GuidetoReadingAdMetrics = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

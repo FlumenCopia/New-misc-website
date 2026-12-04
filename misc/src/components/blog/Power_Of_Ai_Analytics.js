@@ -13,8 +13,8 @@ function Power_Of_Ai_Analytics() {
    
  
 
-                                <h3>From Data to Decisions: The Power of AI Analytics
-                                </h3>
+                                <h2>From Data to Decisions: The Power of AI Analytics
+                                </h2>
                                 <small>december 16, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                                
 

@@ -23,7 +23,7 @@ const EEATandAEO = () => {
                   />
                 </figure> */}
 
-                                <h3>How to Win Search Trust in 2025 with EEAT and AEO</h3>
+                                <h2>How to Win Search Trust in 2025 with EEAT and AEO</h2>
                                 <small>November 01, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>
@@ -39,7 +39,7 @@ const EEATandAEO = () => {
 
 
 
-                                <h4>Why EEAT Matters More Than Ever</h4>
+                                <h3>Why EEAT Matters More Than Ever</h3>
                                 <p>
 
                                     Think of EEAT as your website’s personality test. It tells both Google and humans: “We know our stuff, we’ve been there, and you can trust us.”
@@ -60,7 +60,7 @@ const EEATandAEO = () => {
 
 
 
-                                <h4>The Future is AEO: From Search to Answers</h4>
+                                <h3>The Future is AEO: From Search to Answers</h3>
                                 <p>The rise of AI has introduced a new frontier: Answer Engine Optimization (AEO).
                                     AEO is about being the answer that digital assistants, smart speakers, and AI search tools choose to share. In simple words, if EEAT is your foundation, AEO is your megaphone.
 
@@ -81,7 +81,7 @@ const EEATandAEO = () => {
 
 
 
-                                <h4>5 Practical Ways to Strengthen EEAT and AEO</h4>
+                                <h3>5 Practical Ways to Strengthen EEAT and AEO</h3>
 
                                 <h6>1. Lead with Real Experience</h6>
                                 <p>People—and Google—can tell when content comes from real, firsthand experience. Share project outcomes, behind-the-scenes stories, client testimonials, or original photos. It’s more than storytelling, it’s proof that what you’re sharing is authentic and trustworthy.
@@ -103,13 +103,13 @@ const EEATandAEO = () => {
 
 
 
-                                <h4>Why Ignoring This Will Cost You</h4>
+                                <h3>Why Ignoring This Will Cost You</h3>
 
                                 <p>Old SEO tactics are like using a flip phone in a smartphone world; they work technically, but barely. Focusing only on keywords and links might bring short-term boosts, but it won’t build long-term trust.</p>
 
                                 <p>Without EEAT and AEO, you risk being replaced by competitors who feel more authentic and helpful. And once your credibility slips, recovery may take a very long time and consistency.</p>
 
-                                <h4>It’s Time to Future-Proof Your SEO</h4>
+                                <h3>It’s Time to Future-Proof Your SEO</h3>
                                 <p>Blending EEAT and AEO gives your content more than just visibility; it gives it weight. You’re not just showing up in search results; you’re showing up as the most credible, relevant answer.</p>
 
                                 <p>So, stop chasing algorithms and start building authority. Let your experience, voice, and values speak louder than your keywords. Because in 2025, Google doesn’t just rank what’s optimized, it ranks what it finds authentic.</p>

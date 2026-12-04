@@ -4,7 +4,7 @@ import React, { useState, useEffect, useMemo } from 'react';
 import Link from 'next/link';
 import styles from './CommonBlogTemplate.module.css';
 import { getUnifiedBlog, normalizeBlog, extractTableOfContentsFromHtml, getRelatedBlogs } from '@/lib/blogsData';
-import { submitEnquiry } from '@/lib/api';
+import { submitEnquiryWithFallback } from '@/lib/api';
 import { trackLead } from '@/lib/analytics';
 
 export default function CommonBlogTemplate({ slug, initialBlog = null, fallback = null }) {
@@ -16,6 +16,9 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
   const [newsletterLoading, setNewsletterLoading] = useState(false);
 
   useEffect(() => {
+    if (initialBlog?.contentHtml) {
+      return;
+    }
     let isMounted = true;
     if (slug) {
       getUnifiedBlog(slug).then((unified) => {
@@ -27,7 +30,7 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
     return () => {
       isMounted = false;
     };
-  }, [slug]);
+  }, [slug, initialBlog]);
 
   const {
     title,
@@ -101,7 +104,7 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
     setNewsletterStatus(null);
 
     try {
-      const res = await submitEnquiry({
+      const res = await submitEnquiryWithFallback({
         name: 'Blog Newsletter Subscriber',
         email: cleanedEmail,
         service: 'Blog Newsletter Subscription',
@@ -109,14 +112,10 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
         message: `Subscribed from blog article /blog/${slug || 'general'}`,
         formSource: 'newsletter',
       });
-      if (res && res.success) {
-        trackLead('blog_newsletter', slug || 'general');
-        setNewsletterStatus('success');
-        setNewsletterEmail('');
-      } else {
-        throw new Error(res?.message || 'Subscription failed');
-      }
-    } catch (err) {
+      trackLead(res.viaFallback ? 'blog_newsletter_fallback' : 'blog_newsletter', slug || 'general');
+      setNewsletterStatus('success');
+      setNewsletterEmail('');
+    } catch {
       setNewsletterStatus('error');
     } finally {
       setNewsletterLoading(false);
@@ -177,7 +176,11 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
               src={featuredImage}
               alt={title}
               className={styles.heroImage}
+              width={1200}
+              height={630}
               loading="eager"
+              fetchPriority="high"
+              decoding="async"
             />
           </div>
         )}
@@ -203,12 +206,27 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
                 <p className={styles.takeawayLead}>
                   Ad budgets can amplify ideas, but only strategy gives them direction.
                 </p>
-                <h3 className={styles.takeawayBold}>
+                <h2 className={styles.takeawayBold}>
                   Let MiscArchive help you turn your ideas into stories that connect and convert.
-                </h3>
+                </h2>
                 <p className={styles.takeawayNote}>
                   Because real growth starts with clarity, not cash.
                 </p>
+                <div className={styles.takeawayActions}>
+                  <Link
+                    href="/contact"
+                    className={styles.takeawayPrimaryCta}
+                    onClick={() => trackLead('blog_takeaway_cta', slug || 'general')}
+                  >
+                    Book Free Strategy Call →
+                  </Link>
+                  <Link href="/pricing" className={styles.takeawaySecondaryCta}>
+                    View Pricing
+                  </Link>
+                  <Link href="/services/digital-marketing" className={styles.takeawaySecondaryCta}>
+                    Explore Services
+                  </Link>
+                </div>
               </div>
 
               {/* FILED UNDER Tags */}
@@ -229,7 +247,7 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
                   <div className={styles.authorAvatarCircle}>M</div>
                   <div className={styles.authorTextContent}>
                     <span className={styles.authorEyebrow}>WRITTEN BY</span>
-                    <h4 className={styles.authorNameTitle}>MiscArchive Editorial Team</h4>
+                    <h3 className={styles.authorNameTitle}>MiscArchive Editorial Team</h3>
                     <p className={styles.authorDescription}>
                       Field-tested perspectives on digital marketing, design systems, search intelligence, and sustainable business growth from the strategists and engineers at MiscArchive.
                     </p>
@@ -263,6 +281,12 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
                   <div
                     className={styles.tocHeader}
                     onClick={() => setTocOpen(!tocOpen)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setTocOpen(!tocOpen);
+                      }
+                    }}
                     role="button"
                     tabIndex={0}
                     aria-expanded={tocOpen}
@@ -299,9 +323,14 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
                 </p>
 
                 <form onSubmit={handleNewsletterSubmit} className={styles.newsletterForm}>
+                  <label htmlFor="blog-sidebar-newsletter" className="sr-only">
+                    Email address
+                  </label>
                   <input
+                    id="blog-sidebar-newsletter"
                     type="email"
                     placeholder="Your email address"
+                    aria-label="Email address for marketing insights"
                     className={styles.newsletterInput}
                     value={newsletterEmail}
                     onChange={(e) => setNewsletterEmail(e.target.value)}
@@ -360,7 +389,15 @@ export default function CommonBlogTemplate({ slug, initialBlog = null, fallback 
               {relatedArticles.map((rel, idx) => (
                 <article key={rel.slug || idx} className={styles.relatedCardItem}>
                   <Link href={`/blog/${rel.slug}`} className={styles.relatedCardImageLink} tabIndex={-1}>
-                    <img src={rel.featuredImage} alt={rel.title} className={styles.relatedCardImage} loading="lazy" />
+                    <img
+                      src={rel.featuredImage}
+                      alt={rel.title}
+                      className={styles.relatedCardImage}
+                      width={400}
+                      height={240}
+                      loading="lazy"
+                      decoding="async"
+                    />
                   </Link>
 
                   <span className={styles.relatedCardCategory}>{rel.category}</span>

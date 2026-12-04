@@ -21,7 +21,7 @@ export default async function page() {
     return (
                 <div>
             <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Blog', url: '/blog' }, { name: blog?.title || 'Why Retargeting Won’t Save Bad Ads', url: `/blog/${SLUG}` }])} />
-            <JsonLd data={getBlogPostingSchema({ title: blog?.title || 'Why Retargeting Won’t Save Bad Ads', description: blog?.seoDescription || blog?.excerpt || blog?.shortDescription, url: `/blog/${SLUG}`, image: blog?.featuredImage || blog?.image, publishDate: blog?.publishDate || blog?.createdAt, author: blog?.author, category: blog?.category })} />
+            <JsonLd data={getBlogPostingSchema({ title: blog?.title || 'Why Retargeting Won’t Save Bad Ads', description: blog?.seoDescription || blog?.excerpt || blog?.shortDescription, url: `/blog/${SLUG}`, image: blog?.featuredImage || blog?.image, publishDate: blog?.publishDate || blog?.createdAt, dateModified: blog?.updatedAt || blog?.publishDate || blog?.createdAt, author: blog?.author, category: blog?.category })} />
             <Header />
             <Blogtitle title={blog?.title || "Why Retargeting Won’t Save Bad Ads"} />
             <CmsBlogArticle slug={SLUG} initialBlog={blog} fallback={<RetargetingWontSaveBadAds />} />

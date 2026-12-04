@@ -14,8 +14,8 @@ const MarketingSoul = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Use AI Without Losing Your Marketing Soul
-                                </h3>
+                                <h2>How to Use AI Without Losing Your Marketing Soul
+                                </h2>
                                 <small>November 10, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                                 <p>Ever scrolled past a brand post and thought, “Did a robot write this?”
                                     You’re probably right. AI has become every marketer’s favorite sidekick; spitting out captions, campaign ideas, and reports faster than we can sip our coffee.
@@ -34,7 +34,7 @@ const MarketingSoul = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why Marketers Need to Rethink How They Use AI</h4>
+                                <h3>Why Marketers Need to Rethink How They Use AI</h3>
 
                                 <p>AI tools can predict, analyze, and automate almost anything. They help you reach more people, spend less time, and make more data-driven decisions.</p>
                                 <p>
@@ -44,7 +44,7 @@ const MarketingSoul = () => {
                                     So, ethical AI isn’t just a nice idea; it’s your competitive edge.
 
                                 </p>
-                                <h4>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h4>
+                                <h3>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h3>
                                 <h6>1. Use Data to Listen, Not Spy</h6>
                                 <p>
                                     AI can reveal what your audience clicks, likes, or skips,  but don’t turn that insight into surveillance.
@@ -90,7 +90,7 @@ const MarketingSoul = () => {
 
                                 <p>The purpose isn’t to be perfect, it’s to remain accountable.</p>
 
-                                <h4>The Future: AI with Human Conscience</h4>
+                                <h3>The Future: AI with Human Conscience</h3>
 
 
                                 <p>AI isn't here to take your creativity; it's here to help you be creative.
@@ -163,7 +163,7 @@ const MarketingSoul = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

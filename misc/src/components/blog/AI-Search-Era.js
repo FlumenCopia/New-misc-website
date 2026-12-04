@@ -23,7 +23,7 @@ const AISearchEra = () => {
                   />
                 </figure> */}
 
-                                <h3>Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era</h3>
+                                <h2>Why Your Website Feels Invisible: A Guide to Winning Back Clicks in the AI Search Era</h2>
                                 <small>November 01, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>Ever had that sinking feeling when your page still ranks high on Google, but your analytics chart looks like it’s on a diet? You didn’t break your SEO. Quietly, drastically, and a little unfairly, the rules just changed.</p>
@@ -32,7 +32,7 @@ const AISearchEra = () => {
                                 <p>Let’s break down what’s happening and how you can claim your audience’s attention back.</p>
 
 
-                                <h4>Why Top Rankings Don’t Guarantee Clicks Anymore</h4>
+                                <h3>Why Top Rankings Don’t Guarantee Clicks Anymore</h3>
                                 <p>
 
                                     Once upon a time, ranking on page one was the dream. You showed up there, and traffic naturally followed. Now? It’s like setting up a store behind a giant LED screen; you’re there, but no one’s peeking in.
@@ -58,7 +58,7 @@ const AISearchEra = () => {
 
 
 
-                                <h4>What Happens If You Pretend Nothing’s Changed</h4>
+                                <h3>What Happens If You Pretend Nothing’s Changed</h3>
 
 
                                 <p>If you keep doing SEO the old-fashioned way, long blogs, keyword stacking, and praying to the Google gods, you’re missing the bigger shift. Your content might look great to humans, but if AI can’t recognize its value, it’s like shouting into the void.</p>
@@ -77,7 +77,7 @@ const AISearchEra = () => {
 
 
 
-                                <h4>5 Real Ways to Stay Visible in the AI Era</h4>
+                                <h3>5 Real Ways to Stay Visible in the AI Era</h3>
 
                                 <h6>1. Start With the Answer, Not the Story</h6>
                                 <p>Attention spans are short, and AI doesn’t have patience. Put your main point up front.</p>
@@ -98,13 +98,13 @@ const AISearchEra = () => {
 
 
 
-<h4>Adapting Is the New Advantage</h4>
+<h3>Adapting Is the New Advantage</h3>
 <p>Search is evolving faster than ever, but that doesn’t mean your traffic has to vanish. The brands that stay flexible, experiment, and listen to what audiences actually need will always stay in the game.</p>
 
 <p>You don’t have to outsmart the algorithm, you just have to understand what it’s trying to do: help people find the best answers. Be that answer.</p>
 
 
-<h4>Ready to Reclaim Your Digital Space?</h4>
+<h3>Ready to Reclaim Your Digital Space?</h3>
 
 
 <p>If your traffic has dipped and you’re unsure where to start, don’t sweat it.</p>

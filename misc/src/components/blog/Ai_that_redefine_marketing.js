@@ -14,9 +14,9 @@ function Ai_that_redefine_marketing() {
                             <div className="blog-post">
 
 
-                                <h3>Game-Changing AI Tools That Will Redefine Marketing in 
+                                <h2>Game-Changing AI Tools That Will Redefine Marketing in 
 2026 
-                                </h3>
+                                </h2>
                                 <small>ecember 17, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                               <p><img src='/assets/images/blogs/bl16.png' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
 </p>

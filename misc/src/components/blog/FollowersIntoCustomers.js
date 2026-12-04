@@ -18,7 +18,7 @@ const FollowersIntoCustomers = () => {
                   />
                 </figure> */}
 
-                                <h3>How Brands Can Turn Followers into Customers</h3>
+                                <h2>How Brands Can Turn Followers into Customers</h2>
                                 <small>january 30, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 

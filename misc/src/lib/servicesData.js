@@ -787,9 +787,187 @@ export function normalizeService(raw, fallback = null) {
       btnText: 'Speak With an Expert',
       btnRoute: '/contact',
     },
+    faqs:
+      Array.isArray(s.faqs) && s.faqs.length > 0
+        ? s.faqs
+        : Array.isArray(base.faqs) && base.faqs.length > 0
+          ? base.faqs
+          : getDefaultServiceFaqs(s.slug || base.slug || ''),
     order: typeof s.order === 'number' ? s.order : (base.order || 0),
     isActive: s.isActive !== false,
   };
+}
+
+export function getDefaultServiceFaqs(slug) {
+  const SERVICE_FAQS_BY_SLUG = {
+    'digital-marketing': [
+      {
+        q: 'What digital marketing services does MiscArchive offer in Thiruvananthapuram?',
+        a: 'MiscArchive provides full-funnel digital marketing from Thiruvananthapuram, including Search Engine Optimization (SEO), Google Ads & Search Engine Marketing (SEM), Social Media Marketing (SMM), Email Marketing, Answer Engine Optimization (AEO), and conversion-focused landing pages.',
+      },
+      {
+        q: 'Does MiscArchive work with businesses outside Thiruvananthapuram and Kerala?',
+        a: 'Yes. While our headquarters is in Kowdiar, Thiruvananthapuram with a training and service hub in Neyyattinkara, we partner with local Kerala businesses, Technopark startups, and national brands across India.',
+      },
+      {
+        q: 'How does MiscArchive measure digital marketing campaign performance?',
+        a: 'Every campaign is tracked through GA4 conversion events, organic ranking visibility, qualified enquiry volume, cost per lead, and transparent sprint reporting aligned to your revenue goals.',
+      },
+      {
+        q: 'How do I start a digital marketing project with MiscArchive?',
+        a: 'Book a consultation through our contact form or call +91 96330 22773. We begin with a technical audit, competitor benchmark, and channel roadmap tailored to your market.',
+      },
+    ],
+    'web-development': [
+      {
+        q: 'What technologies does MiscArchive use for web and mobile app development?',
+        a: 'Our Thiruvananthapuram engineering team builds high-speed websites and web portals with Next.js and React, alongside cross-platform Android and iOS mobile apps using React Native and Flutter.',
+      },
+      {
+        q: 'Are websites built by MiscArchive optimized for Google SEO and Core Web Vitals?',
+        a: 'Yes. Every website is architected with server-side rendering or static optimization, clean semantic HTML5 headings, schema markup, image compression, and responsive mobile-first layouts built for Core Web Vitals.',
+      },
+      {
+        q: 'Do you build custom e-commerce websites and business portals in Kerala?',
+        a: 'Yes. We design and engineer custom e-commerce storefronts, payment gateway integrations, booking systems, headless CMS workflows, and API-connected dashboards.',
+      },
+      {
+        q: 'Does MiscArchive provide ongoing website maintenance and technical support?',
+        a: 'Yes. We offer post-launch performance monitoring, security updates, content workflow support, and feature iterations after launch.',
+      },
+    ],
+    'mobile-app-development': [
+      {
+        q: 'Does MiscArchive develop both Android and iOS mobile applications?',
+        a: 'Yes. We build cross-platform mobile apps for Android and iOS using Flutter and React Native, as well as native mobile builds depending on performance and device integration needs.',
+      },
+      {
+        q: 'Can you connect a mobile app with an existing website or backend CRM?',
+        a: 'Yes. We develop REST and webhook integrations that sync user accounts, product catalogs, payments, notifications, and leads between your website, mobile app, and backend systems.',
+      },
+      {
+        q: 'Do you handle Play Store and Apple App Store deployment?',
+        a: 'Yes. Our team supports store listing preparation, release packaging, compliance checks, and post-launch app updates.',
+      },
+    ],
+    seo: [
+      {
+        q: 'What is included in MiscArchive’s SEO services in Trivandrum?',
+        a: 'Our SEO programs cover technical site audits, crawlability and indexation fixes, keyword and search-intent mapping, on-page optimization, Local SEO and Google Business Profile signals, Schema.org structured data, and editorial authority building.',
+      },
+      {
+        q: 'Does MiscArchive optimize websites for AI Overviews, ChatGPT, and Perplexity (AEO & GEO)?',
+        a: 'Yes. Alongside traditional Google rankings, we structure question-and-answer sections, entity-rich copy, valid JSON-LD schemas, and llms.txt discovery signals for answer engines and generative search.',
+      },
+      {
+        q: 'How do Local SEO campaigns help Thiruvananthapuram businesses rank on Google Maps?',
+        a: 'We align on-page location relevance, consistent NAP details, LocalBusiness schema, service-area content, and Google Business Profile optimization to capture local map-pack and “near me” searches.',
+      },
+      {
+        q: 'When do SEO improvements typically begin showing measurable progress?',
+        a: 'Technical fixes improve crawlability and indexing quickly, while competitive keyword rankings and sustained organic traffic build steadily over structured multi-month execution sprints.',
+      },
+    ],
+    sem: [
+      {
+        q: 'What paid advertising platforms does MiscArchive manage for Search Engine Marketing?',
+        a: 'We manage Google Search Ads, Display Ads, Performance Max, YouTube campaigns, and retargeting funnels engineered to capture high-intent commercial buyers.',
+      },
+      {
+        q: 'How does MiscArchive reduce wasted ad spend in Google Ads?',
+        a: 'We segment campaigns by match intent, maintain negative keyword lists, align ad copy with dedicated landing pages, and track real form enquiries instead of vanity clicks.',
+      },
+      {
+        q: 'Can Google Ads and SEO work together for faster lead generation?',
+        a: 'Yes. SEM delivers immediate visibility on competitive commercial queries while SEO builds compounding long-term organic traffic and lowers blended customer acquisition costs.',
+      },
+    ],
+    smm: [
+      {
+        q: 'Which social media platforms does MiscArchive manage for brands?',
+        a: 'We manage Instagram, LinkedIn, Facebook, X (Twitter), and short-form video channels with platform-native creative calendars, reels, copywriting, and paid social amplification.',
+      },
+      {
+        q: 'How does social media marketing support lead generation and brand trust?',
+        a: 'Consistent storytelling, educational carousels, creator-led video, and targeted Meta/LinkedIn lead ads keep your brand visible and route engaged audiences toward consultations or purchases.',
+      },
+      {
+        q: 'Does MiscArchive produce social media creatives and reels in-house?',
+        a: 'Yes. Our Thiruvananthapuram creative and design team handles static graphics, motion hooks, copywriting, and campaign creative testing under one roof.',
+      },
+    ],
+    email: [
+      {
+        q: 'What types of email marketing campaigns does MiscArchive build?',
+        a: 'We design automated welcome sequences, lead-nurturing drip workflows, product launch newsletters, re-engagement flows, and segmented promotional broadcasts.',
+      },
+      {
+        q: 'How do you improve email open rates, deliverability, and conversions?',
+        a: 'We configure sender authentication (SPF, DKIM, DMARC guidance), clean list segmentation, concise subject-line testing, and responsive email templates with clear calls to action.',
+      },
+      {
+        q: 'Can email automation integrate with website lead forms and e-commerce checkouts?',
+        a: 'Yes. Website enquiries and customer milestones can trigger personalized follow-up sequences automatically.',
+      },
+    ],
+    'graphic-designing': [
+      {
+        q: 'What graphic design deliverables does MiscArchive create?',
+        a: 'We create social media creatives, pitch decks, brochures, packaging systems, event collateral, digital ad banners, and campaign UI visuals aligned with your brand guidelines.',
+      },
+      {
+        q: 'Do you deliver print-ready files as well as digital web formats?',
+        a: 'Yes. You receive source files alongside press-ready CMYK PDFs for print and lightweight, web-optimized WebP/PNG/SVG assets for digital channels.',
+      },
+      {
+        q: 'Can MiscArchive refresh existing brand marketing collateral without a full rebrand?',
+        a: 'Yes. We can modernize campaign templates, typography hierarchy, and digital visuals while preserving your established logo and core palette.',
+      },
+    ],
+    miscaudibles: [
+      {
+        q: 'What audio and podcast production services does Misc Audibles provide?',
+        a: 'Misc Audibles offers end-to-end podcast production, audiobook narration, commercial voiceovers, sonic branding, sound design, and multi-language dubbing from our Thiruvananthapuram studio.',
+      },
+      {
+        q: 'Do you master audiobooks and podcasts to platform standards?',
+        a: 'Yes. Every episode and audiobook chapter goes through multi-track dialogue cleanup, loudness normalization, and ACX/streaming-ready mastering.',
+      },
+      {
+        q: 'Can Misc Audibles produce branded audio ads and regional language voiceovers?',
+        a: 'Yes. We cast voice talent and produce custom audio identities, commercials, and regional or bilingual narration for digital campaigns.',
+      },
+    ],
+    branding: [
+      {
+        q: 'What is included in a complete brand identity project at MiscArchive?',
+        a: 'Our branding engagements include brand positioning, verbal tone-of-voice, logo system design, color palettes, typography pairings, visual motifs, and a practical brand guidelines handbook.',
+      },
+      {
+        q: 'Who benefits most from strategic branding services in Kerala and India?',
+        a: 'Growing startups, retail and healthcare businesses, and established organizations repositioning for premium or national markets rely on cohesive branding to stand out and command trust.',
+      },
+      {
+        q: 'Do you also apply the new brand identity to our website and social media?',
+        a: 'Yes. Because MiscArchive combines brand design, web engineering, and digital marketing, we roll out your new identity consistently across digital touchpoints.',
+      },
+    ],
+    'rpa-ai': [
+      {
+        q: 'How can RPA and AI automation help small and mid-sized businesses?',
+        a: 'Robotic Process Automation and custom AI workflows eliminate repetitive manual tasks such as data entry, invoice handling, CRM lead routing, document extraction, and tier-one customer support.',
+      },
+      {
+        q: 'Does MiscArchive build custom AI chatbots for business websites and customer support?',
+        a: 'Yes. We design controlled conversational assistants integrated with your knowledge base and enquiry pipelines to qualify leads and answer common customer questions cleanly.',
+      },
+      {
+        q: 'Can automation tools integrate with our existing ERP or CRM?',
+        a: 'Yes. We connect workflow automations via APIs and webhooks so existing business tools share accurate data without manual re-entry.',
+      },
+    ],
+  };
+  return SERVICE_FAQS_BY_SLUG[slug] || [];
 }
 
 /**

@@ -11,8 +11,8 @@ const UgcQuietlyOutperforms = () => {
                             <div className="blog-post">
 
 
-                                <h3>Why UGC Quietly Outperforms Paid Ads
-                                </h3>
+                                <h2>Why UGC Quietly Outperforms Paid Ads
+                                </h2>
                                 <small>February 3, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl45.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -36,7 +36,7 @@ const UgcQuietlyOutperforms = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>The Real Problem With Traditional Ads</h4>
+                                <h3>The Real Problem With Traditional Ads</h3>
                                 <p>Ads aren’t broken. People are just tired.</p>
                                 <p>Tired of perfect visuals <br/>
                                     Tired of scripted smiles. <br/>
@@ -50,7 +50,7 @@ const UgcQuietlyOutperforms = () => {
                                
 
                                 <br/>
-                                <h4>Why This Blog Matters Now</h4>
+                                <h3>Why This Blog Matters Now</h3>
                                  <p>Whether you’re a growing startup or working with the <b>best digital marketing agency</b> in Trivandrum, 
                                     ignoring UGC in 2026 is like ignoring word-of-mouth in the 90s.</p>
 
@@ -59,7 +59,7 @@ const UgcQuietlyOutperforms = () => {
 
                                     <br />
 
-                                <h4>Five Reasons UGC Works Better Than Ads</h4>
+                                <h3>Five Reasons UGC Works Better Than Ads</h3>
 
                                 <p><b>1. It Sounds Human (Because It Is)</b></p>
                                 <p>UGC doesn’t try to impress. It just exists. And that’s why it works.</p>
@@ -100,7 +100,7 @@ const UgcQuietlyOutperforms = () => {
                                 
                             <br/>
 
-                                <h4>How to Use UGC Without Forcing It</h4>
+                                <h3>How to Use UGC Without Forcing It</h3>
 
                                 <p>Start by listening.</p>
                                 <p>Pay attention to reviews, messages, tagged posts, and casual mentions.
@@ -178,7 +178,7 @@ const UgcQuietlyOutperforms = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

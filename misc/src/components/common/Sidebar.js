@@ -4,7 +4,7 @@
 import React, { useState, useEffect } from "react";
 import { createPortal } from "react-dom";
 import styles from "./Sidebar.module.css";
-import { submitEnquiry } from "@/lib/api";
+import { submitEnquiryWithFallback } from "@/lib/api";
 import { trackLead } from "@/lib/analytics";
 
 export default function Sidebar({ isOpen, onClose }) {
@@ -80,60 +80,28 @@ export default function Sidebar({ isOpen, onClose }) {
     };
 
     try {
-      const res = await submitEnquiry(payload);
-      if (res && res.success) {
-        trackLead("sidebar_enquiry", payload.service);
-        setStatus({
-          type: "success",
-          message:
-            "Thank you! Your enquiry has been received successfully. Our team will get back to you shortly.",
-        });
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          service: "",
-          message: "",
-        });
-        setIsSubmitting(false);
-        return;
-      }
-      throw new Error(res?.message || "Submission failed");
-    } catch (cmsErr) {
-      // Server-side fallback relay
-      try {
-        const relayRes = await fetch("/api/enquiry-fallback", {
-          method: "POST",
-          headers: { "Content-Type": "application/json" },
-          body: JSON.stringify(payload),
-        });
-        const relayJson = await relayRes.json();
-        if (!relayRes.ok || !relayJson.success) {
-          throw new Error("Relay failed");
-        }
-
-        trackLead("sidebar_enquiry_fallback", payload.service);
-        setStatus({
-          type: "success",
-          message:
-            "Thank you! Your enquiry has been received successfully. Our team will get back to you shortly.",
-        });
-        setFormData({
-          name: "",
-          email: "",
-          phone: "",
-          service: "",
-          message: "",
-        });
-      } catch (fallbackErr) {
-        setStatus({
-          type: "error",
-          message:
-            "Something went wrong while submitting. Please try again or reach out to us directly.",
-        });
-      } finally {
-        setIsSubmitting(false);
-      }
+      const res = await submitEnquiryWithFallback(payload);
+      trackLead(res.viaFallback ? "sidebar_enquiry_fallback" : "sidebar_enquiry", payload.service);
+      setStatus({
+        type: "success",
+        message:
+          "Thank you! Your enquiry has been received successfully. Our team will get back to you shortly.",
+      });
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        service: "",
+        message: "",
+      });
+    } catch {
+      setStatus({
+        type: "error",
+        message:
+          "Something went wrong while submitting. Please try again or reach out to us directly.",
+      });
+    } finally {
+      setIsSubmitting(false);
     }
   };
 

@@ -14,7 +14,7 @@ const MarketingChangingBusiness = () => {
                             <div className="blog-post">
 
 
-                                <h3>How Is Digital Marketing Changing Business ?  </h3>
+                                <h2>How Is Digital Marketing Changing Business ?  </h2>
                                 <small>November 4, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>You have got a great product, a passionate team, and a story worth sharing — but somehow, your
@@ -33,8 +33,8 @@ watching it crash from the shore.</p>
 
 <hr style={{marginTop:'30px',marginBottom:'30px'}}></hr>
 
-<h4>Why You cannot Ignore It Anymore
-</h4>
+<h3>Why You cannot Ignore It Anymore
+</h3>
 <p>Imagine running a store on a quiet street where no one walks by. That is what running a business
 without a best digital marketing looks like in 2025. People do not just shop online anymore — they
 live there. So choosing a best digital marketing agency is important.
@@ -46,8 +46,8 @@ audience is constantly online — searching, comparing, and deciding.</p>
 
 <p>Ignoring digital marketing today means letting your competitors take the spotlight while you fade into
 the background.</p>
-<h4>1. It is Making Businesses More <a href='https://www.facebook.com/miscarchives' style={{  textDecoration: 'underline' }}><b>Human</b></a> 
-</h4>
+<h3>1. It is Making Businesses More <a href='https://www.facebook.com/miscarchives' style={{  textDecoration: 'underline' }}><b>Human</b></a> 
+</h3>
 <p>Sounds ironic, right? “Digital” marketing making us more human? But it is true.
 Through storytelling, social media engagement, and authentic content, brands can now connect on
 a personal level.
@@ -57,8 +57,8 @@ meaningful interactions. Whether it is a cheeky tweet, a behind-the-scenes reel,
 digital marketing gives businesses a soul.</p>
 
 
-<h4>2. It’s Leveling the Playing Field
-</h4>
+<h3>2. It’s Leveling the Playing Field
+</h3>
 <p>Once upon a time, only big brands with massive budgets could dominate the market.
 But what about digital marketing? It is the great equalizer.
 </p>
@@ -70,8 +70,8 @@ globally with just an online page and smart SEO.</p>
 <p>You do not need a million-dollar ad campaign anymore — you just need creativity, consistency, and a
 strong digital strategy</p>
 
-<h4>3. It Turns Data Into Direction
-</h4>
+<h3>3. It Turns Data Into Direction
+</h3>
 
 
 <p>Let us be honest — guessing what customers want is like throwing darts blindfolded.
@@ -85,8 +85,8 @@ products.</p>
 <p>It is not magic — it is measurement. And it is transforming how businesses grow.</p>
 
 
-<h4>4. It Builds Communities, Not Just Customers.
-</h4>
+<h3>4. It Builds Communities, Not Just Customers.
+</h3>
 
 <p>Think about your favorite brand. Chances are, you do not just buy their products — you follow them,
 engage with them, maybe even wear their merch. That is the community</p>
@@ -98,8 +98,8 @@ name — it becomes an experience.</p>
 
 <p>And that kind of loyalty? You cannot buy it with ads. You earn it with connection.
 </p>
-<h4>5. It Keeps Businesses Flexible and Future-Ready
-</h4>
+<h3>5. It Keeps Businesses Flexible and Future-Ready
+</h3>
 <p>The digital world moves fast — like blink-and-it’s-changed fast.
 But here is the upside: brands that embrace digital marketing can adapt just as quickly</p>
 
@@ -112,8 +112,8 @@ But here is the upside: brands that embrace digital marketing can adapt just as 
 <p>Digital marketing keeps your business alive and evolving, ready for whatever the next big thing might
 be.
 </p>
-<h4>How to Get Started (Without Losing Your Mind)
-</h4>
+<h3>How to Get Started (Without Losing Your Mind)
+</h3>
 <p>You do not need to be a tech genius or a marketing guru to start.
 </p>
 <p>Here is a simple three-step mindset shift:
@@ -128,7 +128,7 @@ be.
 Remember — it is progress, not perfection, that builds a brand.  </p>
 
 
-<h4>Conclusion</h4>
+<h3>Conclusion</h3>
 <p>Digital marketing isn’t just changing business — it’s redefining it. It’s turning small ideas into
 movements, giving every brand a voice, and teaching companies that connection beats competition
 every single time.
@@ -198,7 +198,7 @@ Because the future of business isn’t digital — it’s human</p>
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

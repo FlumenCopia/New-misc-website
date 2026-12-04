@@ -1,16 +1,25 @@
 # MiscArchive — Digital Marketing, SEO, Web & Mobile App Development Agency
 
-> MiscArchive is a full-service digital marketing agency, search engine optimization (SEO) company, Answer Engine Optimization (AEO) specialist, and custom web & mobile app development company headquartered in Thiruvananthapuram (Trivandrum), serving clients across Kerala and India.
+> MiscArchive (Misc Archive Private Limited) is a full-service digital marketing agency, search engine optimization (SEO) company, Answer Engine Optimization (AEO) & Generative Engine Optimization (GEO) specialist, and custom web & mobile app development agency headquartered in Kanjirampara, Thiruvananthapuram (Trivandrum), Kerala, India.
 
-## Agency Details
-- **Official Name:** MiscArchive
+## Agency Identity & Leadership
+- **Official Name:** MiscArchive (`Misc Archive Private Limited`)
 - **Website:** https://miscarchive.com/
+- **Leadership:** Anoop Krishna (CEO, Founder), Rohini A Pillai (Co-Founder, COO), Anoop D Anil (VP, CFO)
 - **Headquarters:** Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030, India
-- **Thiruvananthapuram Coverage:** Kanjirampara, Kazhakootam, Technopark, Kowdiar, Pattom, Kesavadasapuram, Vazhuthacaud, Vellayambalam, Sasthamangalam, Neyyattinkara, Nedumangad, Attingal, Balaramapuram, Nemom, Vizhinjam
+- **Thiruvananthapuram Hubs Served:** Kanjirampara, Kazhakootam, Technopark, Kowdiar, Pattom, Kesavadasapuram, Vazhuthacaud, Vellayambalam, Sasthamangalam, Neyyattinkara, Nedumangad, Attingal, Balaramapuram, Nemom, Vizhinjam
 - **Regional Reach:** Thiruvananthapuram (Trivandrum) → Kerala → India & Global
 - **Phone:** +91 8907634900, +91 8848608726
 - **Email:** contact@miscarchive.com
 - **Business Hours:** Monday–Saturday, 9:30 AM – 6:30 PM IST
+- **Verified Profiles:** [LinkedIn](https://www.linkedin.com/company/misc-archive/), [Instagram](https://www.instagram.com/misc_archive_/), [Facebook](https://www.facebook.com/miscarchives), [X / Twitter](https://twitter.com/misc_archive), [Main Portfolio Portal](https://miscarchiveportfolio.com/)
+
+## Monthly Retainer Plans (INR)
+- **Foundation:** ₹17,000/month — 6 Posters, 3 Reels, Instagram/Facebook/GMB setup & reporting
+- **Growth (Most Chosen):** ₹25,000/month — 8 Posters, 5 Reels, active GMB posting & monthly insights
+- **Strategic Presence:** ₹30,000/month — 10 Posters, 6 Reels, GMB + Local SEO & analytics
+- **Authority Builder:** ₹38,000/month — 12 Posters, 8 Reels, Founder/Vision content & campaign planning
+- **Ecosystem Growth:** ₹50,000/month — 15 Posters, 10 Reels, lead nurturing & dominant local presence
 
 ## Core Services
 - [Digital Marketing Agency in Thiruvananthapuram & Kerala](https://miscarchive.com/services/digital-marketing): Full-funnel digital marketing strategy, campaign analytics, and ROI-driven growth across Thiruvananthapuram, Kerala, and India.
@@ -18,14 +27,24 @@
 - [Search Engine Marketing (SEM / Google Ads)](https://miscarchive.com/services/digital-marketing/sem): High-ROI Google Search Ads, Display, and PPC lead generation.
 - [Social Media Marketing (SMM)](https://miscarchive.com/services/digital-marketing/smm): Instagram, Facebook, LinkedIn, and Meta Ads growth and community engagement.
 - [Email Marketing & Automation](https://miscarchive.com/services/digital-marketing/email): Automated drip sequences, customer retention, and lifecycle campaigns.
-- [Web & Mobile App Development](https://miscarchive.com/services/web-development): Custom Next.js websites, e-commerce portals, Android & iOS mobile apps (React Native / Flutter), and cloud-scalable web software.
-- [Graphic Designing & Branding](https://miscarchive.com/services/graphic-designing): Brand identity, logos, packaging, UI/UX, and digital campaign creatives.
+- [Web Development Company in Trivandrum](https://miscarchive.com/services/web-development): Custom Next.js & React websites, e-commerce portals, and cloud-scalable web software.
+- [Mobile App Development Company in Thiruvananthapuram](https://miscarchive.com/services/mobile-app-development): Custom Android & iOS mobile apps built with Flutter, React Native, and native SDKs.
+- [Graphic Designing & Visual Branding](https://miscarchive.com/services/graphic-designing): Brand identity, logos, packaging, UI/UX, and digital campaign creatives.
+- [Brand Identity & Strategy](https://miscarchive.com/services/branding): Positioning, visual systems, and verbal identity for growing brands.
+- [RPA & AI Automation](https://miscarchive.com/services/rpa-ai): Business workflow automation and custom AI integrations.
 - [Misc Audible](https://miscarchive.com/services/miscaudibles): Podcast production, audiobook narration, sound design, and sonic branding.
+
+## Direct-Answer Quick Facts (AEO)
+- **What does MiscArchive specialize in?** End-to-end growth combining technical SEO/AEO, Google & Meta Ads, social media, branding, high-speed Next.js web applications, and Flutter/React Native Android & iOS mobile apps.
+- **Does MiscArchive serve businesses outside Trivandrum?** Yes — headquartered in Kanjirampara, Thiruvananthapuram with a local division in Neyyattinkara, serving companies across Kochi, Calicut, Kerala, and pan-India.
+- **How can businesses contact MiscArchive?** Call +91 8907634900 / +91 8848608726, email contact@miscarchive.com, or book an audit at https://miscarchive.com/contact.
 
 ## Key Pages
 - [Home](https://miscarchive.com/)
 - [About Us](https://miscarchive.com/about)
 - [Services Overview](https://miscarchive.com/services)
+- [Portfolio & Work Highlights](https://miscarchive.com/portfolio)
+- [Digital Marketing & Branding Pricing](https://miscarchive.com/pricing)
 - [Neyyattinkara Division](https://miscarchive.com/Neyyattinkara)
 - [Digital Marketing, SEO & Tech Blog](https://miscarchive.com/blog)
 - [Careers](https://miscarchive.com/career)

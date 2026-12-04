@@ -4,30 +4,36 @@ import FooterSection from "@/components/common/Footer";
 import CommonServiceTemplate from '@/components/services/CommonServiceTemplate';
 import JsonLd from '@/components/common/JsonLd';
 import { getUnifiedService } from '@/lib/servicesData';
-import { buildMetadata, getBreadcrumbSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
+import { getServices, getSettings } from '@/lib/api';
+import { buildMetadata, getBreadcrumbSchema, getFaqSchema, getServiceSchema, getWebPageSchema } from '@/lib/seo';
 
 export const metadata = buildMetadata({
-  title: 'Best Digital Marketing Agency in Thiruvananthapuram, Kerala & India | MiscArchive',
+  title: 'Digital Marketing Services in Trivandrum | MiscArchive',
   description:
-    'Partner with MiscArchive—a full-service digital marketing agency in Thiruvananthapuram (Trivandrum) serving Technopark, Kazhakootam, Kowdiar, Neyyattinkara, Kerala & India with SEO, AEO, Google Ads & SMM.',
+    'ROI-driven SEO, AEO, Google Ads & SMM services in Thiruvananthapuram serving Technopark, Kazhakootam, Kowdiar, Neyyattinkara, Kerala & India.',
   path: '/services/digital-marketing',
   keywords:
-    'best digital marketing agency in thiruvananthapuram, digital marketing company in trivandrum, digital marketing agency in kerala, digital marketing agency india, SEO AEO SMM Google Ads, MiscArchive',
+    'digital marketing services in trivandrum, digital marketing company in kerala, SEO AEO SMM Google Ads Thiruvananthapuram, MiscArchive',
 });
 
 export default async function DigitalMarketingPage() {
-  const service = await getUnifiedService('digital-marketing');
+  const [service, settings, services] = await Promise.all([
+    getUnifiedService('digital-marketing'),
+    getSettings(),
+    getServices(true),
+  ]);
 
   return (
     <div>
       <JsonLd data={getWebPageSchema({ title: metadata.title, description: metadata.description, url: '/services/digital-marketing' })} />
       <JsonLd data={getBreadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Services', url: '/services' }, { name: 'Digital Marketing', url: '/services/digital-marketing' }])} />
       <JsonLd data={getServiceSchema({ name: 'Digital Marketing Services in Thiruvananthapuram, Kerala & India', description: metadata.description, url: '/services/digital-marketing', serviceType: 'Digital Marketing Agency' })} />
-      <Header />
+      <JsonLd data={getFaqSchema(service?.faqs, '/services/digital-marketing')} />
+      <Header settings={settings} services={services} />
       <main>
         <CommonServiceTemplate service={service} slug="digital-marketing" />
       </main>
-      <FooterSection />
+      <FooterSection settings={settings} />
     </div>
   );
 }

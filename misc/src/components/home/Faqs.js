@@ -113,7 +113,16 @@ export default function Faqs({ initialFaqs }) {
               {/* Heading */}
               <div
                 className="card-heading d-flex justify-content-between align-items-center"
+                role="button"
+                tabIndex={0}
+                aria-expanded={openIndex === index}
                 onClick={() => toggleAccordion(index)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleAccordion(index);
+                  }
+                }}
                 style={{
                   cursor: "pointer",
                   padding: "16px 20px",

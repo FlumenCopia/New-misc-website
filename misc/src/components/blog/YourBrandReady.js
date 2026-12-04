@@ -23,7 +23,7 @@ const YourBrandReady = () => {
                   />
                 </figure> */}
 
-                                <h3>How to Get Your Brand Ready for Voice & Visual Search</h3>
+                                <h2>How to Get Your Brand Ready for Voice & Visual Search</h2>
                                 <small>december 012, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>
@@ -40,7 +40,7 @@ const YourBrandReady = () => {
 
 
 
-                                <h4>Why You Can’t Ignore This Search Shift</h4>
+                                <h3>Why You Can’t Ignore This Search Shift</h3>
                      <p>Kerala customers are moving toward a “zero typing” lifestyle.</p>
 
 <p>People now say things like:</p>
@@ -58,7 +58,7 @@ const YourBrandReady = () => {
 
 <p>But here’s the good news: You can fix this starting right now.</p>
 
-<h4>Top 5 Steps to Optimise for Voice & Visual Search</h4>
+<h3>Top 5 Steps to Optimise for Voice & Visual Search</h3>
 
 <h5>1. Write your content the way people speak</h5>
 
@@ -102,7 +102,7 @@ const YourBrandReady = () => {
 <p>This small change helps potential customers discover your products instantly.</p>
 
 
-<h4>4. Add schema markup (Google loves this)</h4>
+<h3>4. Add schema markup (Google loves this)</h3>
 <p>Schema markup is like giving Google a cheat sheet about your brand.</p>
 <p> It tells search engines your:</p>
                                 <ul >
@@ -116,7 +116,7 @@ const YourBrandReady = () => {
 <p>This increases your chances of becoming the spoken “featured answer,” especially in voice search.</p>
 
 
-<h4>5. Create short, crisp, snippet-friendly content</h4>
+<h3>5. Create short, crisp, snippet-friendly content</h3>
 <p>Voice assistants use quick, to-the-point answers.</p>
 <p>
 Include: </p>
@@ -133,7 +133,7 @@ Include: </p>
 </p>
 
 
-<h4>Your Next Customers Are Searching Differently—Are You Ready?</h4>
+<h3>Your Next Customers Are Searching Differently—Are You Ready?</h3>
 
 
 <p>Voice and visual search aren’t futuristic anymore,  they’re already shaping how people in Kerala discover new cafés, shops, clinics, boutiques, and brands every day.</p>
@@ -236,7 +236,7 @@ Include: </p>
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

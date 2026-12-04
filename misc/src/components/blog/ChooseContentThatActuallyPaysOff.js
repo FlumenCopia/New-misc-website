@@ -11,8 +11,8 @@ const ChooseContentThatActuallyPaysOff = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Choose Content That Actually Pays Off
-                                </h3>
+                                <h2>How to Choose Content That Actually Pays Off
+                                </h2>
                                 <small>February 2, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl43.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -39,7 +39,7 @@ const ChooseContentThatActuallyPaysOff = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why Ignoring This Costs You Money</h4>
+                                <h3>Why Ignoring This Costs You Money</h3>
 
                                 <p>When brands don’t think strategically about content length, they often end up doing everything and achieving nothing.
                                      Teams burn out. Calendars stay full. ROI stays flat.</p>
@@ -47,7 +47,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                                     You might be:
                                 </p>
                                
-                                {/* <h4>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h4> */}
+                                {/* <h3>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h3> */}
                                 {/* <h6>1. Campaigns that feel cold and interchangeable</h6> */}
                                 <p>
                                     1. Posting daily but not getting leads <br />
@@ -59,7 +59,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                                 <p>That’s not a creativity issue. It’s a clarity issue. And clarity is what drives conversions
                                 </p>
                                 <br/>
-                                <h4>Short-Form vs Long-Form (Without the Noise)</h4>
+                                <h3>Short-Form vs Long-Form (Without the Noise)</h3>
                                  <p>Think of content like dating. Short-form is the first impression. Long-form is the meaningful conversation.</p>
 
                                     <p>One sparks interest. The other builds commitment. 
@@ -67,7 +67,7 @@ const ChooseContentThatActuallyPaysOff = () => {
 
                                     <br />
 
-                                <h4>Why You Can’t Ignore Content Length</h4>
+                                <h3>Why You Can’t Ignore Content Length</h3>
                                 <p>Choosing content length without intention is like trying to build a house without deciding whether you need bricks or glass. 
                                     You may end up with something flashy, but it won’t stand strong.</p>
 
@@ -75,7 +75,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                                      Understanding those roles is where ROI starts improving.</p>
 
 
-                                <h4>5 Real Reasons Both Formats Matter</h4>
+                                <h3>5 Real Reasons Both Formats Matter</h3>
 
                                 <p><b>1. Short-Form Wins Attention Fast</b></p>
 
@@ -111,7 +111,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                                  <br/>
 
 
-                                 <h4>How to Start Without Overthinking</h4>
+                                 <h3>How to Start Without Overthinking</h3>
 
                                 <p>Start with one strong idea. Expand it into a blog.
                                      Break it into short-form pieces. Let each format do what it’s best at.</p>
@@ -122,7 +122,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                                     
                                 <br/>
 
-                                <h4>One last thing to remember</h4>
+                                <h3>One last thing to remember</h3>
                                 <p>Content doesn’t convert because it’s long or short; it converts because it’s useful.</p>
                                
                                 <p>Let Misc Archive help you turn your ideas into stories that connect and convert.</p>
@@ -193,7 +193,7 @@ const ChooseContentThatActuallyPaysOff = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

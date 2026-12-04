@@ -11,8 +11,8 @@ const WebsitesDriveRealResults = () => {
                             <div className="blog-post">
 
 
-                                <h3>How Strategy-First Websites Drive Real Results
-                                </h3>
+                                <h2>How Strategy-First Websites Drive Real Results
+                                </h2>
                                 <small>March 08, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl57.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -39,7 +39,7 @@ const WebsitesDriveRealResults = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why Strategy Changes Everything</h4>
+                                <h3>Why Strategy Changes Everything</h3>
 
                                 <p>A website isn’t just something people visit, it’s something they use.
                                      Visitors come with questions, doubts, and limited patience.
@@ -54,7 +54,7 @@ const WebsitesDriveRealResults = () => {
 
                                     <br/>
 
-                                    <h4>The Quiet Cost of Skipping Strategy</h4>
+                                    <h3>The Quiet Cost of Skipping Strategy</h3>
                                     <p>The biggest problem with ignoring strategy is that nothing feels “broken” at first.
                                          The site launches. It loads. It looks fine.</p>
                                     <p>Then the months pass.</p>
@@ -70,7 +70,7 @@ const WebsitesDriveRealResults = () => {
 
                                 
 
-                                <h4>Five Ways Agencies Think Differently</h4>
+                                <h3>Five Ways Agencies Think Differently</h3>
 
                                 <p><b>1. They Begin With the Business, Not the Screen</b></p>
 
@@ -104,7 +104,7 @@ const WebsitesDriveRealResults = () => {
                                  <br/>
 
 
-                                 <h4>How to Approach Your Website Smarter</h4>
+                                 <h3>How to Approach Your Website Smarter</h3>
 
                                 <p>You don’t need marketing jargon; you need clarity. Ask yourself:</p>
 
@@ -194,7 +194,7 @@ const WebsitesDriveRealResults = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

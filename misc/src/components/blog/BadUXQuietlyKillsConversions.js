@@ -11,8 +11,8 @@ const BadUXQuietlyKillsConversions = () => {
                             <div className="blog-post">
 
 
-                                <h3>How Bad UX Quietly Kills Conversions
-                                </h3>
+                                <h2>How Bad UX Quietly Kills Conversions
+                                </h2>
                                 <small>February 2, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl44.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -40,7 +40,7 @@ const BadUXQuietlyKillsConversions = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>Why This Actually Matters</h4>
+                                <h3>Why This Actually Matters</h3>
 
                                 <p>Your website is often the first real interaction someone has with your brand.
                                      Before they read your copy or trust your offer, they feel the experience.</p>
@@ -54,18 +54,18 @@ const BadUXQuietlyKillsConversions = () => {
                                 <p>This blog isn’t about fancy design trends. It’s about removing friction so users can move forward without resistance.
                                 </p>
 
-                                {/* <h4>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h4> */}
+                                {/* <h3>The Ethical Marketer’s Toolkit: 5 Smart Ways to Keep It Human</h3> */}
                                 {/* <h6>1. Campaigns that feel cold and interchangeable</h6> */}
                               
                                
-                                <h4>The Real Enemy: Subtle Friction</h4>
+                                <h3>The Real Enemy: Subtle Friction</h3>
                                  <p>Think of UX like walking on a smooth road. You don’t notice it when it’s good but you feel every bump when it’s bad.</p>
 
                                     <p>Here are <b>five common UX mistakes</b> that quietly kill conversions.</p>
 
                                     <br />
 
-                                <h4>1. Confusing Navigation</h4>
+                                <h3>1. Confusing Navigation</h3>
                                 <p>If users have to stop and think about where to click next, you’ve already lost momentum.</p>
 
                                 <p>Overloaded menus, clever-but-unclear labels, or too many options make people feel lost.
@@ -74,7 +74,7 @@ const BadUXQuietlyKillsConversions = () => {
 
                                 <p><b>What helps:</b> <br></br> Simple menus. Familiar words. Clear paths. Your navigation should feel obvious, not impressive.</p>
                                 <br/>
-                                <h4>2. Slow Page Load Times</h4>
+                                <h3>2. Slow Page Load Times</h3>
                                 <p>A slow website sends a message, even if you didn’t intend it to.</p>
                                 <p>It says: this is going to take effort.</p>
 
@@ -86,7 +86,7 @@ const BadUXQuietlyKillsConversions = () => {
 
                                 <br/>
 
-                                <h4>3. Weak or Unclear CTAs</h4>
+                                <h3>3. Weak or Unclear CTAs</h3>
                                 <p>Buttons that say “Submit” or “Click Here” don’t tell users anything.
                                      They create hesitation instead of confidence.</p>
                                 <p>If users don’t know what happens after the click, they won’t click at all.</p>
@@ -96,7 +96,7 @@ const BadUXQuietlyKillsConversions = () => {
                                     <br/>
 
 
-                                <h4>4. Poor Mobile Experience</h4>
+                                <h3>4. Poor Mobile Experience</h3>
                                 <p>Most users visit your site on their phone. If it feels cramped, hard to scroll, 
                                     or awkward to tap, they won’t stick around.</p>
                                 <p>This isn’t impatience, it’s habit.</p>
@@ -106,7 +106,7 @@ const BadUXQuietlyKillsConversions = () => {
                                 <p>Mobile UX isn’t optional anymore; it’s the default.</p>
                                    <br/>     
 
-                                <h4>5. No Trust Signals Where They Matter</h4>
+                                <h3>5. No Trust Signals Where They Matter</h3>
                                 <p>Asking users to share details without showing credibility feels risky.</p>
                                 <p>No testimonials. No social proof. No real contact info. That silence creates doubt.</p>
 
@@ -116,7 +116,7 @@ const BadUXQuietlyKillsConversions = () => {
 
 
 
-                                <h4>Improving UX Without a Full Redesign</h4>
+                                <h3>Improving UX Without a Full Redesign</h3>
                                 <p>You don’t need to rebuild your entire site.
                                 Start with:</p>
 
@@ -136,7 +136,7 @@ const BadUXQuietlyKillsConversions = () => {
                                  <br/>
 
 
-                                 <h4>Final Thought</h4>
+                                 <h3>Final Thought</h3>
 
                                 <p>When your website feels effortless, conversions stop feeling forced.</p>
 
@@ -216,7 +216,7 @@ const BadUXQuietlyKillsConversions = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

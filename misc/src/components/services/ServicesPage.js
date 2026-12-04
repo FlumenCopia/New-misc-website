@@ -3,11 +3,12 @@
 import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { getServices, getServiceBySlug, resolveMediaUrl } from '@/lib/api';
+import { fallbackServicesCatalog } from '@/lib/servicesData';
 import styles from './ServicesPage.module.css';
 
 const ServicesPage = ({ initialServices, initialMainService }) => {
   const [services, setServices] = useState(
-    initialServices && initialServices.length > 0 ? initialServices : []
+    initialServices && initialServices.length > 0 ? initialServices : fallbackServicesCatalog
   );
   const [mainService, setMainService] = useState(initialMainService || null);
 
@@ -68,7 +69,7 @@ const ServicesPage = ({ initialServices, initialMainService }) => {
 
             {/* Headline */}
             <h1 className={styles.heroTitle}>
-              OUR <span className={styles.heroHighlight}>SERVICES</span>
+              DIGITAL &amp; APP <span className={styles.heroHighlight}>SERVICES</span>
             </h1>
 
             {/* Subtitle / Tagline */}
@@ -287,6 +288,10 @@ const ServicesPage = ({ initialServices, initialMainService }) => {
                 src="/assets/images/services/consultation-woman.jpg"
                 alt="Consultation and Digital Marketing Assistance"
                 className={styles.assistImage}
+                width={460}
+                height={460}
+                loading="lazy"
+                decoding="async"
               />
             </div>
 

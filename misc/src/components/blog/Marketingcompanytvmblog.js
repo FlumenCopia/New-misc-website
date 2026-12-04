@@ -23,14 +23,14 @@ const Marketingcompanytvmblog = () => {
                   />
                 </figure> */}
 
-                                <h3>How a Digital Marketing Company in Trivandrum Can Redefine Your Brand’s Success</h3>
+                                <h2>How a Digital Marketing Company in Trivandrum Can Redefine Your Brand’s Success</h2>
                                 <small>September 03, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p>
                                     In the era of smartphones, scrolling, and social media, businesses face one major challenge: visibility. It's no longer enough to have a website or a logo—your brand needs presence, personality, and performance across digital platforms. And to achieve that, partnering with the right Digital Marketing company in Trivandrum can be the smartest move you make
                                 </p>
 
-                                <h4>Trivandrum: A City Growing Digitally</h4>
+                                <h3>Trivandrum: A City Growing Digitally</h3>
                                 <p>
                                     Trivandrum is no longer just Kerala’s administrative capital—it’s becoming one of South India’s emerging digital and tech hubs. From IT parks to digital-first startups, businesses here are embracing online tools, digital marketing, and automation to scale efficiently.
                                 </p>
@@ -39,7 +39,7 @@ const Marketingcompanytvmblog = () => {
 
 
 
-                                <h4>Why Digital Marketing Is Critical in 2025 </h4>
+                                <h3>Why Digital Marketing Is Critical in 2025 </h3>
                                 <p>
                                     Let’s break it down: more than 80% of consumers begin their buying journey online—even for local products and services. They search, compare, read reviews, and then decide. If your business isn’t showing up at the right moment with the right message, you’re invisible to a huge chunk of your market.
                                 </p>
@@ -53,15 +53,15 @@ const Marketingcompanytvmblog = () => {
                                     <li> Brands are being judged based on their digital footprint.</li>
                                 </ul>
                                 <p style={{ marginTop: '5px' }}>And the solution? A skilled Digital Marketing company in Trivandrum that understands the balance between creativity and conversion.</p>
-                                <h4>Meet Misc Archive: Where Creativity Meets Conversion
-                                </h4>
+                                <h3>Meet Misc Archive: Where Creativity Meets Conversion
+                                </h3>
                                 <p>Misc Archive is a full-service digital agency that empowers brands to grow through effective digital strategies, visual storytelling, and real-time analytics. With a passionate team of strategists, designers, content creators, and developers, they’ve helped multiple Kerala-based businesses go from unknown to unforgettable.</p>
                                 <p>Let’s dive into how Misc Archive works and what sets it apart:
                                 </p>
 
-                                <h4>The Services That Drive Results
+                                <h3>The Services That Drive Results
 
-                                </h4>
+                                </h3>
                                 <h5>1. Search Engine Optimization (SEO)
                                 </h5>
                                 <p>
@@ -83,7 +83,7 @@ const Marketingcompanytvmblog = () => {
                                 </h5>
                                 <p>The agency delivers branding packages, motion graphic videos, and ad creatives that visually elevate your business and make you stand out.
                                 </p>
-                                <h4>How Misc Archive Helps Businesses Win</h4>
+                                <h3>How Misc Archive Helps Businesses Win</h3>
                                 <p>Whether it’s a real estate brand targeting NRI investors or a boutique café looking to attract the Instagram generation, Misc Archive has created strategies that resonate with each unique audience.</p>
 
                                 <p>One local business in Trivandrum—a fitness studio—was struggling to bring in new leads despite running ads. After a brand revamp and targeted digital strategy by Misc Archive, they saw:</p>
@@ -95,7 +95,7 @@ const Marketingcompanytvmblog = () => {
                                 </ul>
                                 <p style={{ marginTop: '5px' }}>This transformation wasn’t luck—it was strategy.
                                 </p>
-                                <h4>The Advantage of a Local Digital Partner</h4>
+                                <h3>The Advantage of a Local Digital Partner</h3>
                                 <p>Working with a Digital Marketing company in Trivandrum like Misc Archive gives you two unique advantages:</p>
                                 <h5>Local Insights</h5>
                                 <p>The team understands the language, culture, festivals, and online behavior of Kerala’s audience. This cultural context makes content more relatable and more likely to convert.</p>
@@ -106,8 +106,8 @@ const Marketingcompanytvmblog = () => {
                                 <p>You don’t have to rely on emails or video calls alone. Whether it’s a product shoot, strategy meeting, or ad review, having a local partner means faster decisions and better alignment.
                                 </p>
 
-                                <h4>What Makes a Great Digital Marketing Partner?
-                                </h4>
+                                <h3>What Makes a Great Digital Marketing Partner?
+                                </h3>
                                 <p>
                                     When choosing a digital agency, ask yourself:
                                 </p>
@@ -116,7 +116,7 @@ const Marketingcompanytvmblog = () => {
                                 <p><b>Can they show results—not just ideas?</b></p>
                                 <p><b>Do they speak both ‘design’ and ‘data’?</b></p>
                                 <p>Misc Archive ticks all the boxes. They don’t believe in fluff—they believe in frameworks that work.</p>
-                                <h4>Trends That Matter in 2025 (And Misc Archive Is Already Using Them)</h4>
+                                <h3>Trends That Matter in 2025 (And Misc Archive Is Already Using Them)</h3>
 
                                 <p><b>Short-Form Video: </b>Reels, shorts, and stories are now leading engagement.</p>
                                 <p><b>AI-Powered Analytics: </b>Know exactly what your audience wants using smart tools.</p>
@@ -135,7 +135,7 @@ const Marketingcompanytvmblog = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

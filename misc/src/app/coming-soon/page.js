@@ -2,6 +2,7 @@ import React from 'react';
 import Header from '@/components/common/Header';
 import FooterSection from '@/components/common/Footer';
 import ComingSoon from '@/components/common/ComingSoon';
+import { getServices, getSettings } from '@/lib/api';
 import { buildMetadata } from '@/lib/seo';
 
 export const metadata = buildMetadata({
@@ -12,12 +13,13 @@ export const metadata = buildMetadata({
   noIndex: true,
 });
 
-export default function page() {
+export default async function page() {
+  const [settings, services] = await Promise.all([getSettings(), getServices(true)]);
   return (
     <div>
-      <Header />
+      <Header settings={settings} services={services} />
       <ComingSoon />
-      <FooterSection />
+      <FooterSection settings={settings} />
     </div>
   );
 }

@@ -23,7 +23,7 @@ const AITransforming = () => {
                   />
                 </figure> */}
 
-                                <h3>How AI Is Transforming Your Agency Workflow in 2025</h3>
+                                <h2>How AI Is Transforming Your Agency Workflow in 2025</h2>
                                 <small>december 14, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                                 <p>Ever felt like your day disappears into ads, content drafts, and chaotic client calls — and yet your campaigns still don’t perform the way you imagined?
                                     Or that no matter how much effort you put in, something always feels one step behind?
@@ -33,7 +33,7 @@ const AITransforming = () => {
                                 <p> Most teams are experiencing the same overwhelm — and in 2025, the agencies that are finally breaking free all have one thing in common: they’ve embraced AI the right way. The rise of <span style={{ color: 'blue' }}> AI in digital marketing</span>   agencies India has made it impossible to rely only on old-school processes anymore</p>
                                 <p>This shift is especially clear if you’re trying to position yourself as the best digital marketing agency in Trivandrum, because clients today expect speed, personalization, and smarter execution, not just “good-looking creatives.”</p>
                                 <p>This blog is your guide to understanding how AI can genuinely simplify your work, not complicate it.</p>
-                                <h4>Why You Can’t Ignore This Shift</h4>
+                                <h3>Why You Can’t Ignore This Shift</h3>
                                 <p>Let’s be brutally honest, choosing not to adopt AI today is like choosing to run a race while everyone else is on a bike.</p>
 
 
@@ -56,7 +56,7 @@ const AITransforming = () => {
 
 
 
-<h4>Top 5 Ways AI Is Transforming Agencies in 2025</h4>
+<h3>Top 5 Ways AI Is Transforming Agencies in 2025</h3>
 
 <h5>1. Campaigns Become More Predictable and Less Stressful</h5>
 <p>Imagine your campaigns adjusting themselves while you sleep; shifting budgets, refining audiences, and testing variations automatically.
@@ -99,7 +99,7 @@ From regional-language chat journeys to tailored content paths, agencies are now
 <p>When your team feels confident using AI, pitches get stronger, ideas get sharper, and results look impressive.</p>
 
 
-<h4>How You Can Start Using AI Today</h4>
+<h3>How You Can Start Using AI Today</h3>
 
 <p>You don’t need fancy tech.</p>
 <p>You don’t need huge budgets.</p>
@@ -114,7 +114,7 @@ From regional-language chat journeys to tailored content paths, agencies are now
 
 <p><b>Tiny steps make a big difference.</b></p>
 
-<h4>Final Motivation</h4>
+<h3>Final Motivation</h3>
 
 <p>The future of digital marketing isn’t “AI versus humans.”</p>
 <p> It’s humans who know how to use AI outperforming everyone who doesn’t.

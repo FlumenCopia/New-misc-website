@@ -570,9 +570,50 @@
 
 .takeawayNote {
   font-size: 15px;
-  color: #d97706;
+  color: #b45309;
   font-weight: 600;
-  margin: 0;
+  margin: 0 0 18px 0;
+}
+
+.takeawayActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.takeawayPrimaryCta,
+.takeawaySecondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 20px;
+  border-radius: 9999px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.takeawayPrimaryCta {
+  background: #febd0e;
+  color: #141414;
+}
+
+.takeawayPrimaryCta:hover {
+  background: #f5a623;
+  transform: translateY(-1px);
+}
+
+.takeawaySecondaryCta {
+  background: #faf9f6;
+  color: #141414;
+  border: 1px solid #d6d3cd;
+}
+
+.takeawaySecondaryCta:hover {
+  border-color: #f5a623;
+  transform: translateY(-1px);
 }
 
 /* FILED UNDER Section */

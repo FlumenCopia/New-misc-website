@@ -10,8 +10,8 @@ function ARVRMagic() {
             <div class="row">
               <div class="col-md-12">
 
-                <h3>How to Bring Your Brand Alive With AR & VR Magic
-                </h3>
+                <h2>How to Bring Your Brand Alive With AR & VR Magic
+                </h2>
                 <small>december 23, 2025</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
 
@@ -42,7 +42,7 @@ function ARVRMagic() {
                 </p>
                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
 
-                <h4>Why Immersive Marketing Matters More Than Ever</h4>
+                <h3>Why Immersive Marketing Matters More Than Ever</h3>
 
                 <p>
                   Ignoring AR/VR now is like trying to sell coffee without aroma; the essential sensory part is missing.
@@ -66,7 +66,7 @@ function ARVRMagic() {
                 </p>
                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
 
-                <h4>5 Practical Ways AR & VR Can Boost Your SME Today</h4>
+                <h3>5 Practical Ways AR & VR Can Boost Your SME Today</h3>
 
                 <h5>1. Let Customers Experience Products Before Buying</h5>
 
@@ -133,7 +133,7 @@ function ARVRMagic() {
                 </p>
                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
 
-                <h4>How to Start (Even If You’re New to AR/VR)</h4>
+                <h3>How to Start (Even If You’re New to AR/VR)</h3>
 
 
 
@@ -223,7 +223,7 @@ function ARVRMagic() {
 
 
 
-                <h4>Ready to Turn Your Brand Into an Experience?</h4>
+                <h3>Ready to Turn Your Brand Into an Experience?</h3>
 
                 <p>
                   Your customers are craving interaction, not just information.

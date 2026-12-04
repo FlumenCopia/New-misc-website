@@ -11,8 +11,8 @@ const OptimizeLandingPages = () => {
                             <div className="blog-post">
 
 
-                                <h3>How to Optimize Landing Pages That Convert
-                                </h3>
+                                <h2>How to Optimize Landing Pages That Convert
+                                </h2>
                                 <small>February 3, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                                 <p><img src='/assets/images/blogs/bl46.webp' alt="blog" className='img-fluid w-100' style={{ maxHeight: '400px',objectFit:'cover' }} />
@@ -42,7 +42,7 @@ const OptimizeLandingPages = () => {
 
 
                                 <hr style={{ marginTop: '30px', marginBottom: '30px' }}></hr>
-                                <h4>The Real Problem With “High-Intent” Traffic</h4>
+                                <h3>The Real Problem With “High-Intent” Traffic</h3>
 
                                 <p>High-intent visitors don’t need convincing. They need reassurance.</p>
                                 <p>They’re already leaning forward. They’ve done the research. 
@@ -65,7 +65,7 @@ const OptimizeLandingPages = () => {
 
                                     <br />
 
-                                <h4>Why Landing Pages Deserve More Respect</h4>
+                                <h3>Why Landing Pages Deserve More Respect</h3>
                                 <p>A landing page isn’t a website. It’s not a brand manifesto. It’s not the place to show everything you can do.</p>
 
                                 <p>It’s a decision point.</p>
@@ -78,7 +78,7 @@ const OptimizeLandingPages = () => {
 
                                 <br/>
 
-                                <h4>Five Changes That Actually Improve Conversions</h4>
+                                <h3>Five Changes That Actually Improve Conversions</h3>
 
                                 <p><b>1. Match the Promise Immediately</b></p>
 
@@ -116,7 +116,7 @@ const OptimizeLandingPages = () => {
                                  <br/>
 
 
-                                 <h4>Where to Start (Without Overthinking It)</h4>
+                                 <h3>Where to Start (Without Overthinking It)</h3>
 
                                 <p>You don’t need a full redesign tomorrow.</p>
                                 
@@ -134,7 +134,7 @@ const OptimizeLandingPages = () => {
                                     
                                 <br/>
 
-                                <h4>Final Thought</h4>
+                                <h3>Final Thought</h3>
                                 <p>People don’t convert because they’re impressed.</p>
                                 <p>They convert because they feel understood.</p>
                                 <p><b>Motivational closing:</b> When clarity replaces complexity, conversions follow</p>
@@ -206,7 +206,7 @@ const OptimizeLandingPages = () => {
                     <div className="row">
                         <div className="col-xs-12">
                             <div className="content-box">
-                                <h3>Discover how we can assist you!</h3>
+                                <h2>Discover how we can assist you!</h2>
                                 <p>
                                     We are delighted to hear from you and are excited to learn more about your project or business.
                                     Our team is always eager to provide top-notch digital marketing services tailored to your needs.

@@ -38,7 +38,10 @@ export default function MeetOurFounders({ team }) {
                       src={photoSrc}
                       alt={member.name}
                       className={styles.image}
+                      width={380}
+                      height={420}
                       loading="lazy"
+                      decoding="async"
                     />
                   ) : (
                     <div style={{ width: '100%', height: '100%', background: '#f5f5f4', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#a8a29e', fontSize: '2rem', fontWeight: 'bold' }}>

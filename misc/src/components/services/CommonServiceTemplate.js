@@ -123,6 +123,7 @@ export default function CommonServiceTemplate({
     ctaTarget = 'Digital Presence?',
     ctaSubtitle = "Let's discuss how we can help your business grow.",
     specializedPillars = {},
+    faqs = [],
     iconImage = '/assets/images/services/service-card-01.webp',
   } = currentService;
 
@@ -143,21 +144,52 @@ export default function CommonServiceTemplate({
         {/* Hero Content Container */}
         <div className={styles.heroContainer}>
           <div className={styles.heroMainBox}>
+            {/* Subtle Breadcrumb Trail */}
+            <nav
+              aria-label="Breadcrumb"
+              style={{
+                fontSize: '12px',
+                fontWeight: 600,
+                color: '#6b7280',
+                marginBottom: '12px',
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '6px',
+                alignItems: 'center',
+              }}
+            >
+              <Link href="/" style={{ color: '#4b5563', textDecoration: 'none' }}>Home</Link>
+              <span aria-hidden="true">/</span>
+              <Link href="/services" style={{ color: '#4b5563', textDecoration: 'none' }}>Services</Link>
+              {isSubService && parentService?.route && (
+                <>
+                  <span aria-hidden="true">/</span>
+                  <Link href={parentService.route} style={{ color: '#4b5563', textDecoration: 'none' }}>
+                    {parentService.title}
+                  </Link>
+                </>
+              )}
+              <span aria-hidden="true">/</span>
+              <span style={{ color: '#b45309' }}>{title}</span>
+            </nav>
+
             {/* Eyebrow: — Digital Marketing */}
             <div className={styles.heroEyebrow}>
               <span className={styles.eyebrowLine}></span>
-              <span className={styles.eyebrowText}>{eyebrowLabel}</span>
+              <span className={styles.eyebrowText}>{eyebrowLabel} — Thiruvananthapuram, Kerala &amp; India</span>
             </div>
 
             {/* Headline */}
-            <h1 className={styles.heroHeadline}>
+            <h1 className={styles.heroHeadline} style={{ marginBottom: 0 }}>
               <span className={styles.heroGoldenLine}>{title}</span>
+            </h1>
+            <p className={styles.heroHeadline}>
               {taglineLines.map((line, idx) => (
                 <span key={`line-${idx}`} className={styles.heroBlackLine}>
                   {line}
                 </span>
               ))}
-            </h1>
+            </p>
 
             {/* Description Paragraph */}
             <p className={styles.heroDescription}>
@@ -457,6 +489,31 @@ export default function CommonServiceTemplate({
           </div>
         </div>
       </section>
+
+      {Array.isArray(faqs) && faqs.length > 0 && (
+        <section className={styles.faqSection} aria-labelledby="service-faq-heading">
+          <div className={styles.faqContainer}>
+            <div className={styles.faqHeader}>
+              <h2 id="service-faq-heading" className={styles.pillarsTitle}>
+                Frequently Asked <span className={styles.pillarsTitleHighlight}>Questions</span>
+              </h2>
+            </div>
+            <div className={styles.faqList}>
+              {faqs.map((item, idx) => {
+                const question = item?.q || item?.question;
+                const answer = item?.a || item?.answer;
+                if (!question || !answer) return null;
+                return (
+                  <details key={idx} className={styles.faqItem} open={idx === 0}>
+                    <summary className={styles.faqSummary}>{question}</summary>
+                    <p className={styles.faqAnswer}>{answer}</p>
+                  </details>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ------------------------------------------------------------------
           4. CTA Banner Section (Closing Call to Action - Final Section)

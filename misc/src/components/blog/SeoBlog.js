@@ -13,7 +13,7 @@ export default function SeoBlog() {
                 {/* <figure>
                   <Image src="/assets/images/blogs/smo.jpg" alt="SEO" width={800} height={400} className="img-fluid" />
                 </figure> */}
-                <h3>Search Engine Optimisation</h3>
+                <h2>Search Engine Optimisation</h2>
                 <small>October 27, 2024</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
 
                 <p>
@@ -50,7 +50,7 @@ export default function SeoBlog() {
           <div className="row">
             <div className="col-xs-12">
               <div className="content-box text-center">
-                <h3>Discover how we can assist you!</h3>
+                <h2>Discover how we can assist you!</h2>
                 <p>
                   We are delighted to hear from you and are excited to learn more about your project or business...
                 </p>

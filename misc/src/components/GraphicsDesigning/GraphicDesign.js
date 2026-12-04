@@ -63,7 +63,11 @@ export default function GraphicDesignPage({ initialService }) {
                 <img
                   src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1000&q=80"
                   className="img-responsive"
-                  alt="Graphic Design"
+                  alt="Graphic Design Studio Services in Thiruvananthapuram"
+                  width={600}
+                  height={400}
+                  loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -113,7 +117,7 @@ export default function GraphicDesignPage({ initialService }) {
           <div className="row">
             <div className="col-md-4">
               <div className="card cardGraphic portfolio-card">
-                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=500&q=80" alt="Brand Identity" />
+                <img src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=500&q=80" alt="Brand Identity Refresh Project" width={500} height={333} loading="lazy" decoding="async" />
                 <h4>Brand Identity Refresh</h4>
                 <p className="text-muted">Modern tech startup branding</p>
               </div>
@@ -121,7 +125,7 @@ export default function GraphicDesignPage({ initialService }) {
 
             <div className="col-md-4">
               <div className="card cardGraphic portfolio-card">
-                <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=500&q=80" alt="Social Media" />
+                <img src="https://images.unsplash.com/photo-1611224923853-80b023f02d71?auto=format&fit=crop&w=500&q=80" alt="Social Media Campaign Design" width={500} height={333} loading="lazy" decoding="async" />
                 <h4>Social Media Campaign</h4>
                 <p className="text-muted">30-day content visuals</p>
               </div>
@@ -129,7 +133,7 @@ export default function GraphicDesignPage({ initialService }) {
 
             <div className="col-md-4">
               <div className="card portfolio-card cardGraphic">
-                <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=500&q=80" alt="Marketing Collateral" />
+                <img src="https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=500&q=80" alt="Marketing Collateral Design" width={500} height={333} loading="lazy" decoding="async" />
                 <h4>Marketing Collateral</h4>
                 <p className="text-muted">Launch campaign assets</p>
               </div>

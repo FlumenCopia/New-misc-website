@@ -23,7 +23,7 @@ const HowDigitalMarketing = () => {
                   />
                 </figure> */}
 
-                                <h3>How Digital Marketing Builds Trust for Builders and Property Developers</h3>
+                                <h2>How Digital Marketing Builds Trust for Builders and Property Developers</h2>
                                 <small>january 06, 2026</small> <span className="border d-inline-block my-2" style={{ width: '30px' }}></span>
                      
 
