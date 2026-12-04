@@ -3,7 +3,7 @@ import Header from '@/components/common/Header';
 import FooterSection from '@/components/common/Footer';
 import JsonLd from '@/components/common/JsonLd';
 import PortfolioContent from '@/components/portfolio/PortfolioContent';
-import { FALLBACK_PORTFOLIO_PROJECTS } from '@/lib/portfolioData';
+import { normalizePortfolioProjects } from '@/lib/portfolioData';
 import { getProjects, getServices, getSettings } from '@/lib/api';
 import { buildMetadata, getBreadcrumbSchema, getWebPageSchema, SITE_URL } from '@/lib/seo';
 
@@ -23,8 +23,7 @@ export default async function PortfolioPage() {
     getServices(true),
   ]);
 
-  const resolvedProjects =
-    Array.isArray(projects) && projects.length > 0 ? projects : FALLBACK_PORTFOLIO_PROJECTS;
+  const resolvedProjects = normalizePortfolioProjects(projects);
 
   const itemListSchema = {
     '@context': 'https://schema.org',

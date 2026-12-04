@@ -58,6 +58,28 @@ export const VERIFIED_CLIENT_TESTIMONIALS = [
   },
 ];
 
+export function resolvePortfolioImage(raw, slug = '') {
+  if (!raw || String(raw).startsWith('/assets/images/project/')) {
+    const s = String(slug || '').toLowerCase();
+    if (s.includes('audible')) return '/assets/images/services/service-card-06.webp';
+    if (s.includes('flumenx') || s.includes('web')) return '/assets/images/services/service-card-03.webp';
+    return '/assets/images/services/service-card-01.webp';
+  }
+  return raw;
+}
+
+export function normalizePortfolioProjects(list) {
+  const src = Array.isArray(list) && list.length > 0 ? list : FALLBACK_PORTFOLIO_PROJECTS;
+  return src.map((p) => {
+    const cleanThumb = resolvePortfolioImage(p?.thumbnailImage || p?.galleryImages?.[0], p?.slug);
+    return {
+      ...p,
+      thumbnailImage: cleanThumb,
+      galleryImages: [cleanThumb],
+    };
+  });
+}
+
 export const FALLBACK_PORTFOLIO_PROJECTS = [
   {
     slug: 'audibles-studio-platform',

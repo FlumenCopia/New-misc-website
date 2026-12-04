@@ -179,6 +179,19 @@ export function extractTableOfContentsFromHtml(html = '') {
   // Strip duplicate top image, title, or small dates from legacy CMS markup
   cleaned = cleaned.replace(/<h3>.*?<\/h3>\s*<small>.*?<\/small>[\s\S]*?<p><img.*?\/><\/p>/gi, '');
 
+  // Ensure legacy CMS body markup never introduces duplicate <h1> tags or skips heading dims
+  cleaned = cleaned.replace(/<h1(\b[^>]*)>([\s\S]*?)<\/h1>/gi, '<h2$1>$2</h2>');
+
+  // Ensure any legacy CMS inline <img> has intrinsic width/height and lazy decoding to prevent CLS
+  cleaned = cleaned.replace(/<img\b([^>]*)>/gi, (match, attrs) => {
+    let updated = attrs;
+    if (!/\bwidth\s*=/i.test(updated)) updated += ' width="800"';
+    if (!/\bheight\s*=/i.test(updated)) updated += ' height="450"';
+    if (!/\bloading\s*=/i.test(updated)) updated += ' loading="lazy"';
+    if (!/\bdecoding\s*=/i.test(updated)) updated += ' decoding="async"';
+    return `<img${updated}>`;
+  });
+
   // Extract lead intro (everything before the first <hr> or <h[2-4]>)
   const firstHeaderIndex = cleaned.search(/<hr|<h[2-4]/i);
   if (firstHeaderIndex > 0) {

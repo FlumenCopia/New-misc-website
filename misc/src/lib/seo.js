@@ -552,9 +552,12 @@ export function buildBlogPageMetadata(blog, slug, defaultTitle = '') {
     .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
     .join(' ');
   const rawTitle = (blog?.seoTitle || blog?.title || defaultTitle || cleanTitleFromSlug || 'Blog Article').trim();
-  const finalTitle = rawTitle.length <= 46 && !rawTitle.includes('MiscArchive')
+  let finalTitle = rawTitle.length <= 46 && !rawTitle.includes('MiscArchive')
     ? `${rawTitle} | MiscArchive`
     : rawTitle;
+  if (finalTitle.length > 60) {
+    finalTitle = `${finalTitle.slice(0, 57).replace(/\s+\S*$/, '')}...`;
+  }
   const rawDesc =
     blog?.seoDescription ||
     blog?.excerpt ||
