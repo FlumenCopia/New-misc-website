@@ -13,7 +13,7 @@ import { buildMetadata, FALLBACK_TEAM_MEMBERS, getBreadcrumbSchema, getPersonSch
 export const metadata = buildMetadata({
   title: 'About MiscArchive | Digital Agency Thiruvananthapuram',
   description:
-    'Meet the leadership, SEO strategists & engineers at MiscArchive in Kanjirampara, Thiruvananthapuram serving Kerala and India with digital marketing & apps.',
+    'Meet the leadership, SEO strategists & engineers at MiscArchive in Kundamonbhagam, Peyad, Thiruvananthapuram serving Kerala and India with digital marketing & apps.',
   path: '/about',
   keywords: 'About MiscArchive, Digital Marketing Team Thiruvananthapuram, Web & Mobile App Agency Kerala India',
 });

@@ -33,7 +33,7 @@ const AboutUs = ({ initialTeam }) => {
         highlightWord="MiscArchive"
         paragraphs={[
           `Our mission is to serve as the leading digital marketing, branding, web development, and media partner in Thiruvananthapuram (Trivandrum), Kerala—driven by a dedicated team of strategists, engineers, and creatives.`,
-          `At MiscArchive, we deliver measurable growth across SEO, Answer Engine Optimization (AEO), Google Ads, social media management, custom software development, and audio production. Based in Kanjirampara, Thiruvananthapuram, we partner with ambitious businesses across Kerala, India, and worldwide with transparent reporting and end-to-end execution.`,
+          `At MiscArchive, we deliver measurable growth across SEO, Answer Engine Optimization (AEO), Google Ads, social media management, custom software development, and audio production. Based in Kundamonbhagam, Peyad, Thiruvananthapuram, we partner with ambitious businesses across Kerala, India, and worldwide with transparent reporting and end-to-end execution.`,
         ]}
         showButton={false}
       />

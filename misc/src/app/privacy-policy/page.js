@@ -62,7 +62,7 @@ export default async function PrivacyPolicyPage() {
             <h2 style={{ fontSize: '18px', fontWeight: 700, marginBottom: '8px' }}>5. Contact Us</h2>
             <p>
               If you have privacy questions or data removal requests, please contact MiscArchive at{' '}
-              <a href="mailto:contact@miscarchive.com">contact@miscarchive.com</a> or visit us at Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030.
+              <a href="mailto:contact@miscarchive.com">contact@miscarchive.com</a> or visit us at V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram, Peyad, Keralam 695573.
             </p>
           </div>
         </div>

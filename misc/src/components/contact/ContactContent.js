@@ -30,10 +30,10 @@ export default function ContactContent({ initialSettings = null }) {
   const email = settings?.contact?.emails?.[0] || 'contact@miscarchive.com';
   const address =
     settings?.contact?.addressPrimary ||
-    'Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030';
+    'V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram, Peyad, Keralam 695573';
   const mapEmbedUrl =
     settings?.googleMapsEmbedUrl ||
-    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.817829742477!2d76.9749134744944!3d8.517061096793476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bb3682df7b0b%3A0x883771e7a4c3fd4f!2sMisc%20Archive!5e0!3m2!1sen!2sin!4v1751711918093!5m2!1sen!2sin';
+    'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.9!2d77.0050624!3d8.5090851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bb3682df7b0b%3A0x883771e7a4c3fd4f!2sMisc%20Archive!5e0!3m2!1sen!2sin!4v1765888000000!5m2!1sen!2sin';
 
   const handleChange = (e) => {
     const { name, value } = e.target;

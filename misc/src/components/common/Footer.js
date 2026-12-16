@@ -47,7 +47,7 @@ export default function FooterSection({ settings: initialSettings }) {
   };
 
   const address = settings?.contact?.addressPrimary || 
-    'Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030';
+    'V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram, Peyad, Keralam 695573';
   const phone1 = settings?.contact?.phones?.[0] || '+91 8907634900';
   const phone2 = settings?.contact?.phones?.[1] || '+91 8848608726';
   const email = settings?.contact?.emails?.[0] || 'contact@miscarchive.com';

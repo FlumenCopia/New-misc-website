@@ -115,7 +115,7 @@ export const SettingsPage: React.FC = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-semibold text-slate-300 mb-1">
-                  Primary Address (Maruthankuzhy)
+                  Primary Address (Kundamonbhagam, Peyad)
                 </label>
                 <textarea
                   rows={2}
@@ -145,6 +145,24 @@ export const SettingsPage: React.FC = () => {
                   className="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white focus:outline-none focus:border-amber-500"
                 />
               </div>
+            </div>
+
+            <div>
+              <label className="block text-xs font-semibold text-slate-300 mb-1">
+                Google Maps Embed URL
+              </label>
+              <input
+                type="url"
+                value={settings?.googleMapsEmbedUrl || ''}
+                onChange={(e) =>
+                  setSettings({
+                    ...settings,
+                    googleMapsEmbedUrl: e.target.value,
+                  })
+                }
+                placeholder="https://www.google.com/maps/embed?pb=..."
+                className="w-full bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-xs text-white font-mono focus:outline-none focus:border-amber-500"
+              />
             </div>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">

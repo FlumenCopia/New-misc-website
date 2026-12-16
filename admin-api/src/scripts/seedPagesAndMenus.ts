@@ -94,7 +94,7 @@ export const seedPagesAndMenus = async () => {
       slug: "contact",
       route: "/contact",
       pageType: "core",
-      description: "Get in touch with our team in Maruthankuzhy, Trivandrum or reach out for regional consultations.",
+      description: "Get in touch with our team in Kundamonbhagam, Peyad, Thiruvananthapuram or reach out for regional consultations.",
       metaTitle: "Contact Us | MiscArchive",
       metaDescription: "Have a project in mind? Reach out to MiscArchive for a consultation, quote, or agency partnership inquiry.",
       isPublished: true,

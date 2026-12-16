@@ -12,7 +12,7 @@
       "favicon": "/favicon.ico"
     },
     "contact": {
-      "addressPrimary": "Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030",
+      "addressPrimary": "V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram, Peyad, Keralam 695573",
       "addressSecondary": "Gautham villa T.c 7/82, Kanjirampara P.O, Kanjirampara Thiruvananthapuram, Kerala 695030",
       "phones": [
         "+91 8907634900",
@@ -41,7 +41,7 @@
       "googleAnalyticsId": "G-NKFNZX5W56",
       "googleTagManagerId": "GTM-KCWBVHW"
     },
-    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.817829742477!2d76.9749134744944!3d8.517061096793476!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bb3682df7b0b%3A0x883771e7a4c3fd4f!2sMisc%20Archive!5e0!3m2!1sen!2sin!4v1751711918093!5m2!1sen!2sin",
+    "googleMapsEmbedUrl": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3945.9!2d77.0050624!3d8.5090851!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b05bb3682df7b0b%3A0x883771e7a4c3fd4f!2sMisc%20Archive!5e0!3m2!1sen!2sin!4v1765888000000!5m2!1sen!2sin",
     "copyrightText": "Copyright © 2023, MiscArchive | IT Solution | Digital Marketing Agency | Audibles"
   },
   "blogCategories": [
@@ -3975,7 +3975,7 @@
       "slug": "contact",
       "route": "/contact",
       "pageType": "core",
-      "description": "Get in touch with our team in Maruthankuzhy, Trivandrum or reach out for regional consultations.",
+      "description": "Get in touch with our team in Kundamonbhagam, Peyad, Thiruvananthapuram or reach out for regional consultations.",
       "metaTitle": "Contact Us | MiscArchive",
       "metaDescription": "Have a project in mind? Reach out to MiscArchive for a consultation, quote, or agency partnership inquiry.",
       "isPublished": true,

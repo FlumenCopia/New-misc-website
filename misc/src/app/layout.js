@@ -45,7 +45,7 @@ export const metadata = {
     template: '%s',
   },
   description:
-    'MiscArchive is a digital marketing, SEO, and web & mobile app agency in Kanjirampara, Thiruvananthapuram helping brands across Kerala & India.',
+    'MiscArchive is a digital marketing, SEO, and web & mobile app agency in Kundamonbhagam, Peyad, Thiruvananthapuram helping brands across Kerala & India.',
   icons: {
     icon: '/favicon.ico',
     apple: '/assets/images/logo22.png',

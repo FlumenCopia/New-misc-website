@@ -56,7 +56,7 @@ const Digital_Marketing_tvm_blogs = () => {
               </p>
               <h3>Hyperlocal + Pan-India Reach</h3>
               <p>
-                Local understanding across Thiruvananthapuram neighborhoods—supported by our headquarters in Kanjirampara and our <Link href="/Neyyattinkara">Neyyattinkara regional hub</Link>—helps local brands dominate city searches while scaling campaigns nationwide.
+                Local understanding across Thiruvananthapuram neighborhoods—supported by our headquarters in Kundamonbhagam, Peyad and our <Link href="/Neyyattinkara">Neyyattinkara regional hub</Link>—helps local brands dominate city searches while scaling campaigns nationwide.
               </p>
 
               <hr />

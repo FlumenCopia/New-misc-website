@@ -111,7 +111,7 @@ export function getGlobalSchemas(settings = null) {
   const email = settings?.contact?.emails?.[0] || 'contact@miscarchive.com';
   const street =
     settings?.contact?.addressPrimary ||
-    'Rohini, MRA E34, Mele kuzhivila lane, Maruthankuzhy Brg, Kanjirampara, Thiruvananthapuram, Kerala 695030';
+    'V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Thiruvananthapuram, Peyad, Keralam 695573';
 
   const sameAs = Array.from(
     new Set(
@@ -200,13 +200,13 @@ export function getGlobalSchemas(settings = null) {
           streetAddress: street,
           addressLocality: 'Thiruvananthapuram',
           addressRegion: 'Kerala',
-          postalCode: '695030',
+          postalCode: '695573',
           addressCountry: 'IN',
         },
         geo: {
           '@type': 'GeoCoordinates',
-          latitude: 8.5170611,
-          longitude: 76.9749135,
+          latitude: 8.5090851,
+          longitude: 77.0050624,
         },
         areaServed: [
           { '@type': 'City', name: 'Thiruvananthapuram' },
@@ -473,10 +473,10 @@ export function getJobPostingSchemas(jobs = []) {
           '@type': 'Place',
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Kanjirampara',
+            streetAddress: 'V builders, Kundamankadavu Vattiyoorkavu Rd, near Kundamonkadavu Bridge, Kundamonbhagam, Peyad',
             addressLocality: 'Thiruvananthapuram',
             addressRegion: 'Kerala',
-            postalCode: '695030',
+            postalCode: '695573',
             addressCountry: 'IN',
           },
         },
